@@ -45,6 +45,8 @@ export interface DeniedName {
   /** Its words, [start, end), in the item's normalised name. */
   start: number;
   end: number;
+  /** The variant the name selects, if any: a denial keeps the allergen "no" it asserts (an exemption it states). */
+  variantId?: string;
 }
 
 export interface SearchHit {
@@ -74,15 +76,38 @@ const SUBPHRASE_MAX_TOKENS = 7;
 export const TELL_TEXT_MAX = 500;
 /**
  * At most this many words between a negator and the variant name it denies ("without the addition of partially
- * hydrogenated …", "free of the use of hydrogenated …", "free from the addition of any …"), each one of
- * DENIAL_FILLERS.
+ * hydrogenated …", "free of the use of hydrogenated …", "free from the addition of any …", "without ever using …").
  */
 const DENIAL_GAP_MAX = 5;
 /**
- * The words (normalised) that may stand between a negator and the variant name it denies: articles, the connectors
- * the KB's negators take ("free from", "wolny od", "ohne Zusatz von") and the verbs and nouns of an exclusion
- * ("using", "added", "the addition of", "bez stosowania", "bez dodatku"). Any other word, a food ("sugars") or an
- * affirmation ("with"), is no evidence that the negation reaches the name.
+ * Words that end a negation before a later name: a conjunction or an affirmation ("without added sugars with
+ * partially hydrogenated …", "bez cukru i z …", "ohne Zucker mit …"). Polish "a" is left out: it is also the English
+ * article, a filler.
+ */
+const DENIAL_BREAKS = new Set([
+  "with",
+  "and",
+  "but",
+  "plus",
+  "also",
+  "z",
+  "ze",
+  "i",
+  "oraz",
+  "ale",
+  "lecz",
+  "takze",
+  "rowniez",
+  "mit",
+  "und",
+  "aber",
+  "sowie",
+  "auch",
+]);
+/**
+ * The words (normalised) of an exclusion: articles, the connectors the KB's negators take ("free from", "wolny od",
+ * "ohne Zusatz von") and the verbs and nouns of an exclusion ("using", "added", "the addition of", "bez stosowania",
+ * "bez dodatku"). Never a break, and never read as a food.
  */
 const DENIAL_FILLERS = new Set([
   // en
@@ -420,9 +445,9 @@ export class KbIndex {
     const collect = !!excluded && norm.length <= TELL_TEXT_MAX;
     // The most complete name wins: a name whose words a denied name already covers is part of it, whatever its food
     // ("fully refined soybean oil" inside the refined-soy claim adds no soy).
-    const deny = (ingredientId: string, start: number, end: number, span: string) => {
+    const deny = (ingredientId: string, start: number, end: number, span: string, variantId?: string) => {
       if (excluded?.some((x) => x.start <= start && end <= x.end)) return;
-      excluded?.push({ ingredientId, matched: span, start, end });
+      excluded?.push({ ingredientId, matched: span, start, end, ...(variantId ? { variantId } : {}) });
     };
     const longest = Math.min(tokens.length - 1, Math.max(SUBPHRASE_MAX_TOKENS, this.denyMaxTokens));
     // A claim inside a longer item ("contains no partially hydrogenated almond oil") denies what it names: its own
@@ -434,7 +459,7 @@ export class KbIndex {
         if (this.nameRunsPast(tokens, s, e, longest)) continue;
         const span = tokens.slice(s, e + 1).join(" ");
         const c = this.byNorm.get(span);
-        if (c) deny(c.ingredientId, s, e + 1, span);
+        if (c) deny(c.ingredientId, s, e + 1, span, c.variantId);
       }
     }
     let found: NameMatch | null = null;
@@ -460,7 +485,7 @@ export class KbIndex {
               (blockedIng ??= new Set()).add(e.ingredientId);
             }
             if (collect) {
-              deny(e.ingredientId, start, start + len, span);
+              deny(e.ingredientId, start, start + len, span, e.variantId);
               // and, as for a denied variant name, no fuzzy match to that food is taken
               (blockedIng ??= new Set()).add(e.ingredientId);
             }
@@ -476,7 +501,7 @@ export class KbIndex {
         const reading = this.variantReading(e, tokens, start, start + len, norm.length);
         if (reading === "deny") {
           blocked.fill(1, start, start + len);
-          deny(e.ingredientId, start, start + len, span);
+          deny(e.ingredientId, start, start + len, span, e.variantId);
           (blockedIng ??= new Set()).add(e.ingredientId);
           continue;
         }
@@ -496,12 +521,12 @@ export class KbIndex {
       }
     }
     if (found) return found;
-    if (norm.length >= 5) {
+    // An item that denies a name is read through it: no fuzzy guess beside it, which ignores word order and could take
+    // a claim that reads the other way ("without using fully refined hydrogenated soybean oil" is nearest to "without
+    // fully hydrogenated refined soybean oil", a claim with soy).
+    if (norm.length >= 5 && !blockedIng?.size) {
       const hit = this.nearestName(norm);
-      const best =
-        hit && distinctivePartsAgree(norm, hit.entry.norm) && !blockedIng?.has(hit.entry.ingredientId)
-          ? hit.entry
-          : null;
+      const best = hit && distinctivePartsAgree(norm, hit.entry.norm) ? hit.entry : null;
       const bestSim = hit?.sim ?? 0;
       if (best && bestSim >= FUZZY_MIN) {
         return {
@@ -538,9 +563,12 @@ export class KbIndex {
    * negation is scoped to the name, so `match` reads it like a claim ("without using partially hydrogenated rapeseed
    * oil"); "drop" (the plain entry, as #14 reads it) when it is not.
    * Scoped means: between the negator (the nearest start from which the tells fail) and the name lie at most
-   * DENIAL_GAP_MAX words, each one of DENIAL_FILLERS. So a negator after the name ("… poultry fat without added
-   * sugar") keeps the variant, and one that denies something else ("without added sugars with partially
-   * hydrogenated poultry fat") leaves the plain food.
+   * DENIAL_GAP_MAX words, and none of them ends the negation: no break (DENIAL_BREAKS) and no word of a KB name
+   * (`nameWords`: "sugar", "completely refined"), filler words aside. So the words of an exclusion, whatever they are
+   * ("without ever using", "without in any way adding"), keep the negation on the name. A negator after the name
+   * ("… poultry fat without added sugar") keeps the variant, and one that denies something else ("without added
+   * sugars with partially hydrogenated poultry fat", "without sugar partially hydrogenated poultry fat", "not
+   * completely refined hydrogenated soybean oil") leaves the plain food.
    */
   private variantReading(
     e: NameEntry,
@@ -562,8 +590,26 @@ export class KbIndex {
     let k = start - 1;
     while (k > 0 && fires(k)) k--;
     const gap = tokens.slice(k + 1, start);
-    return gap.length <= DENIAL_GAP_MAX && gap.every((w) => DENIAL_FILLERS.has(w)) ? "deny" : "drop";
+    if (gap.length > DENIAL_GAP_MAX) return "drop";
+    const ends = (w: string) => !DENIAL_FILLERS.has(w) && (DENIAL_BREAKS.has(w) || this.nameWords().has(w));
+    return gap.some(ends) ? "drop" : "deny";
   }
+
+  /**
+   * Every word of a food's or a variant's own name (claims aside): what a negation that reaches one denies is that
+   * word ("not completely refined hydrogenated soybean oil", "without sugar …"), not a later name. The words of an
+   * exclusion ("ever", "using", "in any way") are in none.
+   */
+  private nameWords(): Set<string> {
+    if (!this.nameWordSet) {
+      this.nameWordSet = new Set();
+      for (const n of this.byNorm.keys()) {
+        if (!this.exactOnly.has(n)) { for (const w of n.split(" ")) this.nameWordSet.add(w); }
+      }
+    }
+    return this.nameWordSet;
+  }
+  private nameWordSet?: Set<string>;
 
   /**
    * The variants with tells that an item may deny or drop (`variantReading`): every allergen, diet and origin assertion of the
@@ -583,8 +629,15 @@ export class KbIndex {
         if (!own.has(a.code)) own.set(a.code, a.certainty === "yes" ? "maybe" : a.certainty);
       }
     }
+    // A variant may also state an allergen exemption ("no") where the food's own reading has the allergen ("fully
+    // refined hydrogenated soybean oil", Annex II 6(a)): a denial keeps the exemption (`analyze`), and a drop reads
+    // the food's own allergens, never fewer.
+    const same = (a: AssertionT) =>
+      own.get(a.code) === a.certainty ||
+      (a.code.startsWith("allergen.") && a.certainty === "no" &&
+        (own.get(a.code) === "yes" || own.get(a.code) === "maybe"));
     for (const v of ing.variants ?? []) {
-      if (!v.tells?.length || !scoped(v.id).every((a) => own.get(a.code) === a.certainty)) continue;
+      if (!v.tells?.length || !scoped(v.id).every(same)) continue;
       // and only if its tells fire on each of its names inside a longer neutral item, so a denial is a negation
       // the tells read, never an anchored tell that a neutral item cannot meet
       const res = v.tells.map((s) => new RegExp(s, "u"));
