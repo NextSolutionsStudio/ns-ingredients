@@ -105,11 +105,11 @@ rules:
       pl: w detergentach i środkach czystości
     detail:
       en: >-
-        From this date the new detergents regulation takes over. It keeps the 0.01% threshold and has its own list of
-        fragrance allergens.
+        From 23 September 2029 the new detergents regulation takes over. It keeps the 0.01% threshold and has its own
+        list of fragrance allergens.
       pl: >-
-        Od tej daty zacznie obowiązywać nowe rozporządzenie w sprawie detergentów. Zachowuje próg 0,01% i ma własną
-        listę alergenów zapachowych.
+        Od 23 września 2029 r. zacznie obowiązywać nowe rozporządzenie w sprawie detergentów. Zachowuje próg 0,01% i
+        ma własną listę alergenów zapachowych.
     since: "2029-09-23"
     source: exp-reg-2026-405
 priority:

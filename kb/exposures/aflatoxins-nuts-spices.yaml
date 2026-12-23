@@ -76,12 +76,11 @@ claims:
     grade: A
     note:
       en: >-
-        Roasting, frying or cooking does not make mouldy nuts fit to eat. Almost all mould toxins withstand heat and
-        acid, so a suspicious nut belongs in the bin.
+        Roasting, frying or cooking does not make mouldy nuts fit to eat: almost all mould toxins withstand heat and
+        acid.
       pl: >-
-        Prażenie, smażenie ani gotowanie nie sprawi, że spleśniałe orzechy będą nadawać się do jedzenia. Prawie
-        wszystkie związki wytwarzane przez pleśnie są odporne na temperaturę i kwas, więc podejrzany orzech trzeba
-        wyrzucić.
+        Prażenie, smażenie ani gotowanie nie sprawi, że spleśniałe orzechy będą nadawać się do jedzenia: prawie
+        wszystkie związki wytwarzane przez pleśnie są odporne na temperaturę i kwas.
     sources: [{ id: exp-food-bfr-mould, locator: "What are mould toxins (mycotoxins)?; How should foods which are already visibly mouldy be handled?" }]
 rules:
   - jurisdiction: EU

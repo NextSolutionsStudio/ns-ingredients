@@ -27,7 +27,7 @@ claims:
         emitować UV.
     sources:
       - { id: exp-body-water-who-uv, locator: "Overview" }
-      - { id: exp-body-water-ecac-sun, locator: "Działania; Nigdy nie korzystaj z solarium" }
+      - { id: exp-body-water-ecac-sun, locator: "Działania; section on sunbeds" }
   - topic: effect
     certainty: yes
     kind: fact
@@ -84,7 +84,7 @@ claims:
         Opalenizna z solarium nie przygotowuje skóry na słońce, a solarium nie jest rozsądnym sposobem na witaminę D.
         Krem z filtrem zaleca się na skórę, której nie da się zakryć, a nie po to, by dłużej przebywać na słońcu.
     sources:
-      - { id: exp-body-water-ecac-sun, locator: "Nigdy nie korzystaj z solarium" }
+      - { id: exp-body-water-ecac-sun, locator: "section on sunbeds" }
       - { id: exp-body-water-who-uv, locator: "Protective measures" }
 rules:
   - jurisdiction: EU

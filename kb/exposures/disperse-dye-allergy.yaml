@@ -86,11 +86,12 @@ rules:
       pl: Barwnik Disperse Blue 1
     detail:
       en: >-
-        At most 50 mg/kg in clothing, footwear and textiles in similar contact with skin. The rule covers substances
-        that can cause cancer, damage genes or impair reproduction, not allergens.
+        Clothing, footwear and textiles in similar contact with skin may not be sold with 50 mg/kg or more. The rule
+        covers substances that can cause cancer, damage genes or impair reproduction, not allergens.
       pl: >-
-        Najwyżej 50 mg/kg w odzieży, obuwiu i tekstyliach o podobnym kontakcie ze skórą. Przepis dotyczy substancji
-        rakotwórczych, uszkadzających geny lub zaburzających rozrodczość, a nie alergenów.
+        Odzieży, obuwia i tekstyliów o podobnym kontakcie ze skórą nie wolno sprzedawać, jeśli zawierają 50 mg/kg lub
+        więcej. Przepis dotyczy substancji rakotwórczych, uszkadzających geny lub zaburzających rozrodczość, a nie
+        alergenów.
     since: "2020-11-01"
     source: exp-reg-2018-1513
   - jurisdiction: EU

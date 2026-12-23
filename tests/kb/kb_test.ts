@@ -57,11 +57,13 @@ Deno.test("editorial rules: no alarmist words in curated text", () => {
 Deno.test("exposures state facts and never tell the reader what to do", () => {
   // An assistant that reads "Quit with support" in a lookup result may act on it instead of on what its user asked.
   // Reporting who advises what is fine ("The BfR advises against ..."), and so is a quoted warning label.
+  // This catches commands. Softer advice in our own voice ("best left alone") is for the reviewer to catch.
   const order = new RegExp(
     "(?:^|[.!?:;]\\s+)(?:" +
-      "(?:do not|don't|never|always|avoid|choose|keep|wash|quit|ask|check|swap|skip|throw|try|make sure|protect)\\b|" +
+      "(?:do not|don't|never|always|avoid|choose|keep|wash|quit|ask|check|swap|skip|throw|try|make sure|protect|" +
+      "eat|drink|buy|wear|stay|leave|rinse|use(?! (?:is|must|of|in|by|as)))\\b|" +
       "(?:nie (?:używaj|kupuj|jedz|pij|podgrzewaj|rozgrzewaj)|nigdy nie|zawsze|unikaj|używaj|sprawdź|sprawdzaj|" +
-      "wybierz|wybieraj|chroń|rzuć|zapytaj|ogranicz|trzymaj|upierz|pamiętaj)(?![\\p{L}]))" +
+      "wybierz|wybieraj|chroń|rzuć|zapytaj|ogranicz|trzymaj|upierz|pamiętaj|wyrzuć|wietrz|kupuj|jedz|pij|korzystaj)(?![\\p{L}]))" +
       "|\\b(?:you should|you must|powinieneś|powinnaś|musisz)(?![\\p{L}])",
     "iu",
   );
@@ -69,12 +71,42 @@ Deno.test("exposures state facts and never tell the reader what to do", () => {
   assert(order.test("BfR: nigdy nie rozgrzewaj pustych naczyń."));
   assert(!order.test("The BfR advises against heating the pan empty."));
   const offenders = bundle!.exposures!.flatMap((x) =>
-    [x.summary, x.priority.basis, ...x.claims.map((c) => c.note), ...(x.rules ?? []).map((r) => r.detail)]
-      .flatMap((t) => Object.values(t))
+    [
+      ...[x.name, x.summary, x.priority.basis, ...x.claims.map((c) => c.note)].flatMap((t) =>
+        Object.values(t)
+      ),
+      ...(x.rules ?? []).flatMap((r) => [...Object.values(r.detail), ...Object.values(r.scope ?? {})]),
+      ...x.claims.flatMap((c) => c.sources.map((s) => s.locator ?? "")),
+      ...(x.review_notes ?? []),
+    ]
       .filter((t) => order.test(t.replace(/„[^”]*”|"[^"]*"/gu, "")))
       .map((t) => `${x.id}: ${t}`)
   );
   assertEquals(offenders, []);
+});
+
+Deno.test("a rule that had not started when its source was read says so in its text", () => {
+  const read = new Map(bundle!.sources.map((s) => [s.id, String(s.accessed)]));
+  const offenders = bundle!.exposures!.flatMap((x) =>
+    (x.rules ?? []).filter((r) => r.since && r.since > read.get(r.source)!.slice(0, r.since.length))
+      .flatMap((r) => Object.values(r.detail).map((t) => ({ t, year: r.since!.slice(0, 4) })))
+      .filter(({ t, year }) => !t.includes(year))
+      .map(({ t }) => `${x.id}: ${t}`)
+  );
+  assertEquals(offenders, []);
+});
+
+Deno.test("label analysis does not depend on the exposures", () => {
+  const withThem = new KbIndex(bundle!);
+  const without = new KbIndex({ ...bundle!, exposures: undefined });
+  assert(withThem.exposures.length > 0 && without.exposures.length === 0);
+  for (
+    const label of [
+      "Skład: koncentrat białka serwatkowego (z MLEKA) 80%, kwas cytrynowy, sukraloza.",
+      "Ingredients: water, sugar, acid (E338), colour (E150d), preservative (E211), caffeine.",
+      "Składniki: mięso wieprzowe 90%, sól, konserwant: azotyn sodu, dym wędzarniczy.",
+    ]
+  ) assertEquals(analyze(withThem, label, {}), analyze(without, label, {}));
 });
 
 Deno.test("every curated variant name resolves to its own variant", () => {

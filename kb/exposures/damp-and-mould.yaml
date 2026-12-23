@@ -78,11 +78,11 @@ claims:
     grade: B
     note:
       en: >-
-        Testing which mould it is, or counting spores, is not needed before acting. Visible damp or mould predicts ill health;
-        measuring particular microbes does not yet help to decide what to do.
+        Knowing which mould it is, or how many spores there are, adds little. Visible damp or mould predicts ill
+        health; measuring particular microbes does not yet help to decide what to do.
       pl: >-
-        Przed działaniem nie trzeba badać gatunku pleśni ani liczyć zarodników. Z pogorszeniem zdrowia wiąże się widoczna
-        wilgoć lub pleśń, a pomiary konkretnych drobnoustrojów na razie nie pomagają zdecydować, co robić.
+        Gatunek pleśni i liczba zarodników niewiele mówią. Z pogorszeniem zdrowia wiąże się widoczna wilgoć lub pleśń,
+        a pomiary konkretnych drobnoustrojów na razie nie pomagają zdecydować, co robić.
     sources: [{ id: exp-mendell-2011-damp, locator: "abstract, Conclusions" }]
 rules:
   - jurisdiction: UK

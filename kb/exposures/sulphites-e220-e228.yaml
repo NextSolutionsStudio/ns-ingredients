@@ -84,7 +84,6 @@ rules:
         litre.
       pl: >-
         Obowiązek oznaczenia jako alergen, gdy produkt gotowy do spożycia zawiera ponad 10 mg SO2 na kilogram lub litr.
-    since: "2014-12-13"
     source: reg-1169-2011
   - jurisdiction: EU
     status: restricted
@@ -98,7 +97,6 @@ rules:
     scope:
       en: in wine
       pl: w winie
-    since: "2019-12-07"
     source: exp-drinks-reg-2019-934
   - jurisdiction: EU
     status: restricted

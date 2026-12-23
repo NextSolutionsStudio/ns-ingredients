@@ -420,6 +420,15 @@ Deno.test("exposures: ranked list, category filter, detail, caching and unknown 
     assertEquals([raw.actions, raw.priority.ease, raw.priority.basis], [undefined, undefined, undefined]);
     const again = await api.req("/v1/exposures/acid-drinks?lang=en", { headers: { "if-none-match": etag } });
     assertEquals(again.status, 304);
+    // The language comes from a header, so a cache has to key on it: on both routes, and on the 304 too.
+    for (const path of ["/v1/exposures", "/v1/exposures/gas"]) {
+      const en = await api.req(path, { headers: { "accept-language": "en" } });
+      const pl = await api.req(path, { headers: { "accept-language": "pl" } });
+      assertEquals([en.headers.get("vary"), pl.headers.get("vary")], ["Accept-Language", "Accept-Language"]);
+      assert(en.headers.get("etag") !== pl.headers.get("etag"));
+      assert(await en.text() !== await pl.text());
+    }
+    assertEquals(again.headers.get("vary"), "Accept-Language");
     // German text is not written for exposures yet: English is the documented fallback.
     const de = S.Exposure.parse(await (await api.req("/v1/exposures/gas?lang=de")).json());
     assertEquals(de.name, "gas (en)");

@@ -106,31 +106,32 @@ rules:
   - jurisdiction: PL
     status: restricted
     detail:
-      en: Selling or serving alcoholic drinks to anyone under 18 is prohibited, as is selling them to a person who appears drunk.
+      en: >-
+        Selling or serving alcoholic drinks is prohibited to anyone under 18 and to anyone who appears drunk.
       pl: Zabroniona jest sprzedaż i podawanie napojów alkoholowych osobom do lat 18 oraz osobom, których zachowanie wskazuje na nietrzeźwość.
     source: exp-food-dzu-2023-2151
   - jurisdiction: PL
     status: restricted
     detail:
       en: >-
-        No shop sales of alcohol between 22:00 and 6:00, and a general ban on advertising and promoting alcoholic
-        drinks. Beer advertising under the old rules may run until 31 December 2027. Information about wine and craft
-        beer is partly exempt.
+        From 1 June 2027: no shop sales of alcohol between 22:00 and 6:00, and a general ban on advertising and
+        promoting alcoholic drinks. Beer advertising under the old rules may run until 31 December 2027. Information
+        about wine and craft beer is partly exempt.
       pl: >-
-        Zakaz sprzedaży alkoholu na wynos między 22.00 a 6.00 oraz ogólny zakaz reklamy i promocji napojów alkoholowych.
-        Reklama piwa na dawnych zasadach jest dozwolona do 31 grudnia 2027 r. Przekazy informacyjne o winie i piwie
-        rzemieślniczym są częściowo wyłączone.
+        Od 1 czerwca 2027 r.: zakaz sprzedaży alkoholu na wynos między 22.00 a 6.00 oraz ogólny zakaz reklamy i
+        promocji napojów alkoholowych. Reklama piwa na dawnych zasadach jest dozwolona do 31 grudnia 2027 r. Przekazy
+        informacyjne o winie i piwie rzemieślniczym są częściowo wyłączone.
     since: "2027-06-01"
     source: exp-food-dzu-2026-1703
   - jurisdiction: PL
     status: warning_label
     detail:
       en: >-
-        Packaging must carry graphic symbols about drinking in pregnancy, driving after drinking and drinking under the
-        age of 18. Stock bottled earlier may be sold out.
+        From December 2028 packaging must carry graphic symbols about drinking in pregnancy, driving after drinking
+        and drinking under the age of 18. Stock bottled earlier may be sold out.
       pl: >-
-        Na opakowaniach muszą się znaleźć oznaczenia graficzne dotyczące picia w ciąży, prowadzenia pojazdów po alkoholu
-        i picia przez osoby do lat 18. Zapasy rozlane wcześniej można wyprzedać.
+        Od grudnia 2028 r. na opakowaniach muszą się znaleźć oznaczenia graficzne dotyczące picia w ciąży, prowadzenia
+        pojazdów po alkoholu i picia przez osoby do lat 18. Zapasy rozlane wcześniej można wyprzedać.
     since: "2028-12"
     source: exp-food-dzu-2026-1703
   - jurisdiction: PL
@@ -167,12 +168,13 @@ rules:
     status: warning_label
     detail:
       en: >-
-        Prescribed label texts say that drinking alcohol causes liver disease and that alcohol is directly linked to
-        fatal cancers. A pregnancy symbol is required too. The regulations were made in 2023 for 22 May 2026.
+        From 2028 labels must say that drinking alcohol causes liver disease and that alcohol is directly linked to
+        fatal cancers, and must carry a pregnancy symbol. The 2023 regulations first set 22 May 2026 as the start.
       pl: >-
-        Przepisane teksty na etykietę mówią, że picie alkoholu powoduje choroby wątroby i ma bezpośredni związek ze
-        śmiertelnymi nowotworami. Wymagany jest też symbol dotyczący ciąży. Przepisy wydano w 2023 r. z terminem 22 maja
-        2026 r.
+        Od 2028 r. etykiety muszą informować, że picie alkoholu powoduje choroby wątroby i ma bezpośredni związek ze
+        śmiertelnymi nowotworami, oraz zawierać symbol dotyczący ciąży. Przepisy z 2023 r. przewidywały początkowo
+        termin 22 maja 2026 r.
+    since: "2028"
     source: exp-food-ie-si-249-2023
   - jurisdiction: IE
     status: warning_label

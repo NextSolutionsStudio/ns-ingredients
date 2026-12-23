@@ -101,11 +101,12 @@ rules:
     detail:
       en: >-
         Maximum mercury levels: 1.0 mg/kg in tuna, swordfish, shark, marlin, pike, halibut, sturgeon and some others;
-        0.30 in salmon, trout, herring, mackerel, sardine, sprat, cod, carp and others; 0.50 in the remaining fish.
+        0.30 in salmon, most trout, herring, mackerel, sardine, sprat, cod, carp and others; 0.50 in brown trout
+        (Salmo trutta) and the remaining fish.
       pl: >-
-        Najwyższe dopuszczalne poziomy rtęci: 1,0 mg/kg w tuńczyku, mieczniku, rekinie, marlinie, szczupaku, halibucie,
-        jesiotrze i kilku innych; 0,30 w łososiu, pstrągu, śledziu, makreli, sardynce, szprocie, dorszu, karpiu i
-        innych; 0,50 w pozostałych rybach.
+        Najwyższe dopuszczalne poziomy rtęci: 1,0 mg/kg w tuńczyku, mieczniku, rekinie, marlinie, szczupaku,
+        halibucie, jesiotrze i kilku innych; 0,30 w łososiu, większości pstrągów, śledziu, makreli, sardynce,
+        szprocie, dorszu, karpiu i innych; 0,50 w troci i pstrągu potokowym (Salmo trutta) oraz w pozostałych rybach.
     source: exp-food-reg-2023-915
   - jurisdiction: PL
     status: advice
@@ -133,11 +134,12 @@ rules:
     detail:
       en: >-
         The NHS advises no shark, swordfish or marlin in pregnancy, when trying for a baby, or under 16, and at most
-        one portion a week for other adults. In pregnancy its limit is 4 cans of tuna or 2 tuna steaks a week.
+        one portion a week for other adults. In pregnancy and when trying for a baby its limit is 4 cans of tuna or 2
+        tuna steaks a week.
       pl: >-
         NHS odradza rekina, miecznika i marlina w ciąży, przy staraniach o dziecko i przed 16. rokiem życia, a
-        pozostałym dorosłym zaleca najwyżej jedną porcję tygodniowo. W ciąży jego limit to 4 puszki tuńczyka lub 2
-        steki z tuńczyka tygodniowo.
+        pozostałym dorosłym zaleca najwyżej jedną porcję tygodniowo. W ciąży i przy staraniach o dziecko jego limit to
+        4 puszki tuńczyka lub 2 steki z tuńczyka tygodniowo.
     source: exp-food-nhs-fish
 priority:
   severity: 3

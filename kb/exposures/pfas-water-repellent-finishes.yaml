@@ -82,8 +82,10 @@ rules:
       en: PFHxA and related substances in other consumer textiles
       pl: PFHxA i substancje pokrewne w innych tekstyliach konsumenckich
     detail:
-      en: "The same limits for textiles, leather, furs and hides other than clothing."
-      pl: "Te same limity dla tekstyliów, skór i futer innych niż odzież."
+      en: >-
+        From 10 October 2027 the same limits cover textiles, leather, furs and hides other than clothing.
+      pl: >-
+        Od 10 października 2027 r. te same limity obejmą tekstylia, skóry i futra inne niż odzież.
     since: "2027-10-10"
     source: exp-textiles-reg-2024-2462
   - jurisdiction: EU

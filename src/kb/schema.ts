@@ -233,7 +233,10 @@ export const ExposureRule = z.object({
   /** The day, month or year it applies from; it may lie ahead. YAML reads bare dates and years as Date and number; accept both. */
   since: z.preprocess(
     (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : typeof v === "number" ? String(v) : v),
-    z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/),
+    z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/).refine((s) => {
+      const d = new Date(s); // 2026-02-31 rolls over or fails to parse, so it does not come back unchanged
+      return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s);
+    }, "not a real date"),
   ).optional(),
   source: slug,
 }).strict();

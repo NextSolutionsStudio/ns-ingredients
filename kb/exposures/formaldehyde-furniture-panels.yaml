@@ -97,8 +97,10 @@ rules:
       en: interiors of new road vehicles
       pl: wnętrza nowych pojazdów drogowych
     detail:
-      en: The level inside the vehicle may not exceed 0.062 mg/m³.
-      pl: Stężenie we wnętrzu pojazdu nie może przekraczać 0,062 mg/m³.
+      en: >-
+        From 6 August 2027 the level inside the vehicle may not exceed 0.062 mg/m³.
+      pl: >-
+        Od 6 sierpnia 2027 r. stężenie we wnętrzu pojazdu nie może przekraczać 0,062 mg/m³.
     since: "2027-08-06"
     source: exp-reg-2023-1464
   - jurisdiction: US

@@ -111,8 +111,12 @@ rules:
       en: Salts of four such amines
       pl: Sole czterech takich amin
     detail:
-      en: "At most 30 mg/kg of each salt in clothing, footwear and textiles in similar contact with skin."
-      pl: "Najwyżej 30 mg/kg każdej z soli w odzieży, obuwiu i tekstyliach o podobnym kontakcie ze skórą."
+      en: >-
+        Clothing, footwear and textiles in similar contact with skin may not be sold with 30 mg/kg or more of any one
+        salt.
+      pl: >-
+        Odzieży, obuwia i tekstyliów o podobnym kontakcie ze skórą nie wolno sprzedawać, jeśli zawierają 30 mg/kg lub
+        więcej którejkolwiek z soli.
     since: "2020-11-01"
     source: exp-reg-2018-1513
 priority:

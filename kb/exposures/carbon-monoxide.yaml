@@ -87,8 +87,10 @@ rules:
   - jurisdiction: PL
     status: restricted
     detail:
-      en: The same duty for homes already lived in on 23 December 2024.
-      pl: Ten sam obowiązek dla mieszkań użytkowanych już 23 grudnia 2024 r.
+      en: >-
+        From 1 January 2030 the same duty covers homes already lived in on 23 December 2024.
+      pl: >-
+        Od 1 stycznia 2030 r. ten sam obowiązek obejmie mieszkania użytkowane już 23 grudnia 2024 r.
     since: "2030-01-01"
     source: exp-dzu-2024-1716
 priority:

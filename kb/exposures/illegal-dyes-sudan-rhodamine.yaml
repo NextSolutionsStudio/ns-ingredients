@@ -82,11 +82,11 @@ rules:
     scope: { en: palm oil from Côte d'Ivoire and Ghana, pl: olej palmowy z Wybrzeża Kości Słoniowej i Ghany }
     detail:
       en: >-
-        Extra border checks for Sudan dyes: 30% of consignments from Côte d'Ivoire and 50% from Ghana are inspected and
-        sampled.
+        Extra border checks for Sudan dyes: 50% of palm oil consignments from Ghana are inspected and sampled, and 30%
+        of those from Côte d'Ivoire that are packed for direct human consumption.
       pl: >-
-        Dodatkowe kontrole graniczne pod kątem barwników Sudan: sprawdza się 30% przesyłek z Wybrzeża Kości Słoniowej
-        i 50% z Ghany.
+        Dodatkowe kontrole graniczne pod kątem barwników Sudan: sprawdza się 50% przesyłek oleju palmowego z Ghany i
+        30% przesyłek z Wybrzeża Kości Słoniowej, jeśli olej jest zapakowany do bezpośredniego spożycia.
     source: exp-colours-reg-2019-1793
 priority:
   severity: 3

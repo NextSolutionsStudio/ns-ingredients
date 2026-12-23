@@ -97,8 +97,12 @@ rules:
       en: Five more phthalates in clothing
       pl: Pięć kolejnych ftalanów w odzieży
     detail:
-      en: "At most 1,000 mg/kg, alone or together with other phthalates classed as impairing reproduction."
-      pl: "Najwyżej 1000 mg/kg, osobno lub razem z innymi ftalanami sklasyfikowanymi jako zaburzające rozrodczość."
+      en: >-
+        May not be sold with 1,000 mg/kg or more, alone or together with other phthalates classed as impairing
+        reproduction.
+      pl: >-
+        Nie wolno jej sprzedawać, jeśli zawiera 1000 mg/kg lub więcej, osobno lub razem z innymi ftalanami
+        sklasyfikowanymi jako zaburzające rozrodczość.
     since: "2020-11-01"
     source: exp-reg-2018-1513
 priority:

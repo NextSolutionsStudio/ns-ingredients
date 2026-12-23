@@ -94,11 +94,13 @@ rules:
     status: restricted
     detail:
       en: >-
-        Maximum levels of inorganic arsenic in mg/kg: white rice 0.15, parboiled and brown rice 0.25, rice flour 0.25,
-        rice cakes, wafers, crackers and flakes 0.30, rice for baby food 0.10, rice drinks 0.030.
+        Maximum levels of inorganic arsenic in mg/kg: white rice that is not parboiled 0.15, parboiled and brown rice
+        0.25, rice flour 0.25, rice cakes, wafers, crackers and flakes 0.30, rice for baby food 0.10, rice drinks
+        0.030.
       pl: >-
-        Najwyższe dopuszczalne poziomy arsenu nieorganicznego w mg/kg: ryż biały 0,15, parzony i brązowy 0,25, mąka
-        ryżowa 0,25, wafle, krakersy i płatki ryżowe 0,30, ryż do żywności dla niemowląt 0,10, napoje ryżowe 0,030.
+        Najwyższe dopuszczalne poziomy arsenu nieorganicznego w mg/kg: ryż biały nieparzony 0,15, parzony i brązowy
+        0,25, mąka ryżowa 0,25, wafle, krakersy i płatki ryżowe 0,30, ryż do żywności dla niemowląt 0,10, napoje
+        ryżowe 0,030.
     source: exp-food-reg-2023-915
   - jurisdiction: UK
     status: advice

@@ -84,8 +84,10 @@ rules:
       en: "Clothing, footwear and textiles in similar contact with skin"
       pl: "Odzież, obuwie i tekstylia o podobnym kontakcie ze skórą"
     detail:
-      en: At most 75 mg/kg.
-      pl: Najwyżej 75 mg/kg.
+      en: >-
+        May not be sold with 75 mg/kg or more.
+      pl: >-
+        Nie wolno ich sprzedawać, jeśli zawierają 75 mg/kg lub więcej.
     since: "2020-11-01"
     source: exp-reg-2018-1513
   - jurisdiction: EU
@@ -94,8 +96,10 @@ rules:
       en: "Jackets, coats and upholstery"
       pl: "Kurtki, płaszcze i tapicerka"
     detail:
-      en: The same 75 mg/kg. Until then the limit was 300 mg/kg.
-      pl: Te same 75 mg/kg. Wcześniej limit wynosił 300 mg/kg.
+      en: >-
+        The same threshold of 75 mg/kg. Until then it was 300 mg/kg.
+      pl: >-
+        Ten sam próg 75 mg/kg. Wcześniej wynosił 300 mg/kg.
     since: "2023-11-01"
     source: exp-reg-2018-1513
   - jurisdiction: EU

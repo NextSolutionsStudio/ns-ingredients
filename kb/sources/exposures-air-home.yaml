@@ -376,14 +376,6 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2014/1297/oj
     licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
     accessed: 2026-12-23
-  - id: exp-ec-laundry-capsules-2015
-    type: reference
-    title: "Stricter EU rules on laundry capsules and lamp oil protect small children from poisoning"
-    publisher: "European Commission"
-    year: 2015
-    url: https://ec.europa.eu/newsroom/growth/items/48607/
-    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
-    accessed: 2026-12-23
   - id: exp-day-2019-npis-capsules
     type: observational
     title: "A review of 4652 exposures to liquid laundry detergent capsules reported to the United Kingdom National Poisons Information Service 2008-2018"

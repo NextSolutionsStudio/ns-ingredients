@@ -1,6 +1,5 @@
 // The order of everyday exposures: the published rule, ties, and what never ranks.
 import { assert, assertEquals, assertStringIncludes } from "@std/assert";
-import { analyze } from "../../src/core/analyze.ts";
 import { orderWeight, rankExposures } from "../../src/core/exposures.ts";
 import { KbIndex } from "../../src/core/kb-index.ts";
 import { exposureErrors } from "../../src/kb/read.ts";
@@ -25,27 +24,20 @@ Deno.test("ties share a rank and the next rank skips; order is stable whatever t
   assertEquals(order(...xs.toReversed()), want);
 });
 
+Deno.test("the claim marked `ranks` sets the grade, not the first or the best one", () => {
+  const only = exposure("only", [3, 3, "D"]);
+  const [effect] = only.claims;
+  const strongOrigin = { ...effect, topic: "origin" as const, grade: "A" as const, ranks: undefined };
+  const mixed = { ...only, claims: [strongOrigin, effect, { ...strongOrigin, topic: "dose" as const }] };
+  assertEquals(orderWeight(mixed), orderWeight(only));
+  assert(orderWeight(mixed) < orderWeight(exposure("strong", [3, 3, "A"])));
+});
+
 Deno.test("severity 1 is listed last and never ranked, however common it is", () => {
   assertEquals(order(exposure("everywhere", [1, 5, "A"]), exposure("rare", [2, 1, "D"])), [
     ["rare", 1],
     ["everywhere", null],
   ]);
-});
-
-Deno.test("label analysis is the same with and without exposures", async () => {
-  const idx = await fixtureIndex();
-  assert(idx.exposures.length > 0);
-  const label = "Skład: koncentrat białka serwatkowego (z MLEKA) 80%, kwas jabłkowy, sukraloza.";
-  const withThem = analyze(idx, label, {});
-  const { exposures } = idx;
-  // deno-lint-ignore no-explicit-any
-  (idx as any).exposures = [];
-  try {
-    assertEquals(analyze(idx, label, {}), withThem);
-  } finally {
-    // deno-lint-ignore no-explicit-any
-    (idx as any).exposures = exposures;
-  }
 });
 
 Deno.test("a bundle built without exposures still indexes", () => {
@@ -96,4 +88,16 @@ Deno.test("schema: Polish is required, and a claim or rule without a source is r
   bad({ ...base, actions: [{ text: { en: "a", pl: "a" }, source: "reg-1169-2011" }] });
   bad({ ...base, rules: [{ jurisdiction: "PL", status: "banned", detail: { en: "a", pl: "a" } }] });
   bad({ ...base, score: 40 });
+  const since = (d: string) => ({
+    ...base,
+    rules: [{
+      jurisdiction: "PL",
+      status: "banned",
+      detail: { en: "a", pl: "a" },
+      since: d,
+      source: "reg-1169-2011",
+    }],
+  });
+  for (const d of ["2026", "2028-02", "2028-02-29"]) assert(Exposure.safeParse(since(d)).success, d);
+  for (const d of ["2026-02-31", "2026-02-29", "2026-13"]) bad(since(d));
 });

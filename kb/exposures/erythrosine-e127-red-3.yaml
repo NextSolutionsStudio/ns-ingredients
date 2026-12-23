@@ -96,17 +96,20 @@ rules:
     scope: { en: in medicines taken by mouth, pl: w lekach doustnych }
     detail:
       en: >-
-        The authorisation ends on this date. In August 2026 the FDA rejected a manufacturer's objection and confirmed
-        it.
+        The authorisation ends on 18 January 2028. In August 2026 the FDA rejected a manufacturer's objection and
+        confirmed it.
       pl: >-
-        Tego dnia kończy się dopuszczenie. W sierpniu 2026 r. FDA odrzuciła sprzeciw producenta i potwierdziła termin.
+        Dopuszczenie kończy się 18 stycznia 2028 r. W sierpniu 2026 r. FDA odrzuciła sprzeciw producenta i
+        potwierdziła termin.
     since: "2028-01-18"
     source: exp-colours-fr-red3-2026
   - jurisdiction: US-CA
     status: banned
     detail:
-      en: Food containing it may not be made or sold in California from this date.
-      pl: Od tego dnia w Kalifornii nie wolno produkować ani sprzedawać żywności, która go zawiera.
+      en: >-
+        From 1 January 2027 food containing it may not be made or sold in California.
+      pl: >-
+        Od 1 stycznia 2027 r. w Kalifornii nie wolno produkować ani sprzedawać żywności, która go zawiera.
     since: "2027-01-01"
     source: exp-colours-ca-ab418-signing-2023
   - jurisdiction: US-WV

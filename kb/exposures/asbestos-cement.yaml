@@ -68,11 +68,11 @@ claims:
     grade: A
     note:
       en: >-
-        An asbestos roof does not have to come off at once. Material in good condition is usually best left alone. The Polish
-        condition assessment decides: urgent removal or securing, or a new check in one or five years.
+        An asbestos roof does not have to come off at once. The US EPA says that material in good condition generally releases no fibres unless it is disturbed. In Poland an official condition assessment decides: urgent removal or
+        securing, or a new check in one or five years.
       pl: >-
-        Dachu z eternitu nie trzeba zrywać natychmiast. Materiał w dobrym stanie zwykle najlepiej zostawić w spokoju.
-        Rozstrzyga urzędowa ocena stanu: pilne usunięcie lub zabezpieczenie albo ponowna ocena za rok lub za pięć lat.
+        Prawo nie nakazuje natychmiast zrywać dachu z eternitu. Według amerykańskiej EPA materiał w dobrym stanie na ogół nie uwalnia włókien, dopóki się go nie naruszy. W Polsce rozstrzyga urzędowa ocena stanu: pilne usunięcie lub
+        zabezpieczenie albo ponowna ocena za rok lub za pięć lat.
     sources:
       - { id: exp-epa-asbestos-home }
       - { id: exp-mrit-asbestos, locator: "Jak postępować z wyrobami zawierającymi azbest" }
@@ -94,11 +94,13 @@ rules:
       pl: narażenie w pracy
     detail:
       en: >-
-        No more than 0.01 fibres per cm³ of air as an 8-hour average. Methods that also see thinner fibres are
-        required by the end of 2029.
+        No more than 0.01 fibres per cm³ of air as an 8-hour average. From 21 December 2029 the limit is either 0.01
+        with fibres thinner than 0.2 µm counted too, or 0.002 without them, depending on the counting method a country
+        uses.
       pl: >-
-        Najwyżej 0,01 włókna na cm³ powietrza jako średnia z 8 godzin. Do końca 2029 r. trzeba przejść na metody,
-        które widzą też cieńsze włókna.
+        Najwyżej 0,01 włókna na cm³ powietrza jako średnia z 8 godzin. Od 21 grudnia 2029 r. limit wynosi albo 0,01 z
+        doliczeniem włókien cieńszych niż 0,2 µm, albo 0,002 bez nich, zależnie od metody liczenia przyjętej w danym
+        kraju.
     since: "2025-12-21"
     source: exp-dir-2023-2668
   - jurisdiction: PL

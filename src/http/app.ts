@@ -482,12 +482,15 @@ export function createApp(deps: AppDeps) {
       fnv1a(c.req.url + "|" + (c.req.header("accept-language") ?? ""))
     }"`;
     if (c.req.header("if-none-match") === tag) {
+      c.header("vary", "Accept-Language", { append: true });
       return c.body(null, 304, { etag: tag, "cache-control": "private, max-age=300" });
     }
     await next();
     if (c.res.status === 200) {
       c.header("etag", tag);
       c.header("cache-control", "private, max-age=300");
+      // Without it a cache answers a Polish request with the English body for as long as max-age lasts.
+      c.header("vary", "Accept-Language", { append: true });
       c.header("x-kb-version", deps.index().version);
     }
   };
@@ -784,7 +787,7 @@ export function createApp(deps: AppDeps) {
       },
       responses: {
         200: { description: "Exposure", content: { "application/json": { schema: S.Exposure } } },
-        ...problemResponses(401, 403, 404, 429),
+        ...problemResponses(400, 401, 403, 404, 429),
       },
     }),
     (c) => {

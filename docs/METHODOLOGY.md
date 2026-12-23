@@ -166,7 +166,8 @@ When `carbohydrate_g` is declared, `nutrition.glycemic_load` estimates GL = GI Ã
 
 `kb/exposures/` covers things people meet in daily life, most of them not on a food label: carbon monoxide, smog,
 fabric finishes, receipts, cosmetics, drinking water. `GET /v1/exposures` returns them in order of priority. This
-layer is separate from label analysis: `POST /v1/analyze` never reads it, and no product is ranked by it.
+layer is separate from label analysis: `POST /v1/analyze` never reads it, and no product is ranked by it. Both
+share one knowledge base, so a change to an exposure changes the `kb_version` an analysis reports, not its findings.
 
 **Claims.** Each entry has cited claims with the same certainty, kind and grade as an ingredient's, on four topics:
 where the exposure comes from, what it does, the dose, and what is commonly believed but not shown (there, `certainty`

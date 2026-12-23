@@ -28,8 +28,8 @@ claims:
     sources: [{ id: exp-day-2019-capsules-review, locator: "abstract" }]
   - topic: effect
     certainty: yes
-    kind: fact
-    grade: A
+    kind: estimate
+    grade: C
     ranks: true
     population: [children]
     note:
@@ -43,7 +43,6 @@ claims:
         jedna osoba zmarła. Z 646 kontaktów z okiem 21 uszkodziło rogówkę.
     sources:
       - { id: exp-day-2019-npis-capsules, locator: "abstract, Results" }
-      - { id: exp-ec-laundry-capsules-2015 }
   - topic: dose
     certainty: yes
     kind: estimate

@@ -39,10 +39,10 @@ claims:
     population: [general, children, older_people, pregnancy]
     note:
       en: >-
-        IARC lists outdoor air pollution and particulate matter as causes of lung cancer (Group 1), with risk rising with
-        exposure. Of the deaths WHO attributes to outdoor air, 68% are from heart disease and stroke, 14% from COPD, 14%
-        from lower respiratory infections and 4% from lung cancer. Ill or older people, pregnant women and small children
-        are the most sensitive.
+        IARC lists outdoor air pollution and particulate matter as causes of lung cancer (Group 1), with risk rising
+        with exposure. Of the deaths WHO attributes to outdoor air, 68% are from ischaemic heart disease and stroke,
+        14% from COPD, 14% from lower respiratory infections and 4% from lung cancer. Ill or older people, pregnant
+        women and small children are the most sensitive.
       pl: >-
         IARC uznaje zanieczyszczenie powietrza i pył zawieszony za przyczynę raka płuca (grupa 1), a ryzyko rośnie wraz
         z narażeniem. Wśród zgonów przypisywanych przez WHO powietrzu zewnętrznemu 68% to choroba niedokrwienna serca
@@ -78,12 +78,12 @@ claims:
       en: >-
         The death figures are not counted cases but model estimates with a range. The 2025 edition gave 25,268 (95% CI
         19,302–28,170) for Poland in 2023. In November 2026 the EEA changed its method, which raised the numbers for
-        every year, so that figure is superseded and editions should not be compared.
+        every year, so that figure is superseded and editions are not comparable.
       pl: >-
         Liczby zgonów to nie policzone przypadki, lecz szacunki z modelu, podawane z przedziałem. Wydanie z 2025 r.
         wskazywało dla Polski 25 268 zgonów w 2023 r. (95% CI 19 302–28 170). W listopadzie 2026 r. EEA zmieniła
-        metodę, co podniosło liczby dla każdego roku, więc ta wartość jest już nieaktualna, a wydań nie należy
-        porównywać.
+        metodę, co podniosło liczby dla każdego roku, więc ta wartość jest już nieaktualna, a wydania nie są
+        porównywalne.
     sources:
       - { id: exp-eea-country-facts-2025, locator: "Poland" }
       - { id: exp-eea-poland-air-2025 }
@@ -93,11 +93,12 @@ rules:
     status: restricted
     detail:
       en: >-
-        The yearly PM2.5 limit drops to 10 µg/m³ (25 µg/m³ before that) and 1 ng/m³ of benzo[a]pyrene turns from a target
-        into a binding limit. Member states may postpone the deadline for particular zones.
+        From 1 January 2030 the yearly PM2.5 limit drops to 10 µg/m³ (25 µg/m³ before that) and 1 ng/m³ of
+        benzo[a]pyrene turns from a target into a binding limit. Member states may postpone the deadline for
+        particular zones.
       pl: >-
-        Roczny limit PM2,5 spada do 10 µg/m³ (wcześniej 25 µg/m³), a 1 ng/m³ benzo[a]pirenu z poziomu docelowego staje się
-        wiążącym limitem. Państwa mogą odroczyć termin dla wybranych stref.
+        Od 1 stycznia 2030 r. roczny limit PM2,5 spada do 10 µg/m³ (wcześniej 25 µg/m³), a 1 ng/m³ benzo[a]pirenu z
+        poziomu docelowego staje się wiążącym limitem. Państwa mogą odroczyć termin dla wybranych stref.
     since: "2030-01-01"
     source: exp-dir-2024-2881
   - jurisdiction: PL

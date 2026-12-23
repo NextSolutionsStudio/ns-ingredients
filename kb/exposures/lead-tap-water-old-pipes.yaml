@@ -72,7 +72,7 @@ claims:
       pl: >-
         Gotowanie nie usuwa ołowiu z wody.
     sources:
-      - { id: exp-body-water-epa-lead-water, locator: "Use cold water" }
+      - { id: exp-body-water-epa-lead-water, locator: "section on cold water" }
   - topic: misconception
     certainty: maybe
     kind: estimate
@@ -98,7 +98,6 @@ rules:
       pl: >-
         Limit w wodzie do spożycia: 10 µg/l, a najpóźniej od 12 stycznia 2036 r. 5 µg/l. Po tej dacie niższy limit
         obowiązuje w miejscu dostarczenia wody do budynku; w instalacji wewnętrznej 5 µg/l pozostaje celem.
-    since: "2023-01-12"
     source: exp-drinks-dir-2020-2184
   - jurisdiction: PL
     status: restricted
@@ -108,7 +107,6 @@ rules:
       pl: >-
         Rozporządzenie Ministra Zdrowia ustala te same limity: 10 µg/l obecnie i 5 µg/l najpóźniej od 12 stycznia 2036
         r.
-    since: "2026-06-24"
     source: exp-body-water-dzu-2026-748
   - jurisdiction: PL
     status: restricted
