@@ -1,0 +1,153 @@
+id: synthetic-fabric-melt-burns
+category: clothing
+name:
+  en: Polyester and nylon clothes near an open flame
+  pl: Ubrania z poliestru i nylonu przy otwartym ogniu
+summary:
+  en: >-
+    Polyester and nylon are harder to set alight than cotton, but they melt and drip, and melted fabric can stick to
+    the skin and make a burn worse. Burns from clothing are uncommon but severe. In Australian hospital data the most
+    common causes were campfires and bonfires, then cooking.
+  pl: >-
+    Poliester i nylon trudniej podpalić niż bawełnę, ale topią się i kapią, a stopiona tkanina może przywrzeć do skóry
+    i pogorszyć oparzenie. Oparzenia od ubrań są rzadkie, ale ciężkie. W australijskich danych szpitalnych najczęstszą
+    przyczyną było ognisko, a na drugim miejscu gotowanie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Cotton and viscose catch fire easily and burn fast. Polyester and nylon are harder to light, but they tend to
+        melt and drip, and sometimes go out once the flame is taken away. In a cotton–polyester blend the charred
+        cotton holds the melting polyester, which keeps burning.
+      pl: >-
+        Bawełna i wiskoza łatwo się zapalają i szybko płoną. Poliester i nylon trudniej podpalić, za to zwykle topią
+        się i kapią, a czasem gasną po odsunięciu płomienia. W mieszance bawełny z poliestrem zwęglona bawełna
+        zatrzymuje topiący się poliester, który pali się dalej.
+    sources:
+      - { id: exp-textiles-health-canada-flammability, locator: "fibre groups; blends" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        The US workplace safety agency warns that melted polyester or nylon can stick to the skin, pass on heat
+        quickly and make a burn worse, even when it is not the layer next to the skin. In one Indian burn unit 76 of
+        114 patients in synthetic clothes had burns over more than half of the body, against 12 of 46 in cotton. Many
+        wore long, loose garments, so the fabric is not the only explanation.
+      pl: >-
+        Amerykański urząd bezpieczeństwa pracy ostrzega, że stopiony poliester lub nylon może przywrzeć do skóry,
+        szybko oddawać jej ciepło i pogorszyć oparzenie, nawet jeśli nie jest warstwą przy ciele. Na jednym z
+        indyjskich oddziałów oparzeń ponad połowę ciała miało oparzone 76 ze 114 osób w odzieży syntetycznej i 12 z 46
+        w bawełnianej. Wiele z nich nosiło długie, luźne ubrania, więc materiał nie tłumaczy wszystkiego.
+    sources:
+      - { id: exp-textiles-osha-1910-269, locator: "Appendix E, section IV" }
+      - { id: exp-textiles-burns-india-2019, locator: "Table 4" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        New South Wales in Australia recorded 541 hospital admissions for burns from clothing in 1998–2013, falling by
+        about 4% a year. A campfire or bonfire was the most common cause, then cooking. An accelerant was used in 27%
+        of cases, and a loose skirt or dress was involved in 8%.
+      pl: >-
+        W Nowej Południowej Walii w Australii w latach 1998–2013 odnotowano 541 przyjęć do szpitala z powodu oparzeń
+        od odzieży, a ich liczba malała o około 4% rocznie. Najczęstszą przyczyną było ognisko, potem gotowanie. W 27%
+        przypadków użyto środka przyspieszającego palenie, a w 8% w grę wchodziła luźna spódnica lub sukienka.
+    sources:
+      - { id: exp-textiles-burns-nsw-2015, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Cotton is not fireproof: Health Canada lists it among the fabrics that light readily. British nightwear rules
+        treat fabric made only of fibres that melt as passing the flame test, while pyjamas that fail it must carry
+        the label "KEEP AWAY FROM FIRE".
+      pl: >-
+        Bawełna nie jest ognioodporna: kanadyjski resort zdrowia zalicza ją do tkanin łatwo zapalnych. Brytyjskie
+        przepisy o bieliźnie nocnej uznają, że tkanina wyłącznie z topliwych włókien spełnia próbę palności, a piżama,
+        która jej nie spełnia, musi mieć etykietę „KEEP AWAY FROM FIRE” (trzymać z dala od ognia).
+    sources:
+      - { id: exp-textiles-health-canada-flammability, locator: "fibre groups" }
+      - { id: exp-textiles-uk-nightwear-1985, locator: "reg. 5(2); Schedule 2" }
+rules:
+  - jurisdiction: UK
+    status: restricted
+    scope:
+      en: Nightwear
+      pl: Bielizna nocna
+    detail:
+      en: >-
+        Children's nightdresses and dressing gowns must be made of fabric that passes a flammability test. Pyjamas,
+        baby garments and adult nightwear must carry a flammability label.
+      pl: >-
+        Dziecięce koszule nocne i szlafroki muszą być z tkanin, które spełniają próbę palności. Piżamy, ubranka
+        niemowlęce i bielizna nocna dla dorosłych muszą mieć etykietę o palności.
+    since: "1987-03-01"
+    source: exp-textiles-uk-nightwear-1985
+  - jurisdiction: US
+    status: restricted
+    scope:
+      en: "Children's sleepwear"
+      pl: Dziecięca odzież do spania
+    detail:
+      en: >-
+        Sleepwear up to size 6X must pass a flame test. Garments cut to fit closely and those for babies up to nine
+        months are exempt.
+      pl: >-
+        Odzież do spania do rozmiaru 6X musi przejść próbę płomienia. Wyjątkiem są ubrania ściśle przylegające i
+        ubranka dla niemowląt do dziewięciu miesięcy.
+    source: exp-textiles-us-cfr-1615
+  - jurisdiction: US
+    status: restricted
+    scope:
+      en: Work on electric power lines and plants
+      pl: Praca przy sieciach i urządzeniach elektroenergetycznych
+    detail:
+      en: >-
+        Workers exposed to flames or electric arcs may not wear clothes that could melt onto the skin. The rule names
+        acetate, nylon, polyester, rayon and polypropylene, also in blends, unless the risk has been removed.
+      pl: >-
+        Pracownicy narażeni na płomień lub łuk elektryczny nie mogą nosić ubrań, które mogłyby stopić się na skórze.
+        Przepis wymienia acetat, nylon, poliester, wiskozę i polipropylen, także w mieszankach, chyba że ryzyko
+        usunięto.
+    source: exp-textiles-osha-1910-269
+actions:
+  - text:
+      en: >-
+        Near open flames, avoid polyester and nylon, even under another layer. US rules bar them for power workers
+        exposed to flames, unless specially treated.
+      pl: >-
+        Przy otwartym ogniu unikaj poliestru i nylonu, także pod inną warstwą. Przepisy w USA zakazują ich, jeśli nie
+        są specjalnie zabezpieczone, pracownikom energetyki narażonym na płomienie.
+    source: exp-textiles-osha-1910-269
+  - text:
+      en: Keep loose clothing away from open flames and do not pour an accelerant on a fire.
+      pl: Trzymaj luźne ubrania z dala od otwartego ognia i nie dolewaj do niego podpałki.
+    source: exp-textiles-burns-nsw-2015
+priority:
+  severity: 5
+  exposure: 1
+  ease: 4
+  basis:
+    en: >-
+      Burns from burning clothes can be severe, but they are uncommon. What the fabric adds is less certain than the
+      burn itself, because the comparison comes from one hospital. Choosing other clothes near a flame is one habit.
+    pl: >-
+      Oparzenia od płonącej odzieży bywają ciężkie, ale zdarzają się rzadko. Udział samego materiału jest mniej pewny
+      niż samo oparzenie, bo porównanie pochodzi z jednego szpitala. Inne ubranie przy ogniu to jeden nawyk.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EN 14878 (burning behaviour of children's nightwear) is the European standard; it is voluntary and was seen only as cited by BfR 2012, so it is not listed as a rule."
+  - "No Polish or EU count of clothing burns by fabric was found."
+  - "The Health Canada guide was read through a fetch tool that returned its passages, not as a full text."

@@ -1,0 +1,802 @@
+# Citations for the everyday exposures of the air and home categories (kb/exposures). Same schema as kb/sources.yaml.
+sources:
+  - id: exp-rcb-czad
+    type: reference
+    title: "Czad (Baza zagrożeń)"
+    publisher: Rządowe Centrum Bezpieczeństwa
+    url: https://www.gov.pl/web/baza-zagrozen/czad2
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kgpsp-detectors-2024
+    type: reference
+    title: "Czujki dymu i tlenku węgla mogą uratować życie!"
+    publisher: Komenda Główna Państwowej Straży Pożarnej
+    year: 2024
+    url: https://www.gov.pl/web/kgpsp/czujki-dymu-i-tlenku-wegla-moga-uratowac-zycie
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kmpsp-wroclaw-co
+    type: reference
+    title: "Czujka na straży Twojego bezpieczeństwa!"
+    publisher: Komenda Miejska Państwowej Straży Pożarnej we Wrocławiu
+    url: https://www.gov.pl/web/kmpsp-wroclaw/czujka-na-strazy-twojego-bezpieczenstwa-1
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dzu-2024-1716
+    type: regulation
+    title: "Rozporządzenie MSWiA z dnia 21 listopada 2024 r. zmieniające rozporządzenie w sprawie ochrony przeciwpożarowej budynków (Dz.U. 2024 poz. 1716)"
+    publisher: Dziennik Ustaw
+    year: 2024
+    url: https://api.sejm.gov.pl/eli/acts/DU/2024/1716/text.html
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-eea-country-facts-2025
+    type: dataset
+    title: "Air pollution country fact sheets 2025: quick country facts"
+    publisher: "European Environment Agency"
+    year: 2025
+    url: https://www.eea.europa.eu/en/topics/in-depth/air-pollution/air-pollution-country-fact-sheets-2025/quick-country-facts
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-eea-poland-air-2025
+    type: reference
+    title: "Europe's environment 2025: Poland — Health impacts of air pollution"
+    publisher: "European Environment Agency"
+    year: 2025
+    url: https://www.eea.europa.eu/en/europe-environment-2025/countries/poland/health-impacts-of-air-pollution
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-eea-pm25-deaths-2026
+    type: reference
+    title: "Updated data shows over 220,000 premature deaths attributable to fine particle air pollution"
+    publisher: "European Environment Agency"
+    year: 2026
+    url: https://www.eea.europa.eu/en/newsroom/news/updated-data-shows-over-220-000-premature-deaths-attributable-to-fine-particle-air-pollution
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-who-ambient-air
+    type: reference
+    title: "Ambient (outdoor) air pollution (fact sheet)"
+    publisher: "World Health Organization"
+    url: https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-iarc-pr221-2013
+    type: reference
+    title: "IARC: Outdoor air pollution a leading environmental cause of cancer deaths (Press Release N° 221)"
+    publisher: "International Agency for Research on Cancer"
+    year: 2013
+    url: https://www.iarc.who.int/wp-content/uploads/2018/07/pr221_E.pdf
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dir-2024-2881
+    type: regulation
+    title: "Directive (EU) 2024/2881 of the European Parliament and of the Council on ambient air quality and cleaner air for Europe (recast)"
+    publisher: "EUR-Lex"
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/dir/2024/2881/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-gios-zones-2024
+    type: dataset
+    title: "Ocena jakości powietrza w strefach w Polsce za rok 2024. Załączniki A–D"
+    publisher: "Główny Inspektorat Ochrony Środowiska"
+    year: 2025
+    url: https://powietrze.gios.gov.pl/pjp/documents/download/121633
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-gios-index-health
+    type: reference
+    title: "Informacje zdrowotne — Indeks Jakości Powietrza"
+    publisher: "Główny Inspektorat Ochrony Środowiska"
+    url: https://powietrze.gios.gov.pl/pjp/content/health_informations
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-mkis-antismog
+    type: reference
+    title: "Uchwały antysmogowe"
+    publisher: "Ministerstwo Klimatu i Środowiska"
+    year: 2025
+    url: https://www.gov.pl/web/klimat/uchwaly-antysmogowe
+    licence: "CC BY-SA 4.0 (gov.pl); facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-wroclaw-boilers-2024
+    type: reference
+    title: "Uchwała antysmogowa. Co się zmieni od 1 lipca? Rozmawiamy z Piotrem Szeredą ze Straży Miejskiej"
+    publisher: "Urząd Miejski Wrocławia (wroclaw.pl)"
+    year: 2024
+    url: https://www.wroclaw.pl/zielony-wroclaw/uchwala-antysmogowa-co-sie-zmieni-od-1-lipca-2024-rozmowa
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-wroclaw-antismog-2018
+    type: reference
+    title: "Kampania „Małe kroki, wielkie zmiany”. Krok V: stosuj przepisy uchwały antysmogowej"
+    publisher: "Urząd Miejski Wrocławia (wroclaw.pl)"
+    url: https://www.wroclaw.pl/zielony-wroclaw/kampania-male-kroki-wielkie-zmiany-krok-v-stosuj-przepisy-uchwaly-antysmogowej
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Marked by the site as an archived article (over 5 years old)."
+  - id: exp-epa-air-cleaners
+    type: reference
+    title: "Guide to Air Cleaners in the Home"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-who-radon
+    type: reference
+    title: "Radon (fact sheet)"
+    publisher: "World Health Organization"
+    year: 2023
+    url: https://www.who.int/news-room/fact-sheets/detail/radon-and-health
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-darby-2006-radon
+    type: systematic_review
+    title: "Residential radon and lung cancer — detailed results of a collaborative analysis of individual data on 7148 persons with lung cancer and 14,208 persons without lung cancer from 13 epidemiologic studies in Europe"
+    publisher: "Scandinavian Journal of Work, Environment & Health"
+    year: 2006
+    url: https://pubmed.ncbi.nlm.nih.gov/16538937/
+    pmid: "16538937"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dir-2013-59-euratom
+    type: regulation
+    title: "Council Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation"
+    publisher: "EUR-Lex"
+    year: 2013
+    url: https://eur-lex.europa.eu/eli/dir/2013/59/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-paa-radon-law
+    type: reference
+    title: "Poznaj radon: Prawo"
+    publisher: "Państwowa Agencja Atomistyki"
+    url: https://www.gov.pl/web/poznajradon/prawo
+    licence: "CC BY-SA 4.0 (gov.pl); facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-paa-radon-qa
+    type: reference
+    title: "Poznaj radon: Pytania i odpowiedzi"
+    publisher: "Państwowa Agencja Atomistyki"
+    url: https://www.gov.pl/web/poznajradon/pytania-i-odpowiedzi
+    licence: "CC BY-SA 4.0 (gov.pl); facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dzu-2020-1139
+    type: regulation
+    title: "Rozporządzenie Ministra Zdrowia z dnia 18 czerwca 2020 r. w sprawie terenów, na których średnioroczne stężenie promieniotwórcze radonu w powietrzu wewnątrz pomieszczeń w znacznej liczbie budynków może przekraczać poziom odniesienia (Dz.U. 2020 poz. 1139)"
+    publisher: "Dziennik Ustaw"
+    year: 2020
+    url: https://api.sejm.gov.pl/eli/acts/DU/2020/1139/text.html
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-epa-radon-action-level
+    type: reference
+    title: "What is EPA's Action Level for Radon and What Does it Mean?"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-hosgood-2010-solid-fuel
+    type: systematic_review
+    title: "In-home coal and wood use and lung cancer risk: a pooled analysis of the International Lung Cancer Consortium"
+    publisher: "Environmental Health Perspectives"
+    year: 2010
+    url: https://doi.org/10.1289/ehp.1002217
+    doi: 10.1289/ehp.1002217
+    pmid: "20846923"
+    licence: "Public domain (Environmental Health Perspectives)"
+    accessed: 2026-12-23
+  - id: exp-mehta-2023-wood-burning
+    type: observational
+    title: "Indoor wood-burning from stoves and fireplaces and incident lung cancer among Sister Study participants"
+    publisher: "Environment International"
+    year: 2023
+    url: https://doi.org/10.1016/j.envint.2023.108128
+    doi: 10.1016/j.envint.2023.108128
+    pmid: "37542784"
+    licence: "CC BY-NC-ND"
+    accessed: 2026-12-23
+  - id: exp-reg-2015-1185
+    type: regulation
+    title: "Commission Regulation (EU) 2015/1185 implementing Directive 2009/125/EC with regard to ecodesign requirements for solid fuel local space heaters"
+    publisher: "EUR-Lex"
+    year: 2015
+    url: https://eur-lex.europa.eu/eli/reg/2015/1185/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-epa-combustion-products
+    type: reference
+    title: "Sources of Combustion Products (indoor air quality)"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/indoor-air-quality-iaq/sources-combustion-products
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-epa-wood-smoke
+    type: reference
+    title: "Wood Smoke and Your Health"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/burnwise/wood-smoke-and-your-health
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+    note: "Historic record; not updated since 30 October 2025."
+  - id: exp-epa-burn-wise
+    type: reference
+    title: "Best Wood-Burning Practices"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/burnwise/best-wood-burning-practices
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+    note: "Historic record; not updated since 30 October 2025."
+  - id: exp-lin-2013-gas-cooking
+    type: systematic_review
+    title: "Meta-analysis of the effects of indoor nitrogen dioxide and gas cooking on asthma and wheeze in children"
+    publisher: "International Journal of Epidemiology"
+    year: 2013
+    url: https://doi.org/10.1093/ije/dyt150
+    doi: 10.1093/ije/dyt150
+    pmid: "23962958"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-wong-2013-isaac-fuels
+    type: observational
+    title: "Cooking fuels and prevalence of asthma: a global analysis of phase three of the International Study of Asthma and Allergies in Childhood (ISAAC)"
+    publisher: "The Lancet Respiratory Medicine"
+    year: 2013
+    url: https://doi.org/10.1016/S2213-2600(13)70073-0
+    doi: 10.1016/S2213-2600(13)70073-0
+    pmid: "24429203"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-puzzolo-2024-gas
+    type: systematic_review
+    title: "Estimated health effects from domestic use of gaseous fuels for cooking and heating in high-income, middle-income, and low-income countries: a systematic review and meta-analyses"
+    publisher: "The Lancet Respiratory Medicine"
+    year: 2024
+    url: https://doi.org/10.1016/S2213-2600(23)00427-7
+    doi: 10.1016/S2213-2600(23)00427-7
+    pmid: "38310914"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-kashtan-2023-benzene
+    type: observational
+    title: "Gas and Propane Combustion from Stoves Emits Benzene and Increases Indoor Air Pollution"
+    publisher: "Environmental Science & Technology"
+    year: 2023
+    url: https://doi.org/10.1021/acs.est.2c09289
+    doi: 10.1021/acs.est.2c09289
+    pmid: "37319002"
+    licence: "CC BY-NC-ND"
+    accessed: 2026-12-23
+  - id: exp-kashtan-2024-no2
+    type: observational
+    title: "Nitrogen dioxide exposure, health outcomes, and associated demographic disparities due to gas and propane combustion by U.S. stoves"
+    publisher: "Science Advances"
+    year: 2024
+    url: https://doi.org/10.1126/sciadv.adm8680
+    doi: 10.1126/sciadv.adm8680
+    pmid: "38701214"
+    licence: "CC BY-NC"
+    accessed: 2026-12-23
+  - id: exp-paulin-2014-no2
+    type: rct
+    title: "Home interventions are effective at decreasing indoor nitrogen dioxide concentrations"
+    publisher: "Indoor Air"
+    year: 2014
+    url: https://doi.org/10.1111/ina.12085
+    doi: 10.1111/ina.12085
+    pmid: "24329966"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-who-damp-2009
+    type: reference
+    title: "WHO publishes first indoor air quality guidelines on dampness and mould"
+    publisher: "WHO Regional Office for Europe"
+    year: 2009
+    url: https://www.who.int/europe/news/item/16-07-2009-who-publishes-first-indoor-air-quality-guidelines-on-dampness-and-mouldair
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-mendell-2011-damp
+    type: systematic_review
+    title: "Respiratory and allergic health effects of dampness, mold, and dampness-related agents: a review of the epidemiologic evidence"
+    publisher: "Environmental Health Perspectives"
+    year: 2011
+    url: https://doi.org/10.1289/ehp.1002410
+    doi: 10.1289/ehp.1002410
+    pmid: "21269928"
+    licence: "Public domain (Environmental Health Perspectives)"
+    accessed: 2026-12-23
+  - id: exp-groot-2023-damp
+    type: systematic_review
+    title: "Exposure to residential mold and dampness and the associations with respiratory tract infections and symptoms thereof in children in high income countries: A systematic review and meta-analyses of epidemiological studies"
+    publisher: "Paediatric Respiratory Reviews"
+    year: 2023
+    url: https://doi.org/10.1016/j.prrv.2023.06.003
+    doi: 10.1016/j.prrv.2023.06.003
+    pmid: "37482434"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-uk-damp-guidance
+    type: reference
+    title: "Understanding and addressing the health risks of damp and mould in the home"
+    publisher: "UK Government (GOV.UK)"
+    url: https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-uk-awaabs-law-2026
+    type: reference
+    title: "Awaab's Law Phase 2: Guidance for social landlords"
+    publisher: "Ministry of Housing, Communities and Local Government"
+    year: 2026
+    url: https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-epa-mold-guide
+    type: reference
+    title: "A Brief Guide to Mold, Moisture and Your Home"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-who-asbestos
+    type: reference
+    title: "Asbestos (fact sheet)"
+    publisher: "World Health Organization"
+    url: https://www.who.int/news-room/fact-sheets/detail/asbestos
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dir-2023-2668
+    type: regulation
+    title: "Directive (EU) 2023/2668 amending Directive 2009/148/EC on the protection of workers from the risks related to exposure to asbestos at work"
+    publisher: "EUR-Lex"
+    year: 2023
+    url: https://eur-lex.europa.eu/eli/dir/2023/2668/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-dzu-1997-628
+    type: regulation
+    title: "Ustawa z dnia 19 czerwca 1997 r. o zakazie stosowania wyrobów zawierających azbest (Dz.U. 1997 nr 101 poz. 628)"
+    publisher: "Dziennik Ustaw"
+    year: 1997
+    url: https://api.sejm.gov.pl/eli/acts/DU/1997/628/text.html
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-mrit-asbestos
+    type: reference
+    title: "Usuwanie azbestu"
+    publisher: "Ministerstwo Rozwoju i Technologii"
+    url: https://www.gov.pl/web/rozwoj-technologia/Usuwanie-azbestu
+    licence: "CC BY-SA 4.0 (gov.pl); facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-baza-azbestowa-howto
+    type: reference
+    title: "Jak usunąć azbest — informacje praktyczne (Baza Azbestowa)"
+    publisher: "Ministerstwo Rozwoju i Technologii"
+    url: https://bazaazbestowa.gov.pl/pl/usuwanie-azbestu/jak-usunac-azbest
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-baza-azbestowa-stats
+    type: dataset
+    title: "Zestawienie statystyczne (Baza Azbestowa)"
+    publisher: "Ministerstwo Rozwoju i Technologii"
+    year: 2026
+    url: https://bazaazbestowa.gov.pl/pl/usuwanie-azbestu/zestawienie-statystyczne/stats
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-epa-asbestos-home
+    type: reference
+    title: "Protect Your Family from Exposures to Asbestos"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-reg-1297-2014
+    type: regulation
+    title: "Commission Regulation (EU) No 1297/2014 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures"
+    publisher: "EUR-Lex"
+    year: 2014
+    url: https://eur-lex.europa.eu/eli/reg/2014/1297/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-ec-laundry-capsules-2015
+    type: reference
+    title: "Stricter EU rules on laundry capsules and lamp oil protect small children from poisoning"
+    publisher: "European Commission"
+    year: 2015
+    url: https://ec.europa.eu/newsroom/growth/items/48607/
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-day-2019-npis-capsules
+    type: observational
+    title: "A review of 4652 exposures to liquid laundry detergent capsules reported to the United Kingdom National Poisons Information Service 2008-2018"
+    publisher: "Clinical Toxicology"
+    year: 2019
+    url: https://doi.org/10.1080/15563650.2019.1590586
+    doi: 10.1080/15563650.2019.1590586
+    pmid: "30892959"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-day-2019-capsules-review
+    type: review
+    title: "Liquid laundry detergent capsules (PODS): a review of their composition and mechanisms of toxicity, and of the circumstances, routes, features, and management of exposure"
+    publisher: "Clinical Toxicology"
+    year: 2019
+    url: https://doi.org/10.1080/15563650.2019.1618466
+    doi: 10.1080/15563650.2019.1618466
+    pmid: "31130018"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-settimi-2018-pods
+    type: observational
+    title: "Surveillance of paediatric exposures to liquid laundry detergent pods in Italy"
+    publisher: "Injury Prevention"
+    year: 2018
+    url: https://doi.org/10.1136/injuryprev-2016-042263
+    doi: 10.1136/injuryprev-2016-042263
+    pmid: "28188147"
+    licence: "CC BY-NC"
+    accessed: 2026-12-23
+  - id: exp-reg-2023-1464
+    type: regulation
+    title: "Commission Regulation (EU) 2023/1464 amending Annex XVII to Regulation (EC) No 1907/2006 as regards formaldehyde and formaldehyde releasers"
+    publisher: "EUR-Lex"
+    year: 2023
+    url: https://eur-lex.europa.eu/eli/reg/2023/1464/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-salthammer-2019-formaldehyde
+    type: review
+    title: "Data on formaldehyde sources, formaldehyde concentrations and air exchange rates in European housings"
+    publisher: "Data in Brief"
+    year: 2019
+    url: https://doi.org/10.1016/j.dib.2018.11.096
+    doi: 10.1016/j.dib.2018.11.096
+    pmid: "30596137"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-yu-2020-formaldehyde-asthma
+    type: systematic_review
+    title: "Association between indoor formaldehyde exposure and asthma: A systematic review and meta-analysis of observational studies"
+    publisher: "Indoor Air"
+    year: 2020
+    url: https://doi.org/10.1111/ina.12657
+    doi: 10.1111/ina.12657
+    pmid: "32080892"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-epa-formaldehyde-protect
+    type: reference
+    title: "Protect Against Exposures to Formaldehyde"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/formaldehyde/protect-against-exposures-formaldehyde
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-epa-composite-wood
+    type: reference
+    title: "Formaldehyde Emission Standards for Composite Wood Products"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-chen-2015-pesticides
+    type: systematic_review
+    title: "Residential Exposure to Pesticide During Childhood and Childhood Cancers: A Meta-Analysis"
+    publisher: "Pediatrics"
+    year: 2015
+    url: https://doi.org/10.1542/peds.2015-0006
+    doi: 10.1542/peds.2015-0006
+    pmid: "26371195"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-bailey-2015-pesticides
+    type: systematic_review
+    title: "Home pesticide exposures and risk of childhood leukemia: Findings from the childhood leukemia international consortium"
+    publisher: "International Journal of Cancer"
+    year: 2015
+    url: https://doi.org/10.1002/ijc.29631
+    doi: 10.1002/ijc.29631
+    pmid: "26061779"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-van-maele-fabry-2011
+    type: systematic_review
+    title: "Residential exposure to pesticides and childhood leukaemia: a systematic review and meta-analysis"
+    publisher: "Environment International"
+    year: 2011
+    url: https://doi.org/10.1016/j.envint.2010.08.016
+    doi: 10.1016/j.envint.2010.08.016
+    pmid: "20889210"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-reg-528-2012
+    type: regulation
+    title: "Regulation (EU) No 528/2012 concerning the making available on the market and use of biocidal products"
+    publisher: "EUR-Lex"
+    year: 2012
+    url: https://eur-lex.europa.eu/eli/reg/2012/528/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-epa-pesticides-indoor
+    type: reference
+    title: "Pesticides' Impact on Indoor Air Quality"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/indoor-air-quality-iaq/pesticides-impact-indoor-air-quality
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-reg-2016-2235
+    type: regulation
+    title: "Commission Regulation (EU) 2016/2235 amending Annex XVII to Regulation (EC) No 1907/2006 (REACH) as regards bisphenol A"
+    publisher: "EUR-Lex"
+    year: 2016
+    url: https://eur-lex.europa.eu/eli/reg/2016/2235/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2022-692
+    type: regulation
+    title: "Commission Delegated Regulation (EU) 2022/692 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures"
+    publisher: "EUR-Lex"
+    year: 2022
+    url: https://eur-lex.europa.eu/eli/reg_del/2022/692/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2016-1179
+    type: regulation
+    title: "Commission Regulation (EU) 2016/1179 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures"
+    publisher: "EUR-Lex"
+    year: 2016
+    url: https://eur-lex.europa.eu/eli/reg/2016/1179/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-hse-thermal-paper-2025
+    type: regulatory_opinion
+    title: "Bisphenol and bisphenol derivative developers in thermal paper (Agency technical report)"
+    publisher: "Health and Safety Executive (UK REACH)"
+    year: 2025
+    url: https://www.hse.gov.uk/REACH/assets/docs/technical-report-bisphenols-in-thermal-paper.pdf
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-hormann-2014-receipts
+    type: observational
+    title: "Holding thermal receipt paper and eating food after using hand sanitizer results in high serum bioactive and urine total levels of bisphenol A (BPA)"
+    publisher: "PLoS ONE"
+    year: 2014
+    url: https://doi.org/10.1371/journal.pone.0110509
+    doi: 10.1371/journal.pone.0110509
+    pmid: "25337790"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-ndaw-2018-cashiers
+    type: observational
+    title: "Occupational exposure of cashiers to bisphenol S via thermal paper"
+    publisher: "Toxicology Letters"
+    year: 2018
+    url: https://doi.org/10.1016/j.toxlet.2018.05.026
+    doi: 10.1016/j.toxlet.2018.05.026
+    pmid: "29800715"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-bag-thermal-paper-2023
+    type: reference
+    title: "Wirksamkeit des 2020 eingeführten Verbots von BPA und BPS in Thermopapier in der Schweiz"
+    publisher: "Bundesamt für Gesundheit BAG"
+    year: 2023
+    url: https://www.anmeldestelle.admin.ch/dam/de/sd-web/xg3hu-BSb6pY/beurteilung-de-effizienz-des-bpa-bps-verbot.pdf
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-miljodir-bisphenols-2026
+    type: reference
+    title: "Bisfenoler – planer om ny restriksjon"
+    publisher: "Miljødirektoratet (Norwegian Environment Agency)"
+    year: 2026
+    url: https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/juni-2026/bisfenoler--planer-om-ny-restriksjon/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-wa-ecology-receipts-2025
+    type: reference
+    title: "Protect Yourself From Toxic Thermal Receipts (Publication 25-04-026)"
+    publisher: "Washington State Department of Ecology"
+    year: 2025
+    url: https://apps.ecology.wa.gov/publications/documents/2504026.pdf
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-air-home-clp-annex-ii
+    type: regulation
+    title: "Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures, Annex II (copy of the EU text on legislation.gov.uk)"
+    publisher: "legislation.gov.uk"
+    year: 2008
+    url: https://www.legislation.gov.uk/eur/2008/1272/annex/II
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+    note: "EUR-Lex (ELI reg/2008/1272/oj) did not serve the full text on the access date, so the UK copy of the EU text was read."
+  - id: exp-ec-hazard-statements-pl
+    type: reference
+    title: "Bezpieczeństwo i higiena pracy: Zwroty H/P (SAMANCTA)"
+    publisher: "European Commission"
+    url: https://ec.europa.eu/taxation_customs/dds2/SAMANCTA/PL/Safety/HP_PL.htm
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-ukhsa-chlorine
+    type: reference
+    title: "Chlorine: toxicological overview"
+    publisher: "UK Health Security Agency"
+    url: https://www.gov.uk/government/publications/chlorine-properties-incdent-management-and-toxicology/chlorine-toxicological-overview
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-chop-household-cleaners
+    type: reference
+    title: "Household Cleaners"
+    publisher: "Children's Hospital of Philadelphia, Poison Control Center"
+    url: https://www.chop.edu/centers-programs/poison-control-center/household-cleaners
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-pan-2014-incense
+    type: observational
+    title: "Incense use and cardiovascular mortality among Chinese in Singapore: the Singapore Chinese Health Study"
+    publisher: "Environmental Health Perspectives"
+    year: 2014
+    url: https://doi.org/10.1289/ehp.1307662
+    doi: 10.1289/ehp.1307662
+    pmid: "25127437"
+    licence: "Public domain (Environmental Health Perspectives)"
+    accessed: 2026-12-23
+  - id: exp-seow-2016-incense
+    type: systematic_review
+    title: "Domestic incense use and lung cancer in Asia: a review"
+    publisher: "Reviews on Environmental Health"
+    year: 2016
+    url: https://doi.org/10.1515/reveh-2015-0060
+    doi: 10.1515/reveh-2015-0060
+    pmid: "26820179"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-trantallidi-2015-ephect
+    type: review
+    title: "EPHECT III: Health risk assessment of exposure to household consumer products"
+    publisher: "Science of the Total Environment"
+    year: 2015
+    url: https://doi.org/10.1016/j.scitotenv.2015.05.123
+    doi: 10.1016/j.scitotenv.2015.05.123
+    pmid: "26277440"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-salthammer-2021-candles
+    type: observational
+    title: "Measurement and evaluation of gaseous and particulate emissions from burning scented and unscented candles"
+    publisher: "Environment International"
+    year: 2021
+    url: https://doi.org/10.1016/j.envint.2021.106590
+    doi: 10.1016/j.envint.2021.106590
+    pmid: "33964641"
+    licence: "CC BY-NC-ND"
+    accessed: 2026-12-23
+  - id: exp-laursen-2023-candles
+    type: rct
+    title: "Airway and systemic biomarkers of health effects after short-term exposure to indoor ultrafine particles from cooking and candles – A randomized controlled double-blind crossover study among mild asthmatic subjects"
+    publisher: "Particle and Fibre Toxicology"
+    year: 2023
+    url: https://doi.org/10.1186/s12989-023-00537-7
+    doi: 10.1186/s12989-023-00537-7
+    pmid: "37430267"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-wki-scented-candles
+    type: reference
+    title: "(Scented) candles and scented lamps"
+    publisher: "Fraunhofer Institute for Wood Research WKI"
+    url: https://www.iaqip.wki.fraunhofer.de/en/all_topics/combustion/scented_candle_lamp.html
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-singer-2006-fresheners
+    type: observational
+    title: "Cleaning products and air fresheners: emissions and resulting concentrations of glycol ethers and terpenoids"
+    publisher: "Indoor Air"
+    year: 2006
+    url: https://doi.org/10.1111/j.1600-0668.2005.00414.x
+    doi: 10.1111/j.1600-0668.2005.00414.x
+    pmid: "16683937"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-zock-2007-sprays
+    type: observational
+    title: "The use of household cleaning sprays and adult asthma: an international longitudinal study"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    year: 2007
+    url: https://doi.org/10.1164/rccm.200612-1793OC
+    doi: 10.1164/rccm.200612-1793OC
+    pmid: "17585104"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-diepgen-2015-fragrance
+    type: observational
+    title: "Prevalence of fragrance contact allergy in the general population of five European countries: a cross-sectional study"
+    publisher: "British Journal of Dermatology"
+    year: 2015
+    url: https://doi.org/10.1111/bjd.14151
+    doi: 10.1111/bjd.14151
+    pmid: "26332456"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-karr-2022-fresheners
+    type: observational
+    title: "Sprays and diffusers as indoor air fresheners: Exposure and health risk assessment based on measurements under realistic indoor conditions"
+    publisher: "Indoor Air"
+    year: 2022
+    url: https://doi.org/10.1111/ina.12923
+    doi: 10.1111/ina.12923
+    pmid: "34449928"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-reg-648-2004
+    type: regulation
+    title: "Regulation (EC) No 648/2004 on detergents"
+    publisher: "EUR-Lex"
+    year: 2004
+    url: https://eur-lex.europa.eu/eli/reg/2004/648/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2026-405
+    type: regulation
+    title: "Regulation (EU) 2026/405 on detergents and surfactants, and repealing Regulation (EC) No 648/2004"
+    publisher: "EUR-Lex"
+    year: 2026
+    url: https://eur-lex.europa.eu/eli/reg/2026/405/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-epa-ozone-generators
+    type: reference
+    title: "Ozone Generators that are Sold as Air Cleaners"
+    publisher: "US Environmental Protection Agency"
+    url: https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-reg-2023-2660
+    type: regulation
+    title: "Commission Implementing Regulation (EU) 2023/2660 renewing the approval of the active substance glyphosate"
+    publisher: "EUR-Lex"
+    year: 2023
+    url: https://eur-lex.europa.eu/eli/reg_impl/2023/2660/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-efsa-glyphosate-topic
+    type: reference
+    title: "Glyphosate (topic page)"
+    publisher: "European Food Safety Authority"
+    year: 2026
+    url: https://www.efsa.europa.eu/en/topics/topic/glyphosate
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-iarc-glyphosate-2015
+    type: reference
+    title: "Glyphosate monograph now available"
+    publisher: "International Agency for Research on Cancer"
+    year: 2015
+    url: https://www.iarc.who.int/news-events/glyphosate-monograph-now-available
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-andreotti-2018-glyphosate
+    type: observational
+    title: "Glyphosate Use and Cancer Incidence in the Agricultural Health Study"
+    publisher: "Journal of the National Cancer Institute"
+    year: 2018
+    url: https://doi.org/10.1093/jnci/djx233
+    doi: 10.1093/jnci/djx233
+    pmid: "29136183"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-zhang-2019-glyphosate
+    type: systematic_review
+    title: "Exposure to glyphosate-based herbicides and risk for non-Hodgkin lymphoma: A meta-analysis and supporting evidence"
+    publisher: "Mutation Research – Reviews in Mutation Research"
+    year: 2019
+    url: https://doi.org/10.1016/j.mrrev.2019.02.001
+    doi: 10.1016/j.mrrev.2019.02.001
+    pmid: "31342895"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-de-pflschanwv-annex3
+    type: regulation
+    title: "Pflanzenschutz-Anwendungsverordnung, Anlage 3 (zu den §§ 3 und 4) Anwendungsbeschränkungen"
+    publisher: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/pflschanwv_1992/anlage_3.html
+    licence: "Official legal text, not subject to copyright (§ 5 UrhG)"
+    accessed: 2026-12-23

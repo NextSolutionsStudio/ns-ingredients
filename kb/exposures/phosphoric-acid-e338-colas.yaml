@@ -1,0 +1,124 @@
+id: phosphoric-acid-e338-colas
+category: drinks
+name:
+  en: Phosphoric acid (E 338) in colas
+  pl: Kwas fosforowy (E 338) w colach
+summary:
+  en: >-
+    The acid that gives colas their sharp taste. Women who drank cola daily had hip bone density a few percent lower, and two or
+    more colas a day were linked with chronic kidney disease. These are observations, and phosphoric acid is not proven to be
+    the cause. EFSA's phosphate limit does not cover people with poor kidney function.
+  pl: >-
+    Kwas, który nadaje colom ostry smak. U kobiet pijących colę codziennie gęstość kości biodra była o kilka procent niższa, a
+    co najmniej dwie cole dziennie wiązały się z przewlekłą chorobą nerek. To obserwacje i nie dowiedziono, że przyczyną jest
+    kwas fosforowy. Limit EFSA dla fosforanów nie obejmuje osób z niewydolnością nerek.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Made from phosphate rock: either dissolved in a strong acid and then purified, or heated with coke and silica in an
+        electric furnace. EFSA assesses it as one group with the other phosphate additives (E 338–E 341, E 343, E 450–E 452).
+      pl: >-
+        Powstaje ze skały fosforytowej: rozpuszcza się ją w mocnym kwasie i oczyszcza produkt albo ogrzewa z koksem i krzemionką
+        w piecu elektrycznym. EFSA ocenia go łącznie z innymi fosforanami dodawanymi do żywności (E 338–E 341, E 343, E 450–E
+        452).
+    sources: [{ id: efsa-phosphates-2019, locator: "Section 3.1.4; Abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        In a US study of 1,413 women and 1,125 men, women who had cola every day had 3.7% lower bone density at the femoral neck
+        than those who had it less than once a month. Diet cola gave a similar result, other fizzy drinks did not, and men
+        showed no difference.
+      pl: >-
+        W amerykańskim badaniu 1413 kobiet i 1125 mężczyzn kobiety pijące colę codziennie miały o 3,7% niższą gęstość kości w
+        szyjce kości udowej niż te, które piły ją rzadziej niż raz w miesiącu. Cola light dała podobny wynik, inne napoje
+        gazowane nie, a u mężczyzn różnicy nie było.
+    sources: [{ id: exp-drinks-tucker-2006-cola-bmd, locator: "Abstract, Results" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    note:
+      en: >-
+        In a US case-control study two or more colas a day went with 2.3 times the odds of chronic kidney disease, and other
+        fizzy drinks with no difference. A later meta-analysis of sweetened drinks in general found a higher risk only above
+        seven servings a week.
+      pl: >-
+        W amerykańskim badaniu kliniczno-kontrolnym co najmniej dwie cole dziennie wiązały się z 2,3 razy większą szansą
+        przewlekłej choroby nerek, a inne napoje gazowane nie. Późniejsza metaanaliza wszystkich słodzonych napojów wykazała
+        wyższe ryzyko dopiero powyżej siedmiu porcji tygodniowo.
+    sources:
+      - { id: exp-drinks-saldana-2007-cola-ckd, locator: "Abstract, Results" }
+      - { id: exp-drinks-lo-2021-sweetened-drinks-ckd, locator: "Abstract, Results" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA's limit for phosphates from the whole diet is 40 mg of phosphorus per kg a day, or 2,800 mg at 70 kg; it does not
+        apply with moderately or severely reduced kidney function. Flavoured drinks may contain 700 mg per litre as P2O5, about
+        100 mg of phosphorus in a 330 ml can.
+      pl: >-
+        Limit EFSA dla fosforanów z całej diety to 40 mg fosforu na kg masy ciała dziennie, czyli 2800 mg przy 70 kg. Nie dotyczy
+        osób z umiarkowanie lub znacznie obniżoną czynnością nerek. Napoje aromatyzowane mogą zawierać 700 mg na litr w
+        przeliczeniu na P2O5, czyli około 100 mg fosforu w puszce 330 ml.
+    sources:
+      - { id: efsa-phosphates-2019, locator: "Abstract; Summary" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+  - topic: misconception
+    certainty: no
+    kind: opinion
+    grade: C
+    note:
+      en: >-
+        "Cola dissolves your bones" goes beyond the evidence. Daily cola drinkers did not take in more phosphorus overall; their
+        diet had less calcium in relation to it. Colas also contain caffeine, and the authors asked for more research.
+      pl: >-
+        „Cola rozpuszcza kości” to przesada. Osoby pijące colę codziennie nie spożywały łącznie więcej fosforu, tylko miały w
+        diecie mniej wapnia w stosunku do niego. Cole zawierają też kofeinę, a autorzy wskazali, że potrzeba dalszych badań.
+    sources: [{ id: exp-drinks-tucker-2006-cola-bmd, locator: "Abstract" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Phosphoric acid and phosphates together: at most 700 mg per litre, counted as P2O5, in most flavoured drinks and 500 mg
+        in sports drinks.
+      pl: >-
+        Kwas fosforowy i fosforany łącznie: najwyżej 700 mg na litr, w przeliczeniu na P2O5, w większości napojów
+        aromatyzowanych i 500 mg w napojach dla sportowców.
+    scope:
+      en: in flavoured drinks
+      pl: w napojach aromatyzowanych
+    source: reg-1333-2008
+actions:
+  - text:
+      en: >-
+        Keep cola and other sweetened soft drinks, diet versions included, to seven servings a week at most.
+      pl: >-
+        Colę i inne słodzone napoje gazowane, także w wersji light, ogranicz do najwyżej siedmiu porcji tygodniowo.
+    source: exp-drinks-lo-2021-sweetened-drinks-ckd
+priority:
+  severity: 2
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      The bone difference is a few percent and the cause is unproven; the kidney link comes from older or mixed data. Many
+      people drink cola every week, and swapping it for another drink is a single habit.
+    pl: >-
+      Różnica w gęstości kości to kilka procent, a przyczyny nie dowiedziono; powiązanie z nerkami wynika ze starszych lub
+      niejednoznacznych danych. Wiele osób pije colę co tydzień, a zamiana jej na inny napój to jeden nawyk.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "kb/ingredients has no curated entry for E 338 (only generated identity data); the phosphate salts E 339-E 341 and E 450-E 452 have their own, so nothing is linked."
+  - "The phosphorus content of colas sold in Poland was not checked; 100 mg per can is the legal maximum converted from P2O5."

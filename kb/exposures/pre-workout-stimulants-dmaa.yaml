@@ -1,0 +1,160 @@
+id: pre-workout-stimulants-dmaa
+category: supplements
+name:
+  en: Hidden stimulants in pre-workouts and fat burners (DMAA and similar)
+  pl: Ukryte stymulanty w przedtreningówkach i spalaczach tłuszczu (DMAA i podobne)
+summary:
+  en: >-
+    DMAA is a synthetic stimulant related to amphetamine that turns up in some pre-workouts and fat burners, often as
+    "geranium extract". It raises blood pressure, and case reports link it to heart attacks, brain bleeds and deaths. The
+    Polish supplements panel, the UK and the US all rule it out in food supplements.
+  pl: >-
+    DMAA to syntetyczny stymulant spokrewniony z amfetaminą, obecny w niektórych przedtreningówkach i spalaczach tłuszczu,
+    często jako „ekstrakt z geranium”. Podnosi ciśnienie, a opisy przypadków wiążą go z zawałami, krwotokami mózgu
+    i zgonami. W suplementach nie dopuszczają go polski Zespół do spraw Suplementów Diety, Wielka Brytania ani USA.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Patented in 1944 as an inhaled nasal decongestant, a use that ended around 1970. The DMAA in supplements is easy to
+        make synthetically. After regulators acted, close relatives appeared in its place: DMBA and DMHA (octodrine).
+      pl: >-
+        Opatentowany w 1944 r. jako wziewny środek udrażniający nos; to zastosowanie zniknęło około 1970 r. DMAA łatwo
+        uzyskać syntetycznie. Gdy zajęli się nim regulatorzy, w suplementach pojawiły się bliskie mu związki: DMBA i DMHA
+        (oktodryna).
+    sources: [{ id: exp-kitchen-rivm-dmaa-2018, locator: "sections 3, 4.1, 5 and 6" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, athletes]
+    note:
+      en: >-
+        Case reports after DMAA supplements describe heart attack, cardiac arrest, brain haemorrhage, acute liver injury and
+        death, often at the dose on the label. Other stimulants were usually present, so the link was rated from possible to
+        highly likely, and nobody knows how often it happens.
+      pl: >-
+        Opisy przypadków po suplementach z DMAA obejmują zawał serca, zatrzymanie krążenia, krwotok mózgu, ostre uszkodzenie
+        wątroby i zgon, często przy dawce z etykiety. Zwykle były tam też inne stymulanty, dlatego związek oceniano od
+        możliwego po bardzo prawdopodobny, a częstość takich zdarzeń nie jest znana.
+    sources: [{ id: exp-kitchen-rivm-dmaa-2018, locator: "section 4.4 Case reports; Appendix I" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        In a small trial in healthy adults, 75 mg raised systolic blood pressure by up to 10% compared with caffeine alone, and
+        by up to 17% when taken with 250 mg of caffeine. A 12-week trial at 50 mg a day found no significant change.
+      pl: >-
+        W małej próbie u zdrowych dorosłych 75 mg podniosło ciśnienie skurczowe nawet o 10% w porównaniu z samą kofeiną,
+        a razem z 250 mg kofeiny nawet o 17%. W 12-tygodniowej próbie z dawką 50 mg dziennie nie było istotnych zmian.
+    sources: [{ id: exp-kitchen-rivm-dmaa-2018, locator: "section 4.4 Studies in humans" }]
+  - topic: dose
+    certainty: unknown
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        The Dutch institute RIVM found too little data to set any acceptable intake. It expects effects on the airways from
+        4 mg, on the heart from 50-75 mg and on blood pressure from about 100 mg. Analysed capsules held 50 to 278 mg, and the
+        label can understate the amount.
+      pl: >-
+        Holenderski instytut RIVM uznał, że danych jest za mało, by wyznaczyć dopuszczalne spożycie. Działania na drogi
+        oddechowe spodziewa się od 4 mg, na serce od 50–75 mg, a na ciśnienie od około 100 mg. W zbadanych kapsułkach było od
+        50 do 278 mg, a etykieta może zaniżać ilość.
+    sources: [{ id: exp-kitchen-rivm-dmaa-2018, locator: "sections 4.4 and 9" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        "Geranium extract" does not make it a plant product. One 1996 paper reported DMAA in geranium oil; several later groups
+        could not find it, and the FDA knows of no reliable evidence that it occurs in plants.
+      pl: >-
+        „Ekstrakt z geranium” nie oznacza składnika roślinnego. Jedna praca z 1996 r. opisała DMAA w olejku z pelargonii, ale
+        kolejne zespoły go tam nie znalazły, a FDA nie zna wiarygodnych dowodów, że występuje w roślinach.
+    sources:
+      - { id: exp-kitchen-rivm-dmaa-2018, locator: "section 4" }
+      - { id: exp-kitchen-fda-dmaa }
+rules:
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        The Food Supplements Panel advising the Chief Sanitary Inspector lists DMAA among the substances that must not be used
+        in food supplements (resolution 6/2021).
+      pl: >-
+        Zespół do spraw Suplementów Diety, który doradza Głównemu Inspektorowi Sanitarnemu, umieścił DMAA na liście substancji,
+        które nie mogą być stosowane w suplementach diety (uchwała nr 6/2021).
+    since: "2021-08-30"
+    source: exp-kitchen-gis-6-2021
+  - jurisdiction: US
+    status: not_authorised
+    detail:
+      en: >-
+        The FDA treats DMAA in a supplement as an unlawful food additive and has sent warning letters since 2012. In 2019 a
+        federal appeals court confirmed that it is not a dietary ingredient.
+      pl: >-
+        FDA traktuje DMAA w suplemencie jako niedozwolony dodatek do żywności i od 2012 r. wysyła listy ostrzegawcze.
+        W 2019 r. federalny sąd apelacyjny potwierdził, że nie jest to składnik suplementów.
+    since: "2012"
+    source: exp-kitchen-fda-dmaa
+  - jurisdiction: UK
+    status: not_authorised
+    detail:
+      en: The MHRA classes products with DMAA as medicines, so they cannot be sold without a marketing authorisation.
+      pl: MHRA uznaje produkty z DMAA za leki, więc bez pozwolenia nie wolno ich sprzedawać.
+    since: "2012"
+    source: exp-kitchen-mhra-dmaa-2017
+  - jurisdiction: NL
+    status: restricted
+    detail:
+      en: The Dutch Health Care Inspectorate classes DMAA as a pharmaceutically active ingredient.
+      pl: Holenderska inspekcja zdrowia klasyfikuje DMAA jako substancję czynną farmakologicznie.
+    since: "2012-07-30"
+    source: exp-kitchen-rivm-dmaa-2018
+actions:
+  - text:
+      en: Do not buy or use a supplement that contains DMAA.
+      pl: Nie kupuj i nie stosuj suplementów z DMAA.
+    source: exp-kitchen-fda-dmaa
+  - text:
+      en: >-
+        Look for its other names on the label: methylhexanamine, 1,3-dimethylamylamine, geranamine, geranium or Pelargonium
+        graveolens extract.
+      pl: >-
+        Szukaj na etykiecie innych nazw: metyloheksanamina, 1,3-dimetyloamyloamina, geranamina, ekstrakt z geranium lub
+        Pelargonium graveolens.
+    source: exp-kitchen-fda-dmaa
+  - text:
+      en: Treat DMBA and DMHA (octodrine) the same way. RIVM expects similar effects from them.
+      pl: Tak samo traktuj DMBA i DMHA (oktodrynę). RIVM spodziewa się po nich podobnych skutków.
+    source: exp-kitchen-rivm-dmaa-2018
+  - text:
+      en: If you compete in sport, remember that DMAA is on the WADA list of substances banned in competition.
+      pl: Jeśli startujesz w zawodach, pamiętaj, że DMAA jest na liście WADA substancji zabronionych podczas zawodów.
+    source: exp-kitchen-mhra-dmaa-2017
+priority:
+  severity: 5
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      The reported events include cardiac arrest and death, but they come from case reports and few people take such products.
+      One look at the label is enough to avoid it.
+    pl: >-
+      Opisane zdarzenia obejmują zatrzymanie krążenia i zgon, ale pochodzą z opisów przypadków, a takie produkty stosuje niewiele
+      osób. Aby ich uniknąć, wystarczy przeczytać etykietę.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Polish panel's resolutions are opinions of an advisory body (Act on the State Sanitary Inspection, art. 9(2a)-(2b)), so the PL row is graded as advice."
+  - "No EU-wide legal act naming DMAA was opened, so there is no EU row."
+  - "The appeals court year (2019) and the 2012 start of warning letters are from the FDA page, content current as of 22 February 2023."

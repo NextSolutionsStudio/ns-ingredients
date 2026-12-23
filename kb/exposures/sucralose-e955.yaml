@@ -1,0 +1,137 @@
+id: sucralose-e955
+category: drinks
+name:
+  en: Sucralose (E 955), especially when heated
+  pl: Sukraloza (E 955), zwłaszcza podgrzewana
+summary:
+  en: >-
+    A sweetener made from sugar, common in zero drinks, chewing gum and desserts. In 2026 EFSA confirmed its acceptable
+    daily intake and found no concern at current uses. The open question is heat: above about 120 °C sucralose can break
+    down into chlorinated compounds, so the German BfR advises against baking or frying with it.
+  pl: >-
+    Słodzik otrzymywany z cukru, częsty w napojach zero, gumach do żucia i deserach. W 2026 r. EFSA potwierdziła
+    dopuszczalne dzienne spożycie i nie miała zastrzeżeń do obecnych zastosowań. Otwarta jest kwestia ciepła: powyżej
+    około 120 °C mogą z niej powstawać związki chloru, dlatego niemiecki BfR odradza pieczenie i smażenie z sukralozą.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: Made from ordinary sugar in three steps, in which chlorine replaces three hydroxyl groups of the molecule.
+      pl: Powstaje ze zwykłego cukru w trzech etapach, w których chlor zastępuje trzy grupy hydroksylowe cząsteczki.
+    sources: [{ id: swt-efsa-sucralose-2026, locator: "Manufacturing process" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        In laboratory heating tests sucralose released chlorine and formed compounds such as chloropropanols and
+        dioxins, some of them with cancer-causing potential. Tests on baked biscuits and wafers showed no meaningful
+        rise in dioxins. EFSA could not rule the effect out for other recipes, home baking and frying.
+      pl: >-
+        W laboratoryjnych testach ogrzewania sukraloza uwalniała chlor i powstawały związki takie jak chloropropanole i
+        dioksyny, częściowo o potencjale rakotwórczym. W pieczonych herbatnikach i waflach nie stwierdzono istotnego
+        wzrostu dioksyn. EFSA nie mogła jednak wykluczyć tego efektu przy innych przepisach oraz w domowym pieczeniu i
+        smażeniu.
+    sources:
+      - { id: swt-bfr-sucralose-2019 }
+      - { id: swt-efsa-sucralose-2026, locator: "Stability; formation of 3-MCPD and PCDD/PCDF; Conclusions" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        In a trial with 120 healthy adults, two weeks of sucralose or saccharin, below the acceptable daily intake,
+        worsened the blood sugar response. The effect varied from person to person with their gut bacteria. What it
+        means in the long run is not known.
+      pl: >-
+        W badaniu z udziałem 120 zdrowych dorosłych dwa tygodnie przyjmowania sukralozy lub sacharyny, poniżej
+        dopuszczalnego dziennego spożycia, pogorszyły reakcję glikemiczną. Efekt zależał od bakterii jelitowych danej
+        osoby. Długofalowe znaczenie nie jest znane.
+    sources: [{ id: exp-drinks-suez-2022-nns, locator: "Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU acceptable daily intake is 15 mg per kg of body weight, or 1,050 mg at 70 kg. Drinks may contain at most
+        300 mg per litre, so that is 3.5 litres a day. EFSA's intake estimates stay below this value. The US figure is
+        three times lower: 5 mg per kg.
+      pl: >-
+        Dopuszczalne dzienne spożycie w UE to 15 mg na kg masy ciała, czyli 1050 mg przy 70 kg. Napój może zawierać
+        najwyżej 300 mg na litr, więc odpowiada to 3,5 litra dziennie. Szacowane spożycie nie przekracza tej wartości.
+        Wartość amerykańska jest trzy razy niższa: 5 mg na kg.
+    sources:
+      - { id: swt-efsa-sucralose-2026, locator: "Abstract" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+      - { id: swm-fda-sweeteners, locator: "Acceptable daily intakes" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        "Sucralose damages DNA" comes from cell tests of an impurity, sucralose-6-acetate. EFSA reviewed the studies in
+        2026 and found no concern about gene damage from sucralose, its impurities or its breakdown products.
+      pl: >-
+        Teza „sukraloza uszkadza DNA” pochodzi z testów komórkowych jednego z zanieczyszczeń, sukralozo-6-octanu. EFSA
+        oceniła badania w 2026 r. i nie stwierdziła obaw o uszkadzanie genów przez sukralozę, jej zanieczyszczenia ani
+        produkty rozpadu.
+    sources:
+      - { id: exp-drinks-schiffman-2023-sucralose-6-acetate, locator: "Abstract" }
+      - { id: swt-efsa-sucralose-2026, locator: "Abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: Among baked goods, only ice-cream cones and wafers without added sugar and edible wafer paper may contain it.
+      pl: Spośród wypieków mogą ją zawierać tylko rożki i wafle do lodów bez dodatku cukru oraz opłatek (papier waflowy).
+    scope:
+      en: in fine bakery wares
+      pl: w pieczywie cukierniczym
+    source: reg-1333-2008
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        BfR advises not heating food with sucralose to baking, deep-frying or roasting temperatures, or adding sucralose
+        only after heating.
+      pl: >-
+        BfR zaleca, by żywności z sukralozą nie ogrzewać do temperatur pieczenia i smażenia albo dodawać sukralozę
+        dopiero po obróbce cieplnej.
+    since: "2019"
+    source: swt-bfr-sucralose-2019
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: Approved in 1998 and for general use in 1999. Unlike BfR, FDA describes it as heat stable and suitable for baking.
+      pl: Dopuszczona w 1998 r., a od 1999 r. do ogólnego użytku. Inaczej niż BfR, FDA uznaje ją za odporną na ciepło i odpowiednią do wypieków.
+    since: "1998"
+    source: swm-fda-sweeteners
+actions:
+  - text:
+      en: Do not bake, fry or roast with sucralose. Add it once the food has been cooked.
+      pl: Nie piecz ani nie smaż z sukralozą. Dodawaj ją dopiero po obróbce cieplnej.
+    source: swt-bfr-sucralose-2019
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The heating concern is unresolved and shown only in laboratory tests, while estimated intakes stay below the EU
+      limit. It concerns people who bake or fry with sucralose, and adding it after cooking removes the problem.
+    pl: >-
+      Kwestia ogrzewania jest nierozstrzygnięta i wykazana tylko w testach laboratoryjnych, a szacowane spożycie nie
+      przekracza unijnego limitu. Dotyczy to osób, które pieką lub smażą z sukralozą, a dodanie jej po gotowaniu usuwa
+      problem.
+ingredients: [sucralose]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The effect that ranks is graded D: chlorinated compounds were measured in heating tests, and no study in people was found."

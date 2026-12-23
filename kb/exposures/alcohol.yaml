@@ -1,0 +1,219 @@
+id: alcohol
+category: food
+name:
+  en: Alcohol in beer, wine and spirits
+  pl: Alkohol w piwie, winie i wódce
+summary:
+  en: >-
+    Ethanol, made when yeast ferments sugar. It causes at least seven types of cancer, bowel and breast cancer among
+    them. The added risk is small at one drink a day and grows with every further drink. WHO Europe finds no evidence of
+    an intake below which the cancer effect is absent.
+  pl: >-
+    Etanol powstający, gdy drożdże fermentują cukier. Powoduje co najmniej siedem rodzajów nowotworów, w tym raka jelita
+    grubego i raka piersi. Przy jednej porcji dziennie ryzyko rośnie niewiele, ale z każdą kolejną bardziej. Według
+    europejskiego biura WHO nie wykazano ilości, poniżej której działanie rakotwórcze znika.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Yeast ferments sugars and starches into ethanol. The body breaks ethanol down to acetaldehyde, which can damage
+        DNA and proteins. The effect comes from the ethanol itself, so beer, wine and spirits count alike, whatever
+        their price or quality.
+      pl: >-
+        Drożdże fermentują cukry i skrobię do etanolu. Organizm rozkłada etanol do aldehydu octowego, który może
+        uszkadzać DNA i białka. Za ten skutek odpowiada sam etanol, dlatego piwo, wino i wódka liczą się tak samo, bez
+        względu na cenę i jakość.
+    sources:
+      - { id: exp-food-nci-alcohol, locator: "What is alcohol?; How does alcohol cause cancer?" }
+      - { id: exp-food-who-euro-alcohol-2023, locator: "2nd paragraph" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        IARC lists alcohol in Group 1, the class for proven causes of cancer in people. Cancers of the mouth, throat,
+        voice box, gullet, liver, bowel and breast are linked to it. Drinking and smoking together raise the risk of
+        mouth and throat cancer more than the two risks added up.
+      pl: >-
+        IARC zalicza alkohol do grupy 1, czyli do czynników o udowodnionym działaniu rakotwórczym u ludzi. Wiąże się z
+        nim rak jamy ustnej, gardła, krtani, przełyku, wątroby, jelita grubego i piersi. Picie połączone z paleniem
+        zwiększa ryzyko raka jamy ustnej i gardła bardziej, niż wynikałoby z sumy obu zagrożeń.
+    sources:
+      - { id: exp-food-who-euro-alcohol-2023, locator: "2nd paragraph" }
+      - { id: exp-food-nci-alcohol, locator: "Does alcohol drinking cause cancer?; alcohol and tobacco" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        Of 100 women who have less than one drink a week, about 17 develop an alcohol-related cancer; at one drink a
+        day it is 19, at two drinks 22. For men the figures are 10, 11 and 13. One drink here is 14 g of ethanol,
+        roughly 350 ml of beer or 150 ml of wine.
+      pl: >-
+        Spośród 100 kobiet, które piją mniej niż jedną porcję tygodniowo, na nowotwór związany z alkoholem zachoruje
+        około 17; przy jednej porcji dziennie 19, przy dwóch 22. U mężczyzn jest to 10, 11 i 13. Porcja oznacza tu 14
+        g etanolu, czyli mniej więcej 350 ml piwa lub 150 ml wina.
+    sources: [{ id: exp-food-nci-alcohol, locator: "Does alcohol drinking cause cancer? (absolute risk, Australian data)" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general]
+    note:
+      en: >-
+        Poland in 2025, per resident: 81.7 litres of beer, 4.9 litres of wine and mead, and spirits holding 3.2 litres
+        of pure alcohol. In the 2019 EU survey 16.8% of Poles aged 15 and over said they drink every week and 1.6% every
+        day, against 28.8% and 8.4% across the EU.
+      pl: >-
+        Polska w 2025 r. w przeliczeniu na mieszkańca: 81,7 l piwa, 4,9 l wina i miodu pitnego oraz 3,2 l czystego
+        alkoholu w wódkach i innych napojach spirytusowych. W badaniu unijnym z 2019 r. picie co tydzień deklarowało
+        16,8% osób w wieku 15 lat i więcej, a codzienne 1,6%. Średnio w UE było to 28,8% i 8,4%.
+    sources:
+      - { id: exp-food-gus-consumption-2025, locator: "Table 2 (PDF news release)" }
+      - { id: exp-food-eurostat-alcohol-ehis, locator: "PL and EU27, 2019, total, WEEK and DAY" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Red wine is not an exception. A meta-analysis cited by the US cancer institute found no difference between red
+        and white wine in overall cancer risk. Nor does Group 1 make a glass of wine equal to a cigarette: the groups
+        rank how sure the evidence is, not how large the risk is.
+      pl: >-
+        Czerwone wino nie jest wyjątkiem. Metaanaliza przywołana przez amerykański instytut onkologii nie wykazała
+        różnicy między winem czerwonym a białym w ogólnym ryzyku raka. Grupa 1 nie oznacza też, że kieliszek wina równa
+        się papierosowi: grupy opisują pewność dowodów, a nie wielkość ryzyka.
+    sources:
+      - { id: exp-food-nci-alcohol, locator: "Can drinking red wine help prevent cancer?" }
+      - { id: exp-food-who-meat-qa, locator: "answer on what the IARC classification means" }
+rules:
+  - jurisdiction: EU
+    status: advice
+    detail:
+      en: "The European Code Against Cancer, 5th edition, recommends avoiding alcoholic drinks altogether."
+      pl: "Europejski kodeks walki z rakiem (wydanie piąte) zaleca unikać napojów alkoholowych."
+    since: "2025"
+    source: exp-food-ecac5-alcohol
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: Selling or serving alcoholic drinks to anyone under 18 is prohibited, as is selling them to a person who appears drunk.
+      pl: Zabroniona jest sprzedaż i podawanie napojów alkoholowych osobom do lat 18 oraz osobom, których zachowanie wskazuje na nietrzeźwość.
+    source: exp-food-dzu-2023-2151
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        No shop sales of alcohol between 22:00 and 6:00, and a general ban on advertising and promoting alcoholic
+        drinks. Beer advertising under the old rules may run until 31 December 2027. Information about wine and craft
+        beer is partly exempt.
+      pl: >-
+        Zakaz sprzedaży alkoholu na wynos między 22.00 a 6.00 oraz ogólny zakaz reklamy i promocji napojów alkoholowych.
+        Reklama piwa na dawnych zasadach jest dozwolona do 31 grudnia 2027 r. Przekazy informacyjne o winie i piwie
+        rzemieślniczym są częściowo wyłączone.
+    since: "2027-06-01"
+    source: exp-food-dzu-2026-1703
+  - jurisdiction: PL
+    status: warning_label
+    detail:
+      en: >-
+        Packaging must carry graphic symbols about drinking in pregnancy, driving after drinking and drinking under the
+        age of 18. Stock bottled earlier may be sold out.
+      pl: >-
+        Na opakowaniach muszą się znaleźć oznaczenia graficzne dotyczące picia w ciąży, prowadzenia pojazdów po alkoholu
+        i picia przez osoby do lat 18. Zapasy rozlane wcześniej można wyprzedać.
+    since: "2028-12"
+    source: exp-food-dzu-2026-1703
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: "The Chief Sanitary Inspectorate states that no dose of alcohol is free of risk and that even small amounts can raise the risk of cancer."
+      pl: "Główny Inspektorat Sanitarny podaje, że nie istnieje bezpieczna dawka alkoholu, a nawet niewielkie ilości mogą zwiększać ryzyko nowotworu."
+    since: "2025"
+    source: exp-food-gis-alcohol-2025
+  - jurisdiction: US
+    status: warning_label
+    detail:
+      en: "Every container carries a government warning about pregnancy, driving and health problems. It does not mention cancer."
+      pl: "Każde opakowanie ma ostrzeżenie rządowe dotyczące ciąży, prowadzenia pojazdów i problemów zdrowotnych. Nie wspomina ono o raku."
+    source: exp-food-us-27cfr16
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: "The 2025–2030 dietary guidelines advise drinking less, without a daily number, and avoiding alcohol completely in pregnancy."
+      pl: "Wytyczne żywieniowe na lata 2025–2030 zalecają pić mniej, bez podania dziennego limitu, a w ciąży całkowicie unikać alkoholu."
+    since: "2026-01"
+    source: exp-food-dga-2025-2030
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: "Men and women: no more than 14 units (112 g of alcohol) a week on a regular basis, spread over at least 3 days."
+      pl: "Kobiety i mężczyźni: regularnie nie więcej niż 14 jednostek (112 g alkoholu) tygodniowo, rozłożone na co najmniej 3 dni."
+    source: exp-food-nhs-alcohol-units
+  - jurisdiction: IE
+    status: warning_label
+    detail:
+      en: >-
+        Prescribed label texts say that drinking alcohol causes liver disease and that alcohol is directly linked to
+        fatal cancers. A pregnancy symbol is required too. The regulations were made in 2023 for 22 May 2026.
+      pl: >-
+        Przepisane teksty na etykietę mówią, że picie alkoholu powoduje choroby wątroby i ma bezpośredni związek ze
+        śmiertelnymi nowotworami. Wymagany jest też symbol dotyczący ciąży. Przepisy wydano w 2023 r. z terminem 22 maja
+        2026 r.
+    source: exp-food-ie-si-249-2023
+  - jurisdiction: IE
+    status: warning_label
+    scope:
+      en: start date of the health labels
+      pl: termin wprowadzenia etykiet zdrowotnych
+    detail:
+      en: An amendment of September 2025 postponed the labels from May 2026 to 2028.
+      pl: Nowelizacja z września 2025 r. przesunęła wprowadzenie etykiet z maja 2026 r. na 2028 r.
+    since: "2028"
+    source: exp-food-ie-si-423-2025
+actions:
+  - text:
+      en: Choose alcohol-free drinks, and plan meetings that do not revolve around drinking.
+      pl: Wybieraj napoje bezalkoholowe i planuj spotkania, które nie wymagają picia.
+    source: exp-food-ecac5-alcohol
+  - text:
+      en: >-
+        To cut down, try to have several alcohol-free days every week.
+      pl: >-
+        Jeśli chcesz pić mniej, zaplanuj w każdym tygodniu kilka dni bez alkoholu.
+    source: exp-food-nhs-alcohol-units
+  - text:
+      en: >-
+        Do not combine drinking with smoking: together they raise the risk of mouth and throat cancer far more than
+        either alone.
+      pl: >-
+        Nie łącz alkoholu z paleniem: razem zwiększają ryzyko raka jamy ustnej i gardła znacznie bardziej niż każde z
+        osobna.
+    source: exp-food-nci-alcohol
+priority:
+  severity: 4
+  exposure: 4
+  ease: 4
+  basis:
+    en: >-
+      A proven cause of several cancers, with a measurable rise in risk from one drink a day. Consumption per resident
+      in Poland is high, and an alcohol-free drink removes the exposure.
+    pl: >-
+      Udowodniona przyczyna kilku nowotworów, z mierzalnym wzrostem ryzyka już od jednej porcji dziennie. Spożycie na
+      mieszkańca w Polsce jest wysokie, a napój bezalkoholowy usuwa narażenie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Lifetime figures come from Australian data in the US Surgeon General's advisory, read through the NCI fact sheet; the advisory itself was not opened."
+  - "Ireland: S.I. 423/2025 (signed 3 September 2025) replaces the date 22 May 2026 with '3 years after the date on which they are made'; press reports read this as September 2028."
+  - "Polish graphic symbols: 24 months after publication on 15 December 2026. The design needs a separate regulation that had not been seen."
+  - "NCI's fact sheet still quotes the 2020-2025 US guideline limits (1 or 2 drinks a day); the 2025-2030 edition dropped them."

@@ -1,6 +1,7 @@
 // Request/response schemas. They validate requests, generate the OpenAPI document, and the
 // contract tests parse every response with them — so the published spec cannot drift.
 import { z } from "@hono/zod-openapi";
+import { EXPOSURE_CATEGORIES } from "../kb/schema.ts";
 
 export const LangParam = z.enum(["en", "pl", "de"]).optional().openapi({
   description: "Language for names and text. Defaults from Accept-Language, then English.",
@@ -387,6 +388,85 @@ export const AnalysisResponse = z.object({
   }),
 }).openapi("Analysis");
 
+// ---------------------------------------------------------------- everyday exposures
+export const ExposuresQuery = z.object({
+  lang: LangParam,
+  category: z.enum(EXPOSURE_CATEGORIES).optional().openapi({ description: "Only this category." }),
+});
+
+const ExposurePriority = z.object({
+  severity: z.number().int().min(1).max(5),
+  exposure: z.number().int().min(1).max(5),
+  ease: z.number().int().min(1).max(5),
+  grade: Grade,
+  population: z.array(z.string()).optional(),
+  basis: z.string(),
+  kind: z.literal("estimate"),
+}).openapi({
+  description:
+    "What the order rests on: our editorial estimates for a typical adult in Poland (1–5), and the evidence grade of " +
+    "the effect they are about. `population` names who that effect concerns when it is not everyone.",
+});
+
+const exposureHead = {
+  id: z.string(),
+  category: z.enum(EXPOSURE_CATEGORIES),
+  name: z.string(),
+  summary: z.string(),
+  rank: z.number().int().nullable().openapi({
+    description: "Place among all ranked exposures; ties share it. Null when no harm is shown at real doses.",
+  }),
+  priority: ExposurePriority,
+  review_status: z.string(),
+  provenance: z.string(),
+};
+const exposureTail = {
+  disclaimer: z.string(),
+  ai_generated_content: z.boolean().openapi({
+    description: "True when any entry shown is AI-drafted and not yet human-reviewed (EU AI Act art. 50).",
+  }),
+  kb_version: z.string(),
+};
+
+export const ExposuresResponse = z.object({
+  items: z.array(z.object(exposureHead)),
+  total: z.number().int(),
+  ...exposureTail,
+}).openapi("Exposures");
+
+export const Exposure = z.object({
+  ...exposureHead,
+  claims: z.array(z.object({
+    topic: z.enum(["origin", "effect", "dose", "misconception"]),
+    certainty: Certainty,
+    kind: Kind,
+    grade: Grade,
+    population: z.array(z.string()).optional(),
+    note: z.string(),
+    sources: z.array(SourceRef),
+  })),
+  rules: z.array(z.object({
+    jurisdiction: z.string(),
+    status: z.string(),
+    detail: z.string(),
+    scope: z.string().optional(),
+    since: z.string().optional(),
+    source: z.string(),
+  })),
+  actions: z.array(z.object({ text: z.string(), source: z.string() })),
+  ingredients: z.array(z.object({
+    id: z.string(),
+    name: z.string(),
+    e_number: z.string().optional(),
+    regulatory: z.array(z.object({ jurisdiction: z.string(), status: z.string(), source: z.string() })),
+  })).openapi({
+    description: "The same substance in the ingredient knowledge base, which owns its food-additive status.",
+  }),
+  review_notes: z.array(z.string()),
+  sources: z.record(z.string(), SourceSummary),
+  ...exposureTail,
+}).openapi("Exposure");
+
 // ---------------------------------------------------------------- taxonomy, sources, meta
 export const ImplicationsResponse = z.object({
   items: z.array(z.object({
@@ -429,6 +509,7 @@ export const MetaResponse = z.object({
     implications: z.number().int(),
     sources: z.number().int(),
     classes: z.number().int(),
+    exposures: z.number().int(),
   }),
   licences: z.object({ code: z.string(), knowledge_base: z.string(), generated_identity: z.string() }),
   attribution: z.array(z.string()),

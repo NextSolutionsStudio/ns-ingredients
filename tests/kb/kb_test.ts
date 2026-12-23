@@ -20,19 +20,35 @@ Deno.test("editorial rules: no alarmist words in curated text", () => {
   const banned =
     /\b(dangerous|toxic|harmful|poison(?:ous)?|niebezpieczn\w*|toksyczn\w*|szkodliw\w*|trując\w*|gefährlich\w*|giftig\w*)\b/iu;
   const offenders: string[] = [];
-  for (const ing of bundle!.ingredients.filter((i) => i.provenance !== "wikidata")) {
-    const texts = [
-      ...Object.values(ing.summary ?? {}),
-      ...(ing.assertions ?? []).flatMap((a) => Object.values(a.note)),
-      ...(ing.variants ?? []).flatMap((
-        v,
-      ) => [...Object.values(v.process), ...Object.values(v.prior_rationale ?? {})]),
-    ];
+  const entries = [
+    ...bundle!.ingredients.filter((i) => i.provenance !== "wikidata").map((ing) => ({
+      id: ing.id,
+      texts: [
+        ...Object.values(ing.summary ?? {}),
+        ...(ing.assertions ?? []).flatMap((a) => Object.values(a.note)),
+        ...(ing.variants ?? []).flatMap((
+          v,
+        ) => [...Object.values(v.process), ...Object.values(v.prior_rationale ?? {})]),
+      ],
+    })),
+    ...bundle!.exposures!.map((x) => ({
+      id: `exposures/${x.id}`,
+      texts: [
+        x.name,
+        x.summary,
+        x.priority.basis,
+        ...x.claims.map((c) => c.note),
+        ...(x.rules ?? []).flatMap((r) => r.scope ? [r.detail, r.scope] : [r.detail]),
+        ...(x.actions ?? []).map((a) => a.text),
+      ].flatMap((t) => Object.values(t)),
+    })),
+  ];
+  for (const { id, texts } of entries) {
     for (const t of texts) {
       // "may have an adverse effect" is the legally mandated Southampton wording; quotes of a regulation are allowed.
       const m = t.match(banned);
       if (m && !/szkodliwy wpływ na aktywność|„[^”]*”|"[^"]*"/u.test(t)) {
-        offenders.push(`${ing.id}: "${m[0]}"`);
+        offenders.push(`${id}: "${m[0]}"`);
       }
     }
   }
@@ -174,4 +190,33 @@ Deno.test("glycemic entries: one per fraction, and dextrose is the reference", (
   assertEquals(dupes, []);
   const dextrose = bundle!.ingredients.find((i) => i.id === "dextrose")!;
   assertEquals(dextrose.glycemic?.map((g) => [g.fraction, g.range]), [["sugars", [100, 100]]]);
+});
+
+Deno.test("exposures cite one record per publication, shared with the rest of the KB", () => {
+  // A second record for the same page or paper would let two entries drift apart about one source.
+  const page = (u: string) => u.toLowerCase().replace(/^https?:\/\/(www\.)?/, "").replace(/[/#?]+$/, "");
+  const owner = new Map<string, string>();
+  const dupes: string[] = [];
+  for (const s of bundle!.sources) {
+    const keys = [
+      page(s.url),
+      ...(s.doi ? [`doi.org/${s.doi.toLowerCase()}`] : []),
+      ...(s.pmid ? [`pmid ${s.pmid}`] : []),
+    ];
+    for (const k of new Set(keys)) {
+      const first = owner.get(k);
+      if (first && [first, s.id].some((id) => id.startsWith("exp-"))) dupes.push(`${first} = ${s.id} (${k})`);
+      owner.set(k, first ?? s.id);
+    }
+  }
+  assertEquals(dupes, []);
+});
+
+Deno.test("an exposure that concerns only some people says so where it ranks", () => {
+  // The order is for a typical adult; a child-only effect must not read as everyone's.
+  const bad = bundle!.exposures!.filter((x) =>
+    /\b(only|chiefly|mainly) (young )?(children|infants)\b/i.test(x.priority.basis.en) &&
+    !x.claims.find((c) => c.ranks)!.population?.length
+  );
+  assertEquals(bad.map((x) => x.id), []);
 });

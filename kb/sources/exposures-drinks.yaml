@@ -1,0 +1,464 @@
+# Citations for the everyday exposures of the drinks category (kb/exposures). Same schema as kb/sources.yaml.
+sources:
+  # ---- caffeine and energy drinks
+  - id: exp-drinks-dzu-2025-1698
+    type: regulation
+    title: "Ustawa z dnia 17 października 2025 r. o zmianie ustawy o zdrowiu publicznym (Dz.U. 2025 poz. 1698)"
+    publisher: Dziennik Ustaw
+    year: 2025
+    url: https://api.sejm.gov.pl/eli/acts/DU/2025/1698/text.pdf
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-drinks-uk-energy-guidance-2026
+    type: reference
+    title: "Ban on the sale of high-caffeine energy drinks to children under 16 in England: draft implementation guidance"
+    publisher: Department of Health and Social Care (GOV.UK)
+    year: 2026
+    url: https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-caffeine-topic
+    type: reference
+    title: "Caffeine (topic page)"
+    publisher: European Food Safety Authority
+    url: https://www.efsa.europa.eu/en/topics/topic/caffeine
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-nadeem-2021-energy-drinks
+    type: systematic_review
+    title: "Energy Drinks and Their Adverse Health Effects: A Systematic Review and Meta-analysis"
+    authors: "Nadeem IM, Shanmugaraj A, Sakha S, et al."
+    publisher: Sports Health
+    year: 2021
+    url: https://doi.org/10.1177/1941738120949181
+    doi: 10.1177/1941738120949181
+    pmid: "33211984"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-ajibo-2024-energy-drinks
+    type: systematic_review
+    title: "Consumption of energy drinks by children and young people: a systematic review examining evidence of physical effects and consumer attitudes"
+    authors: "Ajibo C, Van Griethuysen A, Visram S, Lake AA"
+    publisher: Public Health
+    year: 2024
+    url: https://doi.org/10.1016/j.puhe.2023.08.024
+    doi: 10.1016/j.puhe.2023.08.024
+    pmid: "38228408"
+    licence: "CC BY-NC-ND 4.0 (cited, not adapted)"
+    accessed: 2026-12-23
+  - id: exp-drinks-ahad-2026-caffeine-children
+    type: systematic_review
+    title: "Caffeine and energy drinks and the cardiovascular system in children and young people: a systematic review with cohort resolution"
+    authors: "Ahad A, Dabiry G, Dabiry SM, et al."
+    publisher: Archives of Disease in Childhood
+    year: 2026
+    url: https://doi.org/10.1136/archdischild-2026-331593
+    doi: 10.1136/archdischild-2026-331593
+    pmid: "43132591"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-soltani-2023-caffeine-birth-weight
+    type: systematic_review
+    title: "Maternal caffeine consumption during pregnancy and risk of low birth weight: a dose-response meta-analysis of cohort studies"
+    authors: "Soltani S, Salari-Moghaddam A, Saneei P, et al."
+    publisher: Critical Reviews in Food Science and Nutrition
+    year: 2023
+    url: https://doi.org/10.1080/10408398.2021.1945532
+    doi: 10.1080/10408398.2021.1945532
+    pmid: "34224282"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+
+  # ---- sweeteners
+  - id: exp-drinks-sacn-nss-2025
+    type: regulatory_opinion
+    title: "SACN statement on the WHO guideline on non-sugar sweeteners: summary"
+    publisher: Scientific Advisory Committee on Nutrition (GOV.UK)
+    year: 2025
+    url: https://www.gov.uk/government/publications/sacn-statement-on-the-who-guideline-on-non-sugar-sweeteners/sacn-statement-on-the-who-guideline-on-non-sugar-sweeteners-summary
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-toews-2019-nss
+    type: systematic_review
+    title: "Association between intake of non-sugar sweeteners and health outcomes: systematic review and meta-analyses of randomised and non-randomised controlled trials and observational studies"
+    authors: "Toews I, Lohner S, Küllenberg de Gaudry D, et al."
+    publisher: BMJ
+    year: 2019
+    url: https://doi.org/10.1136/bmj.k4718
+    doi: 10.1136/bmj.k4718
+    pmid: "30602577"
+    licence: "CC BY-NC 4.0 (cited, not adapted)"
+    accessed: 2026-12-23
+  - id: exp-drinks-suez-2022-nns
+    type: rct
+    title: "Personalized microbiome-driven effects of non-nutritive sweeteners on human glucose tolerance"
+    authors: "Suez J, Cohen Y, Valdés-Mas R, et al."
+    publisher: Cell
+    year: 2022
+    url: https://doi.org/10.1016/j.cell.2022.07.016
+    doi: 10.1016/j.cell.2022.07.016
+    pmid: "35987213"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-schiffman-2023-sucralose-6-acetate
+    type: reference
+    title: "Toxicological and pharmacokinetic properties of sucralose-6-acetate and its parent sucralose: in vitro screening assays"
+    authors: "Schiffman SS, Scholl EH, Furey TS, Nagle HT"
+    publisher: Journal of Toxicology and Environmental Health, Part B
+    year: 2023
+    url: https://doi.org/10.1080/10937404.2023.2213903
+    doi: 10.1080/10937404.2023.2213903
+    pmid: "37246822"
+    licence: "CC BY-NC-ND 4.0 (cited, not adapted)"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-aspartame-news-2013
+    type: reference
+    title: "EFSA completes full risk assessment on aspartame and concludes it is safe at current levels of exposure"
+    publisher: European Food Safety Authority
+    year: 2013
+    url: https://www.efsa.europa.eu/en/press/news/131210
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-witkowski-2023-erythritol
+    type: observational
+    title: "The artificial sweetener erythritol and cardiovascular event risk"
+    authors: "Witkowski M, Nemet I, Alamri H, et al."
+    publisher: Nature Medicine
+    year: 2023
+    url: https://doi.org/10.1038/s41591-023-02223-9
+    doi: 10.1038/s41591-023-02223-9
+    pmid: "36849732"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-witkowski-2024-erythritol-platelets
+    type: reference
+    title: "Ingestion of the Non-Nutritive Sweetener Erythritol, but Not Glucose, Enhances Platelet Reactivity and Thrombosis Potential in Healthy Volunteers—Brief Report"
+    authors: "Witkowski M, Wilcox J, Province V, et al."
+    publisher: Arteriosclerosis, Thrombosis, and Vascular Biology
+    year: 2024
+    url: https://doi.org/10.1161/ATVBAHA.124.321019
+    doi: 10.1161/ATVBAHA.124.321019
+    pmid: "39114916"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Small intervention study, 10 volunteers per group."
+  - id: exp-drinks-witkowski-2024-xylitol
+    type: observational
+    title: "Xylitol is prothrombotic and associated with cardiovascular risk"
+    authors: "Witkowski M, Nemet I, Li XS, et al."
+    publisher: European Heart Journal
+    year: 2024
+    url: https://doi.org/10.1093/eurheartj/ehae244
+    doi: 10.1093/eurheartj/ehae244
+    pmid: "38842092"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-woelnerhanssen-2025-xylitol-letter
+    type: reference
+    title: "Xylitol exposure and cardiovascular risk"
+    authors: "Wölnerhanssen BK, Meyer-Gerspach AC, Arduini A"
+    publisher: European Heart Journal
+    year: 2025
+    url: https://doi.org/10.1093/eurheartj/ehae730
+    doi: 10.1093/eurheartj/ehae730
+    pmid: "39565331"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Letter commenting on Witkowski et al. 2024."
+  - id: exp-drinks-woelnerhanssen-2026-platelets-preprint
+    type: rct
+    title: "No Evidence for Increased Platelet Reactivity with Xylitol or Erythritol Sweeteners in Healthy Humans"
+    authors: "Wölnerhanssen BK, Altstädt A, Flad E, et al."
+    publisher: medRxiv
+    year: 2026
+    url: https://doi.org/10.64898/2026.09.25.26364060
+    doi: 10.64898/2026.09.25.26364060
+    licence: "Preprint; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Preprint, not peer reviewed. Randomised crossover, 14 volunteers."
+
+  # ---- citric acid
+  - id: exp-drinks-li-2012-dental-erosion
+    type: systematic_review
+    title: "Dietary factors associated with dental erosion: a meta-analysis"
+    authors: "Li H, Zou Y, Ding G"
+    publisher: PLoS ONE
+    year: 2012
+    url: https://doi.org/10.1371/journal.pone.0042626
+    doi: 10.1371/journal.pone.0042626
+    pmid: "22952601"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-inchingolo-2023-enamel
+    type: systematic_review
+    title: "Damage from Carbonated Soft Drinks on Enamel: A Systematic Review"
+    authors: "Inchingolo AM, Malcangi G, Ferrante L, et al."
+    publisher: Nutrients
+    year: 2023
+    url: https://doi.org/10.3390/nu15071785
+    doi: 10.3390/nu15071785
+    pmid: "37049624"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-ada-dietary-acids
+    type: reference
+    title: "Dietary Acids and Your Teeth"
+    publisher: American Dental Association, MouthHealthy
+    url: https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-walker-1990-citrate-aluminium
+    type: rct
+    title: "The effect of oral bases on enteral aluminum absorption"
+    authors: "Walker JA, Sherman RA, Cody RP"
+    publisher: Archives of Internal Medicine
+    year: 1990
+    url: https://doi.org/10.1001/archinte.1990.00390210039010
+    doi: 10.1001/archinte.1990.00390210039010
+    pmid: "2171446"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Four regimens compared in the same 8 adults; the abstract does not say whether the order was randomised."
+  - id: exp-drinks-nolan-1990-citrate-aluminium
+    type: rct
+    title: "Influence of calcium acetate or calcium citrate on intestinal aluminum absorption"
+    authors: "Nolan CR, Califano JR, Butzin CA"
+    publisher: Kidney International
+    year: 1990
+    url: https://doi.org/10.1038/ki.1990.294
+    doi: 10.1038/ki.1990.294
+    pmid: "2266679"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Three regimens compared in the same 10 adults; the abstract does not say whether the order was randomised."
+  - id: exp-drinks-gupta-2014-citrate-aluminium
+    type: review
+    title: "Ferric Citrate Hydrate as a Phosphate Binder and Risk of Aluminum Toxicity"
+    authors: "Gupta A"
+    publisher: Pharmaceuticals
+    year: 2014
+    url: https://doi.org/10.3390/ph7100990
+    doi: 10.3390/ph7100990
+    pmid: "25341358"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-benzoates-2016
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of benzoic acid (E 210), sodium benzoate (E 211), potassium benzoate (E 212) and calcium benzoate (E 213) as food additives"
+    publisher: European Food Safety Authority
+    year: 2016
+    url: https://doi.org/10.2903/j.efsa.2016.4433
+    doi: 10.2903/j.efsa.2016.4433
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read through OpenAlex; the publisher page refused the fetch tool."
+  - id: exp-drinks-jecfa-benzoates-2021
+    type: regulatory_opinion
+    title: "JECFA database — Benzoates"
+    publisher: Joint FAO/WHO Expert Committee on Food Additives
+    year: 2021
+    url: https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1227
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-sorbates-2015
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of sorbic acid (E 200), potassium sorbate (E 202) and calcium sorbate (E 203) as food additives"
+    publisher: European Food Safety Authority
+    year: 2015
+    url: https://doi.org/10.2903/j.efsa.2015.4144
+    doi: 10.2903/j.efsa.2015.4144
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read through OpenAlex; the publisher page refused the fetch tool."
+  - id: exp-drinks-efsa-sorbates-2019
+    type: regulatory_opinion
+    title: "Opinion on the follow-up of the re-evaluation of sorbic acid (E200) and potassium sorbate (E202) as food additives"
+    publisher: European Food Safety Authority
+    year: 2019
+    url: https://doi.org/10.2903/j.efsa.2019.5625
+    doi: 10.2903/j.efsa.2019.5625
+    pmid: "32626251"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-drinks-reg-2024-2597
+    type: regulation
+    title: "Commission Regulation (EU) 2024/2597 amending Regulations (EC) No 1333/2008 and (EU) No 231/2012 as regards sorbic acid (E 200), potassium sorbate (E 202) and propyl gallate (E 310)"
+    publisher: European Union
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/2597/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-dmdc-2015
+    type: regulatory_opinion
+    title: "Scientific opinion on the re-evaluation of dimethyl dicarbonate (DMDC, E 242) as a food additive"
+    publisher: European Food Safety Authority
+    year: 2015
+    url: https://doi.org/10.2903/j.efsa.2015.4319
+    doi: 10.2903/j.efsa.2015.4319
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read through OpenAlex; the publisher page refused the fetch tool."
+  - id: exp-drinks-jecfa-dmdc-1990
+    type: regulatory_opinion
+    title: "Summary of Evaluations Performed by the Joint FAO/WHO Expert Committee on Food Additives: Dimethyl dicarbonate"
+    publisher: IPCS INCHEM
+    year: 1990
+    url: https://inchem.org/documents/jecfa/jeceval/jec_606.htm
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-fda-benzene-qa
+    type: reference
+    title: "Questions and Answers on the Occurrence of Benzene in Soft Drinks and Other Beverages"
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-drinks-fsai-benzene-2006
+    type: dataset
+    title: "Results and Conclusions - Benzene Survey 2006"
+    publisher: Food Safety Authority of Ireland
+    year: 2006
+    url: https://www.fsai.ie/enforcement-and-legislation/official-controls/monitoring/surveillance/results-and-conclusions-benzene-survey-2006
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-dir-2020-2184
+    type: regulation
+    title: "Directive (EU) 2020/2184 on the quality of water intended for human consumption"
+    publisher: European Union
+    year: 2020
+    url: https://eur-lex.europa.eu/eli/dir/2020/2184/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+
+  # ---- sulphites
+  - id: exp-drinks-efsa-sulfites-2022
+    type: regulatory_opinion
+    title: "Follow-up of the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228)"
+    publisher: European Food Safety Authority
+    year: 2022
+    url: https://doi.org/10.2903/j.efsa.2022.7594
+    doi: 10.2903/j.efsa.2022.7594
+    pmid: "36440381"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-drinks-efsa-sulfites-news-2022
+    type: reference
+    title: "Sulfites: safety concern for high consumers, but data lacking"
+    publisher: European Food Safety Authority
+    year: 2022
+    url: https://www.efsa.europa.eu/en/news/sulfites-safety-concern-high-consumers-data-lacking
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-drinks-vally-2012-sulphites
+    type: review
+    title: "Adverse reactions to the sulphite additives"
+    authors: "Vally H, Misso NL"
+    publisher: Gastroenterology and Hepatology from Bed to Bench
+    year: 2012
+    url: https://pubmed.ncbi.nlm.nih.gov/24834193/
+    pmid: "24834193"
+    licence: "CC BY-NC 3.0 (cited, not adapted)"
+    accessed: 2026-12-23
+  - id: exp-drinks-bush-1986-sulphites
+    type: observational
+    title: "Prevalence of sensitivity to sulfiting agents in asthmatic patients"
+    authors: "Bush RK, Taylor SL, Holden K, et al."
+    publisher: The American Journal of Medicine
+    year: 1986
+    url: https://doi.org/10.1016/0002-9343(86)90351-7
+    doi: 10.1016/0002-9343(86)90351-7
+    pmid: "3535492"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-reg-2019-934
+    type: regulation
+    title: "Commission Delegated Regulation (EU) 2019/934 as regards authorised oenological practices and restrictions applicable to the production and conservation of grapevine products (Annex I Part B: sulphur dioxide limits)"
+    publisher: European Union
+    year: 2019
+    url: https://eur-lex.europa.eu/eli/reg_del/2019/934/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+
+  # ---- colas
+  - id: exp-drinks-tucker-2006-cola-bmd
+    type: observational
+    title: "Colas, but not other carbonated beverages, are associated with low bone mineral density in older women: The Framingham Osteoporosis Study"
+    authors: "Tucker KL, Morita K, Qiao N, et al."
+    publisher: The American Journal of Clinical Nutrition
+    year: 2006
+    url: https://doi.org/10.1093/ajcn/84.4.936
+    doi: 10.1093/ajcn/84.4.936
+    pmid: "17023723"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-saldana-2007-cola-ckd
+    type: observational
+    title: "Carbonated beverages and chronic kidney disease"
+    authors: "Saldana TM, Basso O, Darden R, Sandler DP"
+    publisher: Epidemiology
+    year: 2007
+    url: https://doi.org/10.1097/EDE.0b013e3180646338
+    doi: 10.1097/EDE.0b013e3180646338
+    pmid: "17525693"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-lo-2021-sweetened-drinks-ckd
+    type: systematic_review
+    title: "Sugar- and artificially-sweetened beverages and the risks of chronic kidney disease: a systematic review and dose-response meta-analysis"
+    authors: "Lo WC, Ou SH, Chou CL, et al."
+    publisher: Journal of Nephrology
+    year: 2021
+    url: https://doi.org/10.1007/s40620-020-00957-0
+    doi: 10.1007/s40620-020-00957-0
+    pmid: "33502726"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+
+  # ---- brominated vegetable oil
+  - id: exp-drinks-fda-bvo
+    type: reference
+    title: "Brominated Vegetable Oil (BVO)"
+    publisher: U.S. Food and Drug Administration
+    year: 2024
+    url: https://www.fda.gov/food/food-additives-petitions/brominated-vegetable-oil-bvo
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-drinks-fr-bvo-2024
+    type: regulation
+    title: "Revocation of Authorization for Use of Brominated Vegetable Oil in Food (final rule, Federal Register 2024-14300)"
+    publisher: U.S. Food and Drug Administration
+    year: 2024
+    url: https://www.federalregister.gov/documents/2024/07/03/2024-14300/revocation-of-authorization-for-use-of-brominated-vegetable-oil-in-food
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-drinks-hc-bvo-assessment-2024
+    type: regulatory_opinion
+    title: "Summary of Health Canada's updated safety assessment of brominated vegetable oil as a food additive"
+    publisher: Health Canada
+    year: 2024
+    url: https://www.canada.ca/en/health-canada/services/food-nutrition/public-involvement-partnerships/proposal-remove-brominated-vegetable-oil-list-permitted-food-additives-other-accepted-uses/document.html
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-hc-bvo-removal-2024
+    type: regulation
+    title: "Modification to the List of permitted food additives with other accepted uses to remove brominated vegetable oil (M-FAA-24-08)"
+    publisher: Health Canada
+    year: 2024
+    url: https://www.canada.ca/en/health-canada/services/food-nutrition/public-involvement-partnerships/modification-list-permitted-food-additives-other-accepted-uses-remove-brominated-vegetable-oil.html
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-drinks-ca-hsc-109025
+    type: regulation
+    title: "California Health and Safety Code section 109025"
+    publisher: State of California (copy at FindLaw)
+    url: https://codes.findlaw.com/ca/health-and-safety-code/hsc-sect-109025/
+    licence: "Official legal text; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "The official leginfo.legislature.ca.gov page refused the fetch tool."
+  - id: exp-drinks-uk-business-companion-additives
+    type: reference
+    title: "Colours and other additives in food"
+    publisher: Business Companion, Chartered Trading Standards Institute
+    url: https://www.businesscompanion.info/node/507/printable/print
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23

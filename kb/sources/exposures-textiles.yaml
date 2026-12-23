@@ -1,0 +1,534 @@
+# Citations for the everyday exposures of the clothing category (kb/exposures). Same schema as kb/sources.yaml.
+sources:
+  - id: exp-textiles-bfr-2012
+    type: regulatory_opinion
+    title: "Introduction to the problems surrounding garment textiles (Updated BfR Opinion No. 041/2012)"
+    publisher: German Federal Institute for Risk Assessment (BfR)
+    year: 2012
+    url: https://www.bfr.bund.de/cm/349/introduction-to-the-problems-surrounding-garment-textiles.pdf
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-bfr-faq-2026
+    type: reference
+    title: "Von Farbstoffen bis Flammschutz: Chemikalien in Textilien (FAQ, 06.10.2026)"
+    publisher: German Federal Institute for Risk Assessment (BfR)
+    year: 2026
+    url: https://www.bfr.bund.de/fragen-und-antworten/thema/von-farbstoffen-bis-flammschutz-chemikalien-in-textilien/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-bfr-allergy-2026
+    type: regulatory_opinion
+    title: "Contact allergies caused by textiles: less common than previously thought (058/2026, 06/10/2026)"
+    publisher: German Federal Institute for Risk Assessment (BfR)
+    year: 2026
+    url: https://www.bfr.bund.de/en/notification/contact-allergies-caused-by-textiles-less-common-than-previously-thought/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-bfr-bpa-faq
+    type: reference
+    title: "Bisphenol A in everyday products: Answers to frequently asked questions"
+    publisher: German Federal Institute for Risk Assessment (BfR)
+    url: https://mobil.bfr.bund.de/en/faq/bisphenol_a-60837.html
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-reg-2018-1513
+    type: regulation
+    title: "Commission Regulation (EU) 2018/1513 amending Annex XVII to REACH as regards certain CMR substances, category 1A or 1B (entry 72: clothing, other textiles and footwear)"
+    publisher: EUR-Lex
+    year: 2018
+    url: https://eur-lex.europa.eu/eli/reg/2018/1513/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2018-2005
+    type: regulation
+    title: "Commission Regulation (EU) 2018/2005 amending Annex XVII to REACH as regards DEHP, DBP, BBP and DIBP (entry 51)"
+    publisher: EUR-Lex
+    year: 2018
+    url: https://eur-lex.europa.eu/eli/reg/2018/2005/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2009-552
+    type: regulation
+    title: "Commission Regulation (EC) No 552/2009 amending Annex XVII to REACH (entries 4, 7, 8 and 43)"
+    publisher: EUR-Lex
+    year: 2009
+    url: https://eur-lex.europa.eu/eli/reg/2009/552/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-dir-2002-61
+    type: regulation
+    title: "Directive 2002/61/EC amending for the nineteenth time Council Directive 76/769/EEC (azocolourants)"
+    publisher: EUR-Lex
+    year: 2002
+    url: https://eur-lex.europa.eu/eli/dir/2002/61/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2016-26
+    type: regulation
+    title: "Commission Regulation (EU) 2016/26 amending Annex XVII to REACH as regards nonylphenol ethoxylates (entry 46a)"
+    publisher: EUR-Lex
+    year: 2016
+    url: https://eur-lex.europa.eu/eli/reg/2016/26/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-reg-2024-2462
+    type: regulation
+    title: "Commission Regulation (EU) 2024/2462 amending Annex XVII to REACH as regards PFHxA, its salts and PFHxA-related substances (entry 79)"
+    publisher: EUR-Lex
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/2462/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-dec-2014-227
+    type: regulation
+    title: "Commission Implementing Decision 2014/227/EU on the non-approval of certain biocidal active substances"
+    publisher: EUR-Lex
+    year: 2014
+    url: https://eur-lex.europa.eu/eli/dec_impl/2014/227/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-cstee-azo-1999
+    type: regulatory_opinion
+    title: "Opinion on Risk of cancer caused by textiles and leather goods coloured with azo-dyes (18 January 1999)"
+    publisher: "European Commission, Scientific Committee on Toxicity, Ecotoxicity and the Environment (CSTEE)"
+    year: 1999
+    url: https://ec.europa.eu/health/scientific_committees/environmental_risks/opinions/sctee/sct_out27_en.htm
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-ec-roadmap-2026
+    type: reference
+    title: "Update of the European Commission’s rolling list of the “Restrictions Roadmap”, version 2026 (2 July 2026)"
+    publisher: European Commission
+    year: 2026
+    url: https://single-market-economy.ec.europa.eu/document/download/4ef94c94-79f1-46ce-884d-217749006428_en?filename=RestrictionsRoadmap_amendment_2026%281%29.pdf
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-ec-safety-gate-2025
+    type: reference
+    title: "Increased action against dangerous products in the EU in 2025 (9 March 2026)"
+    publisher: European Commission
+    year: 2026
+    url: https://commission.europa.eu/news-and-media/news/increased-action-against-dangerous-products-eu-2025-2026-03-09_en
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-eea-alerts-2026
+    type: dataset
+    title: "Number of annual chemical risk alerts for textile products in the EU"
+    publisher: European Environment Agency
+    year: 2026
+    url: https://www.eea.europa.eu/en/circularity/sectoral-modules/textiles/number-of-annual-chemical-risk-alerts-for-textile-products-in-the-eu
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-eea-plastic-2021
+    type: reference
+    title: "Plastic in textiles: towards a circular economy for synthetic textiles in Europe"
+    publisher: European Environment Agency
+    year: 2021
+    url: https://www.eea.europa.eu/themes/waste/resource-efficiency/plastic-in-textiles-towards-a
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-eea-pfas-2024
+    type: reference
+    title: "PFAS in textiles in Europe’s circular economy"
+    publisher: European Environment Agency
+    year: 2024
+    url: https://www.eea.europa.eu/en/analysis/publications/pfas-in-textiles-in-europes-circular-economy
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-efsa-bpa-2023
+    type: reference
+    title: "Bisphenol A in food is a health risk (19 April 2023)"
+    publisher: European Food Safety Authority
+    year: 2023
+    url: https://www.efsa.europa.eu/en/news/bisphenol-food-health-risk
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-efsa-pfas-2020
+    type: reference
+    title: "PFAS in food: EFSA assesses risks and sets tolerable intake (17 September 2020)"
+    publisher: European Food Safety Authority
+    year: 2020
+    url: https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-iarc-131-news
+    type: reference
+    title: "IARC Monographs Volume 131: Cobalt, antimony compounds, and weapons-grade tungsten alloy (5 May 2023)"
+    publisher: International Agency for Research on Cancer (WHO)
+    year: 2023
+    url: https://www.iarc.who.int/news-events/iarc-monographs-volume-131-cobalt-antimony-compounds-and-weapons-grade-tungsten-alloy
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-who-microplastics-2022
+    type: reference
+    title: "Dietary and inhalation exposure to nano- and microplastic particles and potential implications for human health"
+    publisher: World Health Organization
+    year: 2022
+    url: https://www.who.int/publications/i/item/9789240054608
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-uokik-chemistry-2026
+    type: reference
+    title: "Między nami jest chemia – kontrola Inspekcji Handlowej (15.05.2026)"
+    publisher: Urząd Ochrony Konkurencji i Konsumentów (UOKiK)
+    year: 2026
+    url: https://uokik.gov.pl/miedzy-nami-jest-chemia-kontrola-inspekcji-handlowej-2026
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-uokik-chemistry-list-2025
+    type: dataset
+    title: "Wykaz skontrolowanych produktów – chemia w produktach (badania laboratoryjne w 2025 r., stan na 5.12.2025)"
+    publisher: Urząd Ochrony Konkurencji i Konsumentów (UOKiK)
+    year: 2026
+    url: https://uokik.gov.pl/Download/1916
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "A list of single results without totals; the totals in the knowledge base are our own count of its rows."
+  - id: exp-oeko-tex-100-2026
+    type: standard
+    title: "OEKO-TEX limit values, version 03.2026 (valid from 01.09.2026): STANDARD 100, Annexes 4 and 6"
+    publisher: OEKO-TEX Association; workbook hosted by Hohenstein
+    year: 2026
+    url: https://www.hohenstein.de/fileadmin/user_upload/Downloads/Test_Standards/OEKO-TEX/OEKO-TEX_RSL.xlsx
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-osha-1910-269
+    type: regulation
+    title: "29 CFR 1910.269 — Electric power generation, transmission, and distribution (paragraph (l)(8) and Appendix E)"
+    publisher: U.S. Occupational Safety and Health Administration; text at Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1910.269
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-textiles-us-cfr-1615
+    type: regulation
+    title: "16 CFR Part 1615 — Standard for the Flammability of Children’s Sleepwear: Sizes 0 Through 6X (§ 1615.1, § 1615.3)"
+    publisher: U.S. Consumer Product Safety Commission; text at Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/16/1615.1
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-textiles-uk-nightwear-1985
+    type: regulation
+    title: "The Nightwear (Safety) Regulations 1985 (S.I. 1985 No. 2043)"
+    publisher: legislation.gov.uk
+    year: 1985
+    url: https://www.legislation.gov.uk/uksi/1985/2043/made
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-health-canada-flammability
+    type: reference
+    title: "Industry Guide to Flammability of Textile Products in Canada"
+    publisher: Health Canada
+    url: https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/industry-guide-flammability-textile.html
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-burns-india-2019
+    type: observational
+    title: "An Observational Study on Clothing Characteristics Involved as Major Contributors in Sustaining Domestic Burns Injuries"
+    publisher: World Journal of Plastic Surgery
+    year: 2019
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6790257/
+    doi: "10.29252/wjps.8.3.293"
+    pmid: "31620329"
+    licence: "CC BY 3.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-burns-nsw-2015
+    type: observational
+    title: "Clothing-related burns in New South Wales, Australia: impact of legislation on a continuing problem"
+    publisher: Burns
+    year: 2015
+    url: https://doi.org/10.1016/j.burns.2014.10.013
+    doi: "10.1016/j.burns.2014.10.013"
+    pmid: "25435488"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-malinauskiene-disperse-2013
+    type: review
+    title: "Contact allergy from disperse dyes in textiles: a review"
+    publisher: Contact Dermatitis
+    year: 2013
+    url: https://doi.org/10.1111/cod.12001
+    doi: "10.1111/cod.12001"
+    pmid: "23289879"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-hernandez-textile-dyes-2024
+    type: observational
+    title: "Sensitization to textile dyes in Spain: Epidemiological situation (2019-2022)"
+    publisher: Contact Dermatitis
+    year: 2024
+    url: https://doi.org/10.1111/cod.14513
+    doi: "10.1111/cod.14513"
+    pmid: "38348533"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-pirow-textile-allergy-2026
+    type: review
+    title: "Contact allergies from clothing textiles - is there a cause for growing concern?"
+    publisher: Archives of Toxicology
+    year: 2026
+    url: https://doi.org/10.1007/s00204-026-04556-z
+    doi: "10.1007/s00204-026-04556-z"
+    pmid: "42786236"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-de-groot-durable-press-2010
+    type: review
+    title: "Formaldehyde-releasers: relationship to formaldehyde contact allergy. Part 2. Formaldehyde-releasers in clothes: durable press chemical finishes"
+    publisher: Contact Dermatitis
+    year: 2010
+    url: https://doi.org/10.1111/j.1600-0536.2010.01698.x
+    doi: "10.1111/j.1600-0536.2010.01698.x"
+    pmid: "20236157"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-tang-clothing-phthalates-2020
+    type: observational
+    title: "Phthalates in preschool children's clothing manufactured in seven Asian countries: Occurrence, profiles and potential health risks"
+    publisher: Journal of Hazardous Materials
+    year: 2020
+    url: https://doi.org/10.1016/j.jhazmat.2019.121681
+    doi: "10.1016/j.jhazmat.2019.121681"
+    pmid: "31757725"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-gong-clothing-phthalates-2016
+    type: observational
+    title: "Impact of Clothing on Dermal Exposure to Phthalates: Observations and Insights from Sampling Both Skin and Clothing"
+    publisher: "Environmental Science & Technology"
+    year: 2016
+    url: https://doi.org/10.1021/acs.est.6b00113
+    doi: "10.1021/acs.est.6b00113"
+    pmid: "27007912"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-greenpeace-2025
+    type: reference
+    title: "New Report: Hazardous chemicals in Shein clothing continue to violate EU limits (20 November 2025)"
+    publisher: Greenpeace European Unit
+    year: 2025
+    url: https://www.greenpeace.org/eu-unit/issues/pollution/47807/new-report-hazardous-chemicals-in-shein-clothing-continue-to-violate-eu-limits/
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-textiles-chemtrust-2025
+    type: reference
+    title: "New report finds hazardous chemicals in Shein clothing above EU limits (4 December 2025)"
+    publisher: CHEM Trust
+    year: 2025
+    url: https://chemtrust.org/news/report_finds_hazardous_chemicals_in_shein_clothing_above_eu_limits/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-reach4textiles-results
+    type: reference
+    title: "REACH4Textiles: project results"
+    publisher: Centexbel
+    url: https://www.centexbel.be/en/knowledge-hub/depth-articles/substances-concern/reach4textiles-project-results
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-abc-antibacterial-clothing-2024
+    type: rct
+    title: "Effectiveness of antibacterial therapeutic clothing vs. nonantibacterial therapeutic clothing in patients with moderate-to-severe atopic dermatitis: a randomized controlled observer-blind pragmatic trial (ABC trial)"
+    publisher: British Journal of Dermatology
+    year: 2024
+    url: https://doi.org/10.1093/bjd/ljad437
+    doi: "10.1093/bjd/ljad437"
+    pmid: "37936331"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-nyakundi-dermal-bisphenols-2026
+    type: systematic_review
+    title: "Dermal Exposure to Bisphenols and Their Analogs: A Systematic Review and Narrative Synthesis"
+    publisher: Current Environmental Health Reports
+    year: 2026
+    url: https://doi.org/10.1007/s40572-026-00574-2
+    doi: "10.1007/s40572-026-00574-2"
+    pmid: "43024037"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-freire-socks-bpa-2019
+    type: observational
+    title: "Concentrations of bisphenol A and parabens in socks for infants and young children in Spain and their hormone-like activities"
+    publisher: Environment International
+    year: 2019
+    url: https://doi.org/10.1016/j.envint.2019.04.013
+    doi: "10.1016/j.envint.2019.04.013"
+    pmid: "30986741"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-herrero-clothes-bpa-2023
+    type: observational
+    title: "Dermal exposure to bisphenols in pregnant women's and baby clothes: Risk characterization"
+    publisher: Science of the Total Environment
+    year: 2023
+    url: https://doi.org/10.1016/j.scitotenv.2023.163122
+    doi: "10.1016/j.scitotenv.2023.163122"
+    pmid: "37001656"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-xue-infant-clothing-bpa-2017
+    type: observational
+    title: "Bisphenols, Benzophenones, and Bisphenol A Diglycidyl Ethers in Textiles and Infant Clothing"
+    publisher: "Environmental Science & Technology"
+    year: 2017
+    url: https://doi.org/10.1021/acs.est.7b00701
+    doi: "10.1021/acs.est.7b00701"
+    pmid: "28368574"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kim-pet-catalyst-2019
+    type: reference
+    title: "Effect of Polycondensation Catalyst on Fiber Structure Development in High-Speed Melt Spinning of Poly (Ethylene Terephthalate)"
+    publisher: Polymers
+    year: 2019
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6961032/
+    doi: "10.3390/polym11121931"
+    pmid: "31771127"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-textiles-fibre-market-2026
+    type: reference
+    title: "Textile Exchange reports progress in production (Materials Market Report 2026, 22 September 2026)"
+    publisher: Resource Recycling
+    year: 2026
+    url: https://resource-recycling.com/recycling/2026/09/22/textile-exchange-reports-progress-in-production/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-textiles-refashion-mmr-2025
+    type: reference
+    title: "Materials Market Report 2025 – Textile Exchange (13 November 2025)"
+    publisher: Refashion
+    year: 2025
+    url: https://pro.refashion.fr/veille/materials-market-report-2025-textile-exchange
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-biver-antimony-sweat-2021
+    type: reference
+    title: "Antimony release from polyester textiles by artificial sweat solutions: A call for a standardized procedure"
+    publisher: Regulatory Toxicology and Pharmacology
+    year: 2021
+    url: https://doi.org/10.1016/j.yrtph.2020.104824
+    doi: "10.1016/j.yrtph.2020.104824"
+    pmid: "33221423"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-chu-antimony-china-2021
+    type: reference
+    title: "Dynamic flow and pollution of antimony from polyethylene terephthalate (PET) fibers in China"
+    publisher: Science of the Total Environment
+    year: 2021
+    url: https://doi.org/10.1016/j.scitotenv.2020.144643
+    doi: "10.1016/j.scitotenv.2020.144643"
+    pmid: "33540166"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-antimony-speciation-2025
+    type: reference
+    title: "A step towards understanding plastic complexity: Antimony speciation in consumer plastics and synthetic textiles revealed by XAS"
+    publisher: Journal of Environmental Sciences
+    year: 2025
+    url: https://doi.org/10.1016/j.jes.2024.02.006
+    doi: "10.1016/j.jes.2024.02.006"
+    pmid: "39855784"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-shafik-polyester-dogs-1993
+    type: reference
+    title: "Effect of different types of textile fabric on spermatogenesis: an experimental study"
+    publisher: Urological Research
+    year: 1993
+    url: https://doi.org/10.1007/BF00296839
+    doi: "10.1007/BF00296839"
+    pmid: "8279095"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-shafik-polyester-sling-1992
+    type: observational
+    title: "Contraceptive efficacy of polyester-induced azoospermia in normal men"
+    publisher: Contraception
+    year: 1992
+    url: https://doi.org/10.1016/0010-7824(92)90157-o
+    doi: "10.1016/0010-7824(92)90157-o"
+    pmid: "1623716"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-minguez-underwear-2018
+    type: observational
+    title: "Type of underwear worn and markers of testicular function among men attending a fertility center"
+    publisher: Human Reproduction
+    year: 2018
+    url: https://doi.org/10.1093/humrep/dey259
+    doi: "10.1093/humrep/dey259"
+    pmid: "30102388"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-blum-tris-sleepwear-1978
+    type: observational
+    title: "Children absorb tris-BP flame retardant from sleepwear: urine contains the mutagenic metabolite, 2,3-dibromopropanol"
+    publisher: Science
+    year: 1978
+    url: https://doi.org/10.1126/science.684422
+    doi: "10.1126/science.684422"
+    pmid: "684422"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-dk-bek-464-2025
+    type: regulation
+    title: "Bekendtgørelse nr. 464 af 2. maj 2025 om forbud mod import og salg til forbrugere af beklædning, fodtøj og visse imprægneringsmidler, der indeholder PFAS"
+    publisher: Retsinformation (Denmark)
+    year: 2025
+    url: https://www.retsinformation.dk/eli/lta/2025/464
+    licence: "Official legal text; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Read in the PDF version (…/eli/lta/2025/464/pdf)."
+  - id: exp-fr-pfas-law-2025
+    type: reference
+    title: "Protéger la population des risques liés aux PFAS : loi du 27 février 2025"
+    publisher: Ministère de la Transition écologique (France)
+    year: 2026
+    url: https://www.ecologie.gouv.fr/politiques-publiques/proteger-population-risques-lies-aux-pfas-loi-du-27-fevrier-2025
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-ny-pfas-apparel-law
+    type: reference
+    title: "PFAS in Apparel Law"
+    publisher: New York State Department of Environmental Conservation
+    url: https://dec.ny.gov/environmental-protection/pollution-prevention/pfas-in-apparel-law
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-de-falco-washing-2019
+    type: observational
+    title: "The contribution of washing processes of synthetic clothes to microplastic pollution"
+    publisher: Scientific Reports
+    year: 2019
+    url: https://doi.org/10.1038/s41598-019-43023-x
+    doi: "10.1038/s41598-019-43023-x"
+    pmid: "31036862"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-de-falco-air-2020
+    type: observational
+    title: "Microfiber Release to Water, Via Laundering, and to Air, via Everyday Use: A Comparison between Polyester Clothing with Differing Textile Parameters"
+    publisher: "Environmental Science & Technology"
+    year: 2020
+    url: https://doi.org/10.1021/acs.est.9b06892
+    doi: "10.1021/acs.est.9b06892"
+    pmid: "32101431"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-napper-microfibre-devices-2020
+    type: observational
+    title: "The efficiency of devices intended to reduce microfibre release during clothes washing"
+    publisher: Science of the Total Environment
+    year: 2020
+    url: https://doi.org/10.1016/j.scitotenv.2020.140412
+    doi: "10.1016/j.scitotenv.2020.140412"
+    pmid: "32682545"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-fr-microfibre-filter-2026
+    type: reference
+    title: "Question écrite n° 18344 : Décret d’application de la loi AGEC relatif aux filtres à microfibres (réponse du 6 octobre 2026)"
+    publisher: Assemblée nationale (France)
+    year: 2026
+    url: https://questions.assemblee-nationale.fr/q17/17-18344QE.htm
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23

@@ -1,0 +1,154 @@
+id: pfas-drinking-water
+category: water
+name:
+  en: "PFAS (\"forever chemicals\") in tap water"
+  pl: "PFAS („wieczne chemikalia”) w kranówce"
+summary:
+  en: >-
+    PFAS are industrial chemicals that barely break down and build up in the body. The effect regulators rely on is a
+    weaker response to vaccines in children. Food brings in more than water for most people; tap water matters near
+    polluted sites. Since 2026 water in the EU has to meet a limit for 20 PFAS.
+  pl: >-
+    PFAS to przemysłowe związki, które prawie się nie rozkładają i gromadzą się w organizmie. Skutek, na którym
+    opierają się normy, to słabsza odpowiedź dzieci na szczepienia. U większości osób więcej PFAS pochodzi z żywności
+    niż z wody; kranówka ma znaczenie w pobliżu skażonych miejsc. Od 2026 r. woda w UE musi spełniać limit dla 20
+    PFAS.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        PFAS reach water mainly through soil polluted by fire-fighting foam and through industrial discharges. Most
+        people take them in with food and drinking water; near polluted sites, water is the main source.
+      pl: >-
+        PFAS trafiają do wody głównie z gleby skażonej pianami gaśniczymi i ze zrzutów przemysłowych. Większość ludzi
+        przyjmuje je z żywnością i wodą; w pobliżu skażonych miejsc głównym źródłem jest woda.
+    sources:
+      - { id: exp-body-water-gis-water-2026, locator: "Suma PFAS" }
+      - { id: exp-body-water-iarc-pfoa-2023, locator: "Exposure to PFOA and PFOS" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [children]
+    note:
+      en: >-
+        Children with more PFAS in their blood make fewer antibodies after vaccination. In a meta-analysis of 14
+        reports, each doubling of PFOA or PFOS went with antibody levels about 10% lower. EFSA chose this effect as
+        the basis for its intake limit.
+      pl: >-
+        Dzieci z wyższym poziomem PFAS we krwi wytwarzają po szczepieniu mniej przeciwciał. W metaanalizie 14 prac
+        każde podwojenie poziomu PFOA lub PFOS wiązało się z poziomem przeciwciał niższym o około 10%. Na tym skutku
+        EFSA oparła swój limit spożycia.
+    sources:
+      - { id: exp-body-water-crawford-2023, locator: "abstract" }
+      - { id: exp-body-water-efsa-pfas-2020, locator: "abstract" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        IARC classes PFOA as carcinogenic to humans (Group 1) and PFOS as possibly carcinogenic (Group 2B). For PFOA
+        the evidence in people was limited, for kidney and testicular cancer. A class says how strong the evidence is,
+        not how large the risk is at a given dose.
+      pl: >-
+        IARC zalicza PFOA do czynników rakotwórczych dla człowieka (grupa 1), a PFOS do możliwie rakotwórczych (grupa
+        2B). Dowody u ludzi były dla PFOA ograniczone i dotyczyły raka nerki i jądra. Grupa mówi o sile dowodów, a nie
+        o wielkości ryzyka przy danej dawce.
+    sources:
+      - { id: exp-body-water-iarc-pfoa-2023, locator: "Results of the evaluation; IARC Monographs classification" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA's tolerable weekly intake for four PFAS together is 4.4 ng per kg of body weight, and part of the
+        European population exceeds it. Fish, fruit and eggs contributed most to exposure. Toddlers and other children
+        take in about twice as much per kg as adults.
+      pl: >-
+        Tolerowane tygodniowe pobranie według EFSA to 4,4 ng na kg masy ciała łącznie dla czterech PFAS, a część
+        mieszkańców Europy je przekracza. Najwięcej wnosiły ryby, owoce i jaja. Małe dzieci pobierają na kg masy ciała
+        około dwa razy więcej niż dorośli.
+    sources:
+      - { id: exp-body-water-efsa-pfas-2020, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In a study of 18 drinking water samples from Poznań County, 14 had no detectable PFAS and the rest had 0.0014
+        to 0.0041 µg/L, far below the limit of 0.10 µg/L. The authors note that data for the rest of Poland are
+        scarce.
+      pl: >-
+        W badaniu 18 próbek wody pitnej z powiatu poznańskiego w 14 nie wykryto PFAS, a w pozostałych było ich
+        0,0014–0,0041 µg/l, czyli znacznie poniżej limitu 0,10 µg/l. Autorzy zaznaczają, że danych z reszty Polski
+        jest mało.
+    sources:
+      - { id: exp-body-water-sikora-2025, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Drinking water limits: 0.10 µg/L for the sum of 20 listed PFAS, or 0.50 µg/L for all PFAS. Countries may use
+        either one or both.
+      pl: >-
+        Limity w wodzie do spożycia: 0,10 µg/l dla sumy 20 wymienionych PFAS albo 0,50 µg/l dla wszystkich PFAS.
+        Państwo może stosować jeden z nich lub oba.
+    since: "2026-01-12"
+    source: exp-drinks-dir-2020-2184
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        Limit of 0.10 µg/L for the sum of 20 PFAS, written into the Health Ministry's water regulation.
+      pl: >-
+        Limit 0,10 µg/l dla sumy 20 PFAS, zapisany w rozporządzeniu Ministra Zdrowia w sprawie jakości wody.
+    since: "2026-06-24"
+    source: exp-body-water-dzu-2026-748
+actions:
+  - text:
+      en: >-
+        Look up your water supplier's latest test results. In Poland it must make them available on its website or app
+        at least once a year.
+      pl: >-
+        Sprawdź najnowsze wyniki badań swojego dostawcy wody. W Polsce musi je udostępniać na stronie lub w aplikacji
+        co najmniej raz w roku.
+    source: exp-body-water-dzu-2026-605
+  - text:
+      en: >-
+        If local levels are high, an under-sink reverse osmosis filter is the most dependable option: it removed 94%
+        or more in a US test of home filters. Carbon filters averaged 73%, from none to all.
+      pl: >-
+        Jeśli lokalne poziomy są wysokie, najpewniejszy jest podzlewowy filtr z odwróconą osmozą: w amerykańskim
+        teście filtrów domowych usuwał co najmniej 94%. Filtry węglowe usuwały średnio 73%, od zera do całości.
+    source: exp-body-water-duke-pfas-filters
+  - text:
+      en: >-
+        Do not count on every filter jug. In a test of 12 jugs and 5 bottle filters, removal ranged from 31 to 99%.
+      pl: >-
+        Nie zakładaj, że każdy dzbanek z filtrem wystarczy. W teście 12 dzbanków i 5 butelek z filtrem skuteczność
+        wynosiła od 31 do 99%.
+    source: exp-body-water-zarebska-2025
+priority:
+  severity: 3
+  exposure: 2
+  ease: 2
+  basis:
+    en: >-
+      The effect on vaccine response is consistent across studies and part of the European population is above EFSA's
+      limit, but most of the intake is from food. The one Polish study cited here found little in tap water.
+    pl: >-
+      Wpływ na odpowiedź na szczepienia powtarza się w badaniach, a część mieszkańców Europy przekracza limit EFSA,
+      ale większość PFAS pochodzi z żywności. Jedyne przytoczone tu polskie badanie wykryło w kranówce niewiele.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Polish regulation mentions PFAS Total only when defining the sum of 20 PFAS; its limit is for the sum."
+  - "Nationwide PFAS results for Polish tap water and for bottled water were not found."

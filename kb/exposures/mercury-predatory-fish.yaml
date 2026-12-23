@@ -1,0 +1,166 @@
+id: mercury-predatory-fish
+category: food
+name:
+  en: Methylmercury in large predatory fish
+  pl: Metylortęć w dużych rybach drapieżnych
+summary:
+  en: >-
+    A mercury compound that builds up along the food chain, so swordfish, shark, marlin, tuna and pike carry the most.
+    The concern is the developing brain before birth and in early childhood. Fish as a whole keeps its benefits; the
+    advice is about choosing species.
+  pl: >-
+    Związek rtęci, który gromadzi się w łańcuchu pokarmowym, dlatego najwięcej jest go w mieczniku, rekinie, marlinie,
+    tuńczyku i szczupaku. Obawy dotyczą rozwijającego się mózgu przed urodzeniem i we wczesnym dzieciństwie. Ryby jako
+    całość zachowują swoje zalety; zalecenia dotyczą wyboru gatunków.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Mercury reaches water from natural sources and from human activity. Bacteria turn it into methylmercury, which
+        passes from small fish to the larger ones that eat them, so big predators hold the most.
+      pl: >-
+        Rtęć trafia do wody ze źródeł naturalnych i wskutek działalności człowieka. Bakterie zamieniają ją w metylortęć,
+        która przechodzi z małych ryb do większych, które je zjadają, więc najwięcej mają jej duże drapieżniki.
+    sources:
+      - { id: exp-food-who-mercury, locator: "Overview" }
+      - { id: exp-food-efsa-mercury-2012, locator: "background notes" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [pregnancy, children]
+    note:
+      en: >-
+        It affects the developing brain and nervous system. At the exposures seen in recent cohorts the effect is small:
+        a 2025 meta-analysis found slightly lower language scores in children whose mothers had more of it in their
+        blood, while a review of 32 studies of children up to 5 found mostly weak evidence.
+      pl: >-
+        Wpływa na rozwijający się mózg i układ nerwowy. Przy narażeniu z nowszych badań skutek jest mały: metaanaliza z
+        2025 r. wykazała nieco słabsze wyniki językowe dzieci, których matki miały więcej metylortęci we krwi, a w
+        przeglądzie 32 badań dzieci do 5 lat dowody były przeważnie słabe.
+    sources:
+      - { id: exp-food-efsa-mercury-2012, locator: "1st paragraph" }
+      - { id: exp-food-kopylev-2025, locator: "Abstract" }
+      - { id: exp-food-dack-2022, locator: "Abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, children, pregnancy]
+    note:
+      en: >-
+        EFSA's tolerable weekly intake is 1.3 µg per kg of body weight, which is 91 µg for a person of 70 kg. A 100 g
+        portion of fish at the 1.0 mg/kg legal limit holds 100 µg. EFSA confirmed the value again in its latest review.
+      pl: >-
+        Tolerowane tygodniowe pobranie według EFSA to 1,3 µg na kg masy ciała, czyli 91 µg dla osoby ważącej 70 kg.
+        Porcja 100 g ryby o zawartości równej limitowi 1,0 mg/kg ma 100 µg. W najnowszym przeglądzie EFSA podtrzymała tę
+        wartość.
+    sources:
+      - { id: exp-food-efsa-metals, locator: "timeline entry on mercury" }
+      - { id: exp-food-reg-2023-915, locator: "Annex I, point 3.3.1.2" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, pregnancy]
+    note:
+      en: >-
+        In an EFSA survey about a third of EU fish eaters, pregnant women included, said they eat species with the
+        highest mercury limits three or more times a week. Most national authorities advise 1–2 portions a week of those
+        species, or 3–4 of the low-mercury ones.
+      pl: >-
+        W badaniu EFSA około jedna trzecia osób jedzących ryby w UE, także kobiet w ciąży, podała, że gatunki o
+        najwyższych limitach rtęci je co najmniej trzy razy w tygodniu. Większość krajów zaleca 1–2 porcje takich
+        gatunków tygodniowo albo 3–4 porcje gatunków o małej zawartości rtęci.
+    sources: [{ id: exp-food-efsa-metals, locator: "timeline entry on the fish consumption survey" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        None of this is a reason to give up fish: EFSA says limiting the high-mercury species keeps the benefits. Tuna
+        is where authorities disagree. In pregnancy the Polish patient portal advises against it, the NHS allows up to 4
+        cans a week, and the US lists canned light tuna among its best choices.
+      pl: >-
+        To nie powód, by rezygnować z ryb: według EFSA ograniczenie gatunków bogatych w rtęć pozwala zachować korzyści.
+        Zalecenia urzędów różnią się co do tuńczyka. W ciąży polski portal pacjenta go odradza, brytyjski NHS dopuszcza
+        do 4 puszek tygodniowo, a w USA jasny tuńczyk z puszki jest na liście najlepszych wyborów.
+    sources:
+      - { id: exp-food-efsa-seafood-2015, locator: "1st paragraph" }
+      - { id: exp-food-pacjent-fish, locator: "Kiedy zachować szczególną ostrożność" }
+      - { id: exp-food-nhs-fish, locator: "Eating fish while trying to get pregnant, and during pregnancy and breastfeeding" }
+      - { id: exp-food-fda-fish, locator: "table of best choices, good choices and choices to avoid" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Maximum mercury levels: 1.0 mg/kg in tuna, swordfish, shark, marlin, pike, halibut, sturgeon and some others;
+        0.30 in salmon, trout, herring, mackerel, sardine, sprat, cod, carp and others; 0.50 in the remaining fish.
+      pl: >-
+        Najwyższe dopuszczalne poziomy rtęci: 1,0 mg/kg w tuńczyku, mieczniku, rekinie, marlinie, szczupaku, halibucie,
+        jesiotrze i kilku innych; 0,30 w łososiu, pstrągu, śledziu, makreli, sardynce, szprocie, dorszu, karpiu i
+        innych; 0,50 w pozostałych rybach.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        The state patient portal advises pregnant and breastfeeding women and small children not to eat predatory fish,
+        naming swordfish, shark, king mackerel, tuna and pike.
+      pl: >-
+        Państwowy portal pacjenta zaleca, by kobiety w ciąży, karmiące i małe dzieci nie jadły ryb drapieżnych; wymienia
+        m.in. miecznika, rekina, makrelę królewską, tuńczyka i szczupaka.
+    source: exp-food-pacjent-fish
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: >-
+        In pregnancy and while breastfeeding: 2–3 servings a week from the low-mercury list. Avoid king mackerel,
+        marlin, orange roughy, shark, swordfish, bigeye tuna and tilefish from the Gulf of Mexico.
+      pl: >-
+        W ciąży i podczas karmienia piersią: 2–3 porcje tygodniowo z listy ryb o małej zawartości rtęci. Unikać makreli
+        królewskiej, marlina, gardłosza atlantyckiego, rekina, miecznika, tuńczyka wielkookiego i płytecznika z Zatoki
+        Meksykańskiej.
+    source: exp-food-fda-fish
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        No shark, swordfish or marlin in pregnancy, when trying for a baby, or under 16; other adults at most one
+        portion a week. In pregnancy no more than 4 cans of tuna or 2 tuna steaks a week.
+      pl: >-
+        W ciąży, przy staraniach o dziecko i przed 16. rokiem życia: bez rekina, miecznika i marlina; pozostali dorośli
+        najwyżej jedna porcja tygodniowo. W ciąży do 4 puszek tuńczyka lub 2 steków z tuńczyka tygodniowo.
+    source: exp-food-nhs-fish
+actions:
+  - text:
+      en: "Choose low-mercury fish: farmed salmon, Atlantic mackerel, pollock, sardines, cod, trout, hake, flounder."
+      pl: "Wybieraj ryby z małą zawartością rtęci: łososia hodowlanego, makrelę atlantycką, mintaja, sardynki, dorsza, pstrąga, morszczuka, flądrę."
+    source: exp-food-pacjent-fish
+  - text:
+      en: In pregnancy, while breastfeeding and for small children, leave out predatory fish.
+      pl: W ciąży, podczas karmienia piersią i u małych dzieci zrezygnuj z ryb drapieżnych.
+    source: exp-food-pacjent-fish
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The concern is brain development, and at recently studied exposures the average effect is small. It matters for
+      people who often eat a few species, mostly in pregnancy and childhood; choosing other fish solves it.
+    pl: >-
+      Chodzi o rozwój mózgu, a przy narażeniu z nowszych badań średni skutek jest mały. Ma to znaczenie dla osób często
+      jedzących kilka gatunków, głównie w ciąży i dzieciństwie; wystarczy wybierać inne ryby.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Polish patient portal's list of predatory fish also names pangasius and tilapia, which EU law and the US list treat as low in mercury; they are left out here."
+  - "EFSA's 2012 and 2015 opinions were read through EFSA's news pages because the journal pages did not open."
+  - "A 2026 meta-analysis of full-scale IQ (PMID 42541101) gave an estimate whose confidence interval includes zero; only its abstract was seen, and it is not cited."

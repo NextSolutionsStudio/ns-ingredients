@@ -1,0 +1,89 @@
+id: potassium-sorbate-e202
+category: drinks
+name:
+  en: Potassium sorbate (E 202)
+  pl: Sorbinian potasu (E 202)
+summary:
+  en: >-
+    A preservative against moulds and yeasts, common in soft drinks, cheese, baked goods and dried fruit. EFSA found no
+    adverse effects in animal studies up to very high doses. Its current daily limit dates from 2019, and estimated
+    intakes are well below it in every age group.
+  pl: >-
+    Konserwant przeciw pleśniom i drożdżom, częsty w napojach, serach, wypiekach i suszonych owocach. W badaniach na
+    zwierzętach EFSA nie znalazła niekorzystnych skutków nawet przy bardzo wysokich dawkach. Obecny limit dzienny
+    pochodzi z 2019 r., a szacowane spożycie jest znacznie niższe we wszystkich grupach wieku.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Sorbic acid occurs naturally in rowan berries, but practically all of it on the market is synthetic, made from
+        crotonaldehyde and ketene. Adding potassium hydroxide gives the salt.
+      pl: >-
+        Kwas sorbowy występuje naturalnie w jarzębinie, ale praktycznie cały dostępny na rynku jest syntetyczny i
+        powstaje z aldehydu krotonowego i ketenu. Po dodaniu wodorotlenku potasu otrzymuje się sól.
+    sources: [{ id: col-wikipedia-potassium-sorbate, locator: "Introduction; Production" }]
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        EFSA found no evidence that sorbic acid or potassium sorbate damages genes. In rats, up to 9,200 mg per kg of
+        body weight a day caused no adverse effects in short- and long-term studies.
+      pl: >-
+        EFSA nie znalazła dowodów, że kwas sorbowy lub sorbinian potasu uszkadza geny. U szczurów dawki do 9200 mg na kg
+        masy ciała dziennie nie wywołały niekorzystnych skutków w badaniach krótko- i długoterminowych.
+    sources: [{ id: exp-drinks-efsa-sorbates-2015, locator: "Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA cut the EU limit from 25 to a temporary 3 mg per kg a day in 2015 and, after a new study, set it at 11 mg
+        in 2019: 770 mg at 70 kg. Flavoured drinks may contain up to 300 mg per litre, so that is about 2.5 litres a
+        day. Estimated intakes are well below the limit in all age groups.
+      pl: >-
+        EFSA obniżyła w 2015 r. unijny limit z 25 do tymczasowych 3 mg na kg masy ciała dziennie, a po nowym badaniu
+        ustaliła go w 2019 r. na 11 mg, czyli 770 mg przy 70 kg. Napoje aromatyzowane mogą zawierać do 300 mg na litr,
+        więc odpowiada to około 2,5 litra dziennie. Szacowane spożycie jest znacznie poniżej limitu we wszystkich
+        grupach wieku.
+    sources:
+      - { id: exp-drinks-efsa-sorbates-2015, locator: "Abstract" }
+      - { id: exp-drinks-efsa-sorbates-2019, locator: "Abstract" }
+      - { id: exp-drinks-reg-2024-2597, locator: "Recitals (EFSA opinion of 1 March 2019)" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Stricter purity limits for the additive: at most 0.1 mg of lead, 0.1 mg of arsenic and 0.01 mg of mercury per
+        kg.
+      pl: >-
+        Ostrzejsze normy czystości dodatku: najwyżej 0,1 mg ołowiu, 0,1 mg arsenu i 0,01 mg rtęci na kg.
+    scope:
+      en: purity of the additive
+      pl: czystość dodatku
+    since: "2025-04-27"
+    source: exp-drinks-reg-2024-2597
+priority:
+  severity: 1
+  exposure: 4
+  ease: 3
+  basis:
+    en: >-
+      No harm was shown even at very high doses in animals, and intakes are well below the limit. It is found in many
+      kinds of food, so avoiding all of it takes effort.
+    pl: >-
+      Nawet przy bardzo wysokich dawkach u zwierząt nie wykazano szkody, a spożycie jest znacznie poniżej limitu.
+      Występuje w wielu rodzajach żywności, więc całkowite unikanie wymaga wysiłku.
+ingredients: [potassium-sorbate]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Only the abstract of the EFSA 2015 opinion could be read (through OpenAlex)."

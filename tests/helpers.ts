@@ -5,6 +5,8 @@ import { parse as parseYaml } from "@std/yaml";
 import { KbIndex } from "../src/core/kb-index.ts";
 import {
   ClassesFile,
+  Exposure,
+  type ExposureT,
   ImplicationsFile,
   Ingredient,
   type IngredientT,
@@ -32,6 +34,41 @@ const fact = (code: string, source = "reg-1169-2011", extra: Partial<A> = {}): A
 });
 
 const addedSugar = fact("health.added_sugar", "who-free-sugars-2015", { population: ["general"] });
+
+const both = (s: string) => ({ en: `${s} (en)`, pl: `${s} (pl)` });
+/** An everyday exposure whose ranking effect has the given severity, exposure and grade. */
+export const exposure = (
+  id: string,
+  [severity, met, grade]: [1 | 2 | 3 | 4 | 5, 1 | 2 | 3 | 4 | 5, "A" | "B" | "C" | "D"],
+  extra: Partial<ExposureT> = {},
+): ExposureT => ({
+  id,
+  category: "air",
+  name: both(id),
+  summary: both("summary"),
+  claims: [{
+    topic: "effect",
+    certainty: "yes",
+    kind: "estimate",
+    grade,
+    ranks: true,
+    note: both("effect"),
+    sources: src("reg-1169-2011"),
+  }],
+  priority: { severity, exposure: met, ease: 3, basis: both("basis") },
+  review_status: "draft",
+  provenance: "ai-drafted",
+  ...extra,
+});
+
+export const FIXTURE_EXPOSURES: ExposureT[] = [
+  exposure("low-concern", [1, 5, "A"]),
+  exposure("gas", [5, 2, "A"], {
+    rules: [{ jurisdiction: "PL", status: "restricted", detail: both("rule"), source: "reg-1333-2008" }],
+    actions: [{ text: both("act"), source: "reg-1333-2008" }],
+  }),
+  exposure("acid-drinks", [2, 4, "B"], { category: "drinks", ingredients: ["malic-acid"] }),
+];
 
 export const FIXTURE_INGREDIENTS: IngredientT[] = [
   {
@@ -407,6 +444,7 @@ export async function fixtureIndex(): Promise<KbIndex> {
     implications: (await readYaml("implications.yaml", ImplicationsFile)).implications,
     classes: (await readYaml("classes.yaml", ClassesFile)).classes,
     ingredients: FIXTURE_INGREDIENTS.map((i) => Ingredient.parse(i)),
+    exposures: FIXTURE_EXPOSURES.map((x) => Exposure.parse(x)),
     version: "kb-fixture",
     counts: { curated: FIXTURE_INGREDIENTS.length, generated: 0, superseded: 0 },
   };

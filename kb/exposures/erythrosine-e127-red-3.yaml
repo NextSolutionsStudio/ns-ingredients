@@ -1,0 +1,143 @@
+id: erythrosine-e127-red-3
+category: food_colours
+name:
+  en: Erythrosine (E127), known in the US as Red No. 3
+  pl: Erytrozyna (E127), w USA znana jako Red No. 3
+summary:
+  en: >-
+    A cherry-red synthetic dye. In the EU it may only colour cherries: cocktail, candied and some in syrup. High doses
+    caused tumours in male rats, through a mechanism that the US FDA says does not occur in people. The US has still
+    withdrawn it from food, because its law bars any colour that causes cancer in animals.
+  pl: >-
+    Syntetyczny barwnik o wiśniowej barwie. W UE wolno nim barwić tylko wiśnie: koktajlowe, kandyzowane i niektóre
+    w syropie. Duże dawki wywoływały nowotwory u samców szczurów, ale według amerykańskiej FDA ten mechanizm nie
+    występuje u ludzi. USA i tak wycofują go z żywności, bo prawo zakazuje tam barwników, które wywołują raka
+    u zwierząt.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Made by adding iodine to the dye fluorescein; more than half of its weight (56.5%) is iodine. In the US it was
+        used mainly in candy, cakes, frozen desserts and icing. In April 2026 EU inspectors reported it in sweets from
+        Lebanon, where it is not allowed.
+      pl: >-
+        Powstaje przez jodowanie fluoresceiny; ponad połowę jego masy (56,5%) stanowi jod. W USA stosowano go głównie
+        w słodyczach, ciastach, deserach mrożonych i lukrach. W kwietniu 2026 r. unijne kontrole zgłosiły go
+        w słodyczach z Libanu, w których jest niedozwolony.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 127, Definition" }
+      - { id: exp-colours-efsa-erythrosine-feed-2019, locator: "abstract" }
+      - { id: csh-fda-red3-revocation-2025 }
+      - { id: exp-colours-acn-2026-04, locator: "confectionery" }
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        High doses caused thyroid tumours in male rats. EFSA (2011) considered them of limited relevance to people and
+        saw no safety concern at current intakes. The FDA (2025) says the rat mechanism does not occur in humans and
+        that studies in people and other animals did not show the effect.
+      pl: >-
+        Duże dawki wywoływały guzy tarczycy u samców szczurów. EFSA (2011) uznała, że mają one ograniczone znaczenie dla
+        ludzi, i nie widziała zagrożenia przy obecnym spożyciu. FDA (2025) podaje, że ten mechanizm nie występuje
+        u ludzi, a badania u ludzi i innych zwierząt nie wykazały takiego efektu.
+    sources:
+      - { id: exp-colours-efsa-erythrosine-2011, locator: "abstract" }
+      - { id: csh-fda-red3-revocation-2025 }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The acceptable daily intake is 0.1 mg per kg of body weight. It comes from a study in people: 60 mg a day for
+        two weeks had no effect, 200 mg a minimal one. EFSA put the average adult intake at about 3% of the limit and
+        high intakes at 10%.
+      pl: >-
+        Dopuszczalne dzienne spożycie to 0,1 mg na kg masy ciała. Wynika z badania u ludzi: 60 mg dziennie przez dwa
+        tygodnie nie dało efektu, a 200 mg minimalny. EFSA oceniła, że przeciętny dorosły spożywa około 3% limitu,
+        a osoby o wysokim spożyciu 10%.
+    sources: [{ id: exp-colours-efsa-erythrosine-2011, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The US withdrawal is not a finding that it causes cancer in people. A 1960 law bars any colour additive found to
+        cause cancer in humans or animals. The FDA says the evidence does not support claims that this use puts people
+        at risk.
+      pl: >-
+        Wycofanie w USA nie oznacza, że barwnik wywołuje raka u ludzi. Prawo z 1960 r. zakazuje każdego barwnika, który
+        wywołał raka u ludzi lub zwierząt. Według FDA dowody nie potwierdzają, by takie stosowanie narażało ludzi.
+    sources:
+      - { id: csh-fda-red3-revocation-2025 }
+      - { id: exp-colours-fr-red3-2026, locator: "section I" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope: { en: maximum levels in cherries, pl: maksymalne ilości w wiśniach i czereśniach }
+    detail:
+      en: >-
+        Up to 200 mg/kg in cocktail and candied cherries, and 150 mg/kg in Bigarreaux cherries in syrup and in
+        cocktails. No other food may contain it.
+      pl: >-
+        Do 200 mg/kg w wiśniach i czereśniach koktajlowych i kandyzowanych oraz 150 mg/kg w wiśniach Bigarreaux
+        w syropie i koktajlach. Żadna inna żywność nie może go zawierać.
+    source: reg-1333-2008
+  - jurisdiction: US
+    status: phase_out
+    scope: { en: in medicines taken by mouth, pl: w lekach doustnych }
+    detail:
+      en: >-
+        The authorisation ends on this date. In August 2026 the FDA rejected a manufacturer's objection and confirmed
+        it.
+      pl: >-
+        Tego dnia kończy się dopuszczenie. W sierpniu 2026 r. FDA odrzuciła sprzeciw producenta i potwierdziła termin.
+    since: "2028-01-18"
+    source: exp-colours-fr-red3-2026
+  - jurisdiction: US-CA
+    status: banned
+    detail:
+      en: Food containing it may not be made or sold in California from this date.
+      pl: Od tego dnia w Kalifornii nie wolno produkować ani sprzedawać żywności, która go zawiera.
+    since: "2027-01-01"
+    source: exp-colours-ca-ab418-signing-2023
+  - jurisdiction: US-WV
+    status: banned
+    scope: { en: in school meals, pl: w posiłkach szkolnych }
+    detail:
+      en: One of seven dyes barred from school meals.
+      pl: Jeden z siedmiu barwników zakazanych w posiłkach szkolnych.
+    since: "2025-08-01"
+    source: exp-colours-wv-hb2354-2025
+actions:
+  - text:
+      en: >-
+        If you want to avoid it, look for E127 or erythrosine in the ingredients of cherries in syrup and candied
+        cherries.
+      pl: >-
+        Jeśli chcesz go unikać, szukaj E127 lub erytrozyny w składzie wiśni koktajlowych i kandyzowanych.
+    source: exp-colours-efsa-topic
+ingredients: [erythrosine]
+priority:
+  severity: 1
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      EFSA saw no safety concern and the FDA found no evidence of a risk to people. Average intakes are about 3% of the
+      limit. In the EU it is only in certain cherries.
+    pl: >-
+      EFSA nie widziała zagrożenia, a FDA nie znalazła dowodów na ryzyko dla ludzi. Przeciętne spożycie to około 3%
+      limitu. W UE jest tylko w niektórych wiśniach.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The FDA food deadline, 15 January 2027, is in the linked ingredient entry; the August 2026 notice confirmed it too."

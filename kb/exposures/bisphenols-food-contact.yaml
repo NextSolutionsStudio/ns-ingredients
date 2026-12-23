@@ -1,0 +1,180 @@
+id: bisphenols-food-contact
+category: kitchen
+name:
+  en: Bisphenol A and other bisphenols in cans, lids and hard plastic
+  pl: Bisfenol A i inne bisfenole w puszkach, zakrętkach i twardym plastiku
+summary:
+  en: >-
+    BPA is a building block of hard polycarbonate plastic and of the coatings inside cans and jar lids, and traces pass into
+    food. The EU banned it in food contact materials from 20 January 2025, with sell-off periods. EFSA and the German BfR put
+    the acceptable intake 1,000 times apart, and effects in people at today's intake are not proven.
+  pl: >-
+    BPA to składnik twardego plastiku (poliwęglanu) oraz powłok wewnątrz puszek i zakrętek, a jego śladowe ilości przechodzą
+    do żywności. UE zakazała go w materiałach do kontaktu z żywnością od 20 stycznia 2025 r., z okresami przejściowymi. EFSA
+    i niemiecki BfR różnią się w ocenie dopuszczalnego spożycia tysiąckrotnie, a skutków u ludzi przy obecnym spożyciu nie
+    udowodniono.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        BPA is used to make epoxy coatings for cans, tins, jar lids and food tanks, and plastics such as polycarbonate. A small
+        residue stays in the material and can pass into the food it touches.
+      pl: >-
+        Z BPA wytwarza się powłoki epoksydowe do puszek, zakrętek i zbiorników na żywność oraz tworzywa takie jak poliwęglan.
+        Niewielka pozostałość zostaje w materiale i może przechodzić do żywności, która go dotyka.
+    sources:
+      - { id: exp-kitchen-reg-2024-3190, locator: "recital 1" }
+      - { id: exp-kitchen-bfr-bpa-2023 }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        In mice, low doses before birth and during nursing raised the share of immune cells involved in inflammation. EFSA built
+        its limit on this and sees a health concern for all ages. BfR doubts that the mouse result applies to people and notes
+        that population studies have given inconsistent results.
+      pl: >-
+        U myszy małe dawki podawane matkom w ciąży i podczas karmienia zwiększały u potomstwa udział komórek odpornościowych
+        związanych ze stanem zapalnym. EFSA oparła na tym swój limit i widzi powód do obaw o zdrowie w każdym wieku. BfR wątpi,
+        by wynik u myszy dotyczył ludzi, i wskazuje, że badania populacyjne dają niespójne wyniki.
+    sources:
+      - { id: exp-kitchen-efsa-bpa-2023, locator: "abstract" }
+      - { id: exp-kitchen-bfr-bpa-2023 }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU classifies BPA in category 1B for effects on reproduction (it may impair fertility) and has identified it as an
+        endocrine disruptor. This describes what the substance can do, not the risk at the amounts found in food.
+      pl: >-
+        UE zaklasyfikowała BPA do kategorii 1B pod względem wpływu na rozrodczość (może upośledzać płodność) i uznała go za
+        substancję zaburzającą gospodarkę hormonalną. To opis właściwości substancji, a nie ryzyka przy ilościach obecnych
+        w żywności.
+    sources: [{ id: exp-kitchen-bfr-bpa-2023 }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Tolerable daily intake per kg of body weight: 0.2 ng according to EFSA (2023, 20,000 times lower than in 2015) and 200 ng
+        according to BfR. Older EU data put adults at 120 to 390 ng and children and teenagers at 30 to 860 ng a day from food and
+        drink. Intake has probably fallen since.
+      pl: >-
+        Tolerowane dzienne pobranie na kg masy ciała: 0,2 ng według EFSA (2023 r., 20 000 razy mniej niż w 2015 r.) i 200 ng
+        według BfR. Starsze dane unijne wskazują na 120–390 ng dziennie z jedzenia i napojów u dorosłych oraz 30–860 ng u dzieci
+        i młodzieży. Od tego czasu spożycie prawdopodobnie spadło.
+    sources:
+      - { id: exp-kitchen-efsa-bpa-2023, locator: "abstract" }
+      - { id: exp-kitchen-bfr-bpa-2023 }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        "BPA-free" does not mean free of bisphenols. Bisphenol S was allowed in food plastics until this law and carries the same
+        reproduction category (1B). The EU ban therefore covers other bisphenols with such a classification too.
+      pl: >-
+        „Bez BPA” nie znaczy „bez bisfenoli”. Bisfenol S był do czasu tych przepisów dozwolony w tworzywach do żywności, a ma tę
+        samą kategorię wpływu na rozrodczość (1B). Dlatego unijny zakaz obejmuje też inne bisfenole z taką klasyfikacją.
+    sources: [{ id: exp-kitchen-reg-2024-3190, locator: "recital 9; Articles 2, 5 and 10" }]
+rules:
+  - jurisdiction: EU
+    status: banned
+    detail:
+      en: >-
+        BPA may not be used to make food contact plastics, coatings, printing inks, adhesives, rubbers, silicones or ion-exchange
+        resins, and such articles may not be sold. The same goes for other bisphenols classified as hazardous. A few industrial
+        uses are exempt.
+      pl: >-
+        BPA nie wolno używać do produkcji tworzyw, powłok, farb drukarskich, klejów, gumy, silikonów i żywic jonowymiennych do
+        kontaktu z żywnością ani sprzedawać takich wyrobów. To samo dotyczy innych bisfenoli o określonej klasyfikacji zagrożeń.
+        Wyjątkiem jest kilka zastosowań przemysłowych.
+    since: "2025-01-20"
+    source: exp-kitchen-reg-2024-3190
+  - jurisdiction: EU
+    status: phase_out
+    scope:
+      en: packaging and articles made under the old rules
+      pl: opakowania i wyroby wykonane według starych przepisów
+    detail:
+      en: >-
+        Most could first be placed on the market until 20 July 2026. The date is 20 January 2028 for packaging that preserves
+        fruit, vegetables or fish, for packaging coated with BPA only on the outside, and for professional food equipment.
+        Single-use packaging may be filled for 12 more months and the food sold until stocks run out.
+      pl: >-
+        Większość można było wprowadzać do obrotu po raz pierwszy do 20 lipca 2026 r. Termin 20 stycznia 2028 r. dotyczy opakowań
+        do utrwalania owoców, warzyw i ryb, opakowań z BPA tylko w zewnętrznej powłoce oraz profesjonalnego sprzętu. Opakowania
+        jednorazowe można napełniać jeszcze przez 12 miesięcy, a żywność sprzedawać do wyczerpania zapasów.
+    since: "2025-01-20"
+    source: exp-kitchen-reg-2024-3190
+  - jurisdiction: EU
+    status: phase_out
+    scope:
+      en: reusable articles already on the market
+      pl: wyroby wielokrotnego użytku już wprowadzone do obrotu
+    detail:
+      en: >-
+        A 2026 correction shortened the sell-off: ordinary reusable articles may stay on sale until 20 July 2027, professional
+        food equipment until 20 January 2029.
+      pl: >-
+        Sprostowanie z 2026 r. skróciło wyprzedaż: zwykłe wyroby wielokrotnego użytku mogą pozostać w sprzedaży do 20 lipca
+        2027 r., a profesjonalny sprzęt do 20 stycznia 2029 r.
+    since: "2026-02-23"
+    source: exp-kitchen-reg-2026-250
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        The FDA considers BPA safe at the levels now found in food. Baby bottles, sippy cups and infant formula packaging are no
+        longer covered by its approval, because makers had stopped using BPA there.
+      pl: >-
+        FDA uważa BPA za bezpieczny w ilościach występujących dziś w żywności. Zezwolenie nie obejmuje już butelek dla niemowląt,
+        kubków niekapków i opakowań mleka początkowego, bo producenci przestali tam stosować BPA.
+    source: exp-kitchen-fda-bpa
+actions:
+  - text:
+      en: Do not microwave food in polycarbonate (hard, clear plastic) containers.
+      pl: Nie podgrzewaj jedzenia w mikrofalówce w pojemnikach z poliwęglanu (twardego, przezroczystego plastiku).
+    source: exp-kitchen-niehs-bpa
+  - text:
+      en: For hot food and drinks, choose glass, porcelain or stainless steel.
+      pl: Na gorące jedzenie i napoje wybieraj szkło, porcelanę lub stal nierdzewną.
+    source: exp-kitchen-niehs-bpa
+  - text:
+      en: Eat food from cans less often.
+      pl: Rzadziej jedz żywność z puszek.
+    source: exp-kitchen-niehs-bpa
+  - text:
+      en: >-
+        Replace old and scratched plastic containers: damaged plastic lets more bisphenol A and phthalates into food.
+      pl: >-
+        Wymień stare i porysowane pojemniki z plastiku: z uszkodzonego do żywności przechodzi więcej bisfenolu A i
+        ftalanów.
+    source: exp-kitchen-psse-bochnia
+priority:
+  severity: 3
+  exposure: 3
+  ease: 3
+  basis:
+    en: >-
+      By EFSA's measure people of all ages take in too much, but the effect is shown in mice, not in people, and BfR disagrees.
+      The ban is lowering exposure; old containers and canned food remain.
+    pl: >-
+      Według EFSA ludzie w każdym wieku przyjmują za dużo, ale skutek wykazano u myszy, a nie u ludzi, i BfR się z tym nie
+      zgadza. Zakaz zmniejsza narażenie, pozostają jednak stare pojemniki i żywność w puszkach.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "All dates come from the text of Regulation (EU) 2024/3190, Articles 11, 12 and 14, and of the correcting Regulation (EU) 2026/250, Article 1(4) and (5)."
+  - "The original Article 12(3) allowed all reusable articles on sale until 20 January 2029; the correction limits that date to professional equipment."
+  - "20 January 2025 and 23 February 2026 are the twentieth days after publication (31 December 2024 and 3 February 2026)."

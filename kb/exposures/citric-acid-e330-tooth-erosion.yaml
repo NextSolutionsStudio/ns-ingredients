@@ -1,0 +1,110 @@
+id: citric-acid-e330-tooth-erosion
+category: drinks
+name:
+  en: Citric acid (E 330) and other acids in drinks, and tooth enamel
+  pl: Kwas cytrynowy (E 330) i inne kwasy w napojach a szkliwo zębów
+summary:
+  en: >-
+    An acid widely used in drinks, sweets and other food, made mainly by fermentation. Acidic drinks wear away tooth
+    enamel, which does not grow back. Frequent and long contact raises the risk. Claims that E 330 itself causes
+    inflammation rest on four case reports.
+  pl: >-
+    Kwas powszechnie dodawany do napojów, słodyczy i innej żywności, wytwarzany głównie przez fermentację. Kwaśne napoje
+    niszczą szkliwo, które nie odrasta. Ryzyko rośnie przy częstym i długim kontakcie. Teza, że sam E 330 wywołuje stany
+    zapalne, opiera się na czterech opisach przypadków.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        More than 90% of citric acid comes from fermentation, mostly by the mould Aspergillus niger fed with sugars. EU
+        rules also allow lemon or pineapple juice as a source and require at least 99.5% purity. The molecule is the
+        same whatever the route.
+      pl: >-
+        Ponad 90% kwasu cytrynowego pochodzi z fermentacji, głównie z użyciem pleśni Aspergillus niger karmionej
+        cukrami. Przepisy UE dopuszczają też sok z cytryny lub ananasa i wymagają czystości co najmniej 99,5%.
+        Niezależnie od metody cząsteczka jest taka sama.
+    sources:
+      - { id: col-latif-2025-citric-acid, locator: "Fermentation processes for citric acid production" }
+      - { id: reg-231-2012, locator: "Annex, E 330" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        People who drink soft drinks had about 2.4 times the odds of dental erosion in a meta-analysis (95% CI 2.03 to
+        2.85). The loss is permanent. The figure is for soft drinks as a whole: phosphoric and carbonic acid act on
+        enamel too, not only citric acid.
+      pl: >-
+        W metaanalizie szansa erozji zębów u osób pijących gazowane i podobne napoje bezalkoholowe była około 2,4 razy
+        większa (95% CI od 2,03 do 2,85). Ubytek jest trwały. Wynik dotyczy tych napojów jako całości: na szkliwo
+        działają też kwas fosforowy i węglowy, nie tylko cytrynowy.
+    sources:
+      - { id: exp-drinks-li-2012-dental-erosion, locator: "Abstract, Results" }
+      - { id: exp-drinks-inchingolo-2023-enamel, locator: "Discussion" }
+      - { id: exp-drinks-ada-dietary-acids }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Enamel starts to dissolve at a pH of about 5.5, and fizzy drinks can be as acidic as pH 2.5. Longer contact
+        raises the risk. Saliva protects, so people with little saliva are more exposed. Calcium, phosphate and fluoride
+        in a drink weaken the effect.
+      pl: >-
+        Szkliwo zaczyna się rozpuszczać przy pH około 5,5, a napoje gazowane mogą mieć pH nawet 2,5. Dłuższy kontakt
+        zwiększa ryzyko. Ślina chroni zęby, więc bardziej narażone są osoby, które mają jej mało. Wapń, fosforany i
+        fluorki w napoju osłabiają ten efekt.
+    sources: [{ id: exp-drinks-inchingolo-2023-enamel, locator: "Introduction; Discussion" }]
+  - topic: misconception
+    certainty: no
+    kind: opinion
+    grade: D
+    note:
+      en: >-
+        Online posts say E 330 is "black mould" that inflames the body. The source is a report on four patients
+        without a control group, whose authors say they cannot prove the cause. EU rules require mould strains that
+        form no toxins and set purity limits for the acid.
+      pl: >-
+        W internecie krąży twierdzenie, że E 330 to „czarna pleśń” wywołująca stany zapalne. Źródłem jest opis
+        czterech pacjentów bez grupy kontrolnej, a sami autorzy piszą, że nie mogą dowieść przyczyny. Przepisy UE
+        wymagają szczepów pleśni, które nie tworzą toksyn, i określają czystość kwasu.
+    sources:
+      - { id: col-sweis-2018-citric-acid, locator: "Case reports 1-4; Discussion" }
+      - { id: reg-231-2012, locator: "Annex, E 330" }
+actions:
+  - text:
+      en: Have acidic drinks less often, use a straw, and do not hold them or swish them in your mouth.
+      pl: Pij kwaśne napoje rzadziej, używaj słomki i nie trzymaj ich ani nie płucz nimi ust.
+    source: exp-drinks-ada-dietary-acids
+  - text:
+      en: Afterwards rinse your mouth with water, drink milk or eat a piece of cheese.
+      pl: Potem przepłucz usta wodą, wypij mleko albo zjedz kawałek sera.
+    source: exp-drinks-ada-dietary-acids
+  - text:
+      en: Wait an hour before brushing your teeth, so that saliva can wash away the acid.
+      pl: Odczekaj godzinę, zanim umyjesz zęby, żeby ślina zdążyła usunąć kwas.
+    source: exp-drinks-ada-dietary-acids
+priority:
+  severity: 2
+  exposure: 4
+  ease: 4
+  basis:
+    en: >-
+      Enamel loss is mild but permanent, and acidic drinks are part of most diets. Shorter and rarer contact with the
+      acid removes much of the risk.
+    pl: >-
+      Utrata szkliwa jest łagodna, ale trwała, a kwaśne napoje pije większość ludzi. Krótszy i rzadszy kontakt z kwasem
+      usuwa dużą część ryzyka.
+ingredients: [citric-acid]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The meta-analysis compares soft-drink consumers with others; no study isolating citric acid in drinks was opened."
+  - "The ADA page is undated."

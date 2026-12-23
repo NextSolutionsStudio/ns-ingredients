@@ -1,0 +1,156 @@
+id: asbestos-cement
+category: home
+name:
+  en: Asbestos-cement roofs and wall sheets (eternit)
+  pl: Azbestowo-cementowe dachy i płyty elewacyjne (eternit)
+summary:
+  en: >-
+    Asbestos is a mineral fibre once used in cement roof and wall sheets. Breathing in the fibres causes cancer of the lung,
+    larynx and ovary, mesothelioma and lung scarring, often decades later. An intact sheet left alone generally does not
+    release fibres; cutting, drilling or breaking it does.
+  pl: >-
+    Azbest to włókna mineralne używane dawniej w cementowych płytach dachowych i elewacyjnych. Wdychanie włókien powoduje
+    raka płuca, krtani i jajnika, międzybłoniaka oraz zwłóknienie płuc, często po dziesiątkach lat. Nienaruszona płyta
+    na ogół nie uwalnia włókien; dzieje się to przy cięciu, wierceniu i łamaniu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A group of natural fibres that are strong and resist heat, mixed into cement for roof tiles, flat and corrugated
+        sheets and pipes. Poland banned making and selling asbestos products by a 1997 act, but old sheets are still on many
+        buildings.
+      pl: >-
+        To grupa naturalnych włókien, mocnych i odpornych na ciepło, które dodawano do cementu w dachówkach, płytach płaskich
+        i falistych oraz rurach. W Polsce produkcji i sprzedaży wyrobów z azbestem zakazała ustawa z 1997 r., ale stare płyty
+        wciąż są na wielu budynkach.
+    sources:
+      - { id: exp-who-asbestos }
+      - { id: exp-dzu-1997-628, locator: "art. 1" }
+      - { id: exp-baza-azbestowa-stats, locator: "product codes W01-W03" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        All forms of asbestos cause cancer of the lung, larynx and ovary and mesothelioma, as well as chronic lung diseases
+        such as asbestosis. Exposure at work alone is estimated to cause over 200,000 deaths a year worldwide. Smoking raises
+        the lung cancer risk further.
+      pl: >-
+        Wszystkie odmiany azbestu powodują raka płuca, krtani i jajnika oraz międzybłoniaka, a także przewlekłe choroby płuc,
+        takie jak azbestoza. Samo narażenie w pracy odpowiada według szacunków za ponad 200 tys. zgonów rocznie na świecie.
+        Palenie dodatkowo zwiększa ryzyko raka płuca.
+    sources: [{ id: exp-who-asbestos, locator: "Health effects" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Fibres come off when the material is damaged, cut, sanded, drilled or removed badly. The Polish database lists 9.26
+        million tonnes of asbestos products, of which 2.29 million tonnes have been disposed of and 6.97 million tonnes remain
+        (December 2026).
+      pl: >-
+        Włókna uwalniają się, gdy materiał jest uszkodzony, cięty, szlifowany, wiercony lub źle demontowany. W polskiej Bazie
+        Azbestowej zapisano 9,26 mln ton wyrobów z azbestem: 2,29 mln ton już zutylizowano, a 6,97 mln ton pozostało (grudzień
+        2026 r.).
+    sources:
+      - { id: exp-epa-asbestos-home }
+      - { id: exp-baza-azbestowa-stats, locator: "Masa wszystkich wyrobów w kg" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        An asbestos roof does not have to come off at once. Material in good condition is usually best left alone. The Polish
+        condition assessment decides: urgent removal or securing, or a new check in one or five years.
+      pl: >-
+        Dachu z eternitu nie trzeba zrywać natychmiast. Materiał w dobrym stanie zwykle najlepiej zostawić w spokoju.
+        Rozstrzyga urzędowa ocena stanu: pilne usunięcie lub zabezpieczenie albo ponowna ocena za rok lub za pięć lat.
+    sources:
+      - { id: exp-epa-asbestos-home }
+      - { id: exp-mrit-asbestos, locator: "Jak postępować z wyrobami zawierającymi azbest" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    detail:
+      en: >-
+        Asbestos fibres and articles containing them may not be placed on the market or used. Articles already installed
+        before 1 January 2005 may stay until the end of their service life, unless a member state decides otherwise.
+      pl: >-
+        Zakaz wprowadzania do obrotu i stosowania włókien azbestu oraz wyrobów, które je zawierają. Wyroby zamontowane przed
+        1 stycznia 2005 r. mogą pozostać do końca okresu użytkowania, chyba że państwo postanowi inaczej.
+    source: exp-reg-2009-552
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: exposure at work
+      pl: narażenie w pracy
+    detail:
+      en: >-
+        No more than 0.01 fibres per cm³ of air as an 8-hour average. Methods that also see thinner fibres are
+        required by the end of 2029.
+      pl: >-
+        Najwyżej 0,01 włókna na cm³ powietrza jako średnia z 8 godzin. Do końca 2029 r. trzeba przejść na metody,
+        które widzą też cieńsze włókna.
+    since: "2025-12-21"
+    source: exp-dir-2023-2668
+  - jurisdiction: PL
+    status: phase_out
+    detail:
+      en: The national programme for 2009-2032 aims to remove and dispose of all products containing asbestos.
+      pl: Program Oczyszczania Kraju z Azbestu na lata 2009–2032 zakłada usunięcie i utylizację wyrobów z azbestem.
+    since: "2009"
+    source: exp-mrit-asbestos
+  - jurisdiction: PL
+    status: restricted
+    scope:
+      en: duties of property owners
+      pl: obowiązki właścicieli nieruchomości
+    detail:
+      en: >-
+        Owners must assess the condition of asbestos products and send updated information every year by 31 January:
+        private individuals to the municipality, organisations and local authorities to the regional marshal's office.
+      pl: >-
+        Właściciele muszą oceniać stan wyrobów z azbestem i co roku do 31 stycznia przesyłać aktualne informacje:
+        osoby fizyczne do gminy, firmy, instytucje i samorządy do urzędu marszałkowskiego.
+    source: exp-baza-azbestowa-howto
+actions:
+  - text:
+      en: Leave undamaged sheets alone. Do not saw, sand, scrape or drill them, and do not sweep up debris.
+      pl: Nieuszkodzone płyty zostaw w spokoju. Nie tnij ich, nie szlifuj, nie skrob ani nie wierć i nie zamiataj odłamków.
+    source: exp-epa-asbestos-home
+  - text:
+      en: Before renovating an older building, have suspect materials checked by a specialist.
+      pl: Przed remontem starszego budynku zleć specjaliście sprawdzenie podejrzanych materiałów.
+    source: exp-epa-asbestos-home
+  - text:
+      en: >-
+        For removal, ask the municipality about its programme and refunds, choose an experienced firm and check that the waste
+        goes to an authorised landfill.
+      pl: >-
+        Przy usuwaniu zapytaj w gminie o program i zwrot kosztów, wybierz doświadczoną firmę i sprawdź, czy odpady trafią na
+        uprawnione składowisko.
+    source: exp-baza-azbestowa-howto
+priority:
+  severity: 4
+  exposure: 1
+  ease: 4
+  basis:
+    en: >-
+      The fibres cause cancer, but a typical adult rarely meets them: the risk comes from damaged sheets and from cutting,
+      drilling or removing them. Leaving sheets alone and hiring a firm avoids most of it.
+    pl: >-
+      Włókna powodują raka, ale przeciętna osoba rzadko ma z nimi kontakt: ryzyko dotyczy uszkodzonych płyt oraz ich cięcia,
+      wiercenia i demontażu. Większości ryzyka unika się, zostawiając płyty w spokoju i zlecając prace firmie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The tonnage is the live figure of the Baza Azbestowa database, read on 23 December 2026."
+  - "Whether Polish law forbids owners to remove the sheets themselves was not confirmed in a legal text."

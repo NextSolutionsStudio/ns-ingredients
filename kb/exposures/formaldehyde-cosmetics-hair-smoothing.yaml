@@ -1,0 +1,199 @@
+id: formaldehyde-cosmetics-hair-smoothing
+category: personal_care
+name:
+  en: "Formaldehyde in cosmetics and \"keratin\" hair smoothing"
+  pl: "Formaldehyd w kosmetykach i „keratynowe” prostowanie włosów"
+summary:
+  en: >-
+    Formaldehyde is banned as an ingredient in EU cosmetics, but some preservatives release small amounts of it, and
+    some hair-smoothing products give it off as a gas when heated. For most people the realistic effect is a skin
+    allergy. Breathing it in at high levels or for years is linked to cancer; that evidence comes mainly from workers.
+  pl: >-
+    Formaldehyd jako składnik kosmetyków jest w UE zakazany, ale niektóre konserwanty uwalniają jego niewielkie
+    ilości, a część preparatów do prostowania włosów po podgrzaniu wydziela go jako gaz. Dla większości osób realnym
+    skutkiem jest alergia skórna. Wdychanie dużych ilości lub przez lata wiąże się z rakiem; te dowody pochodzą
+    głównie od pracowników.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Some preservatives in creams, shampoos and other cosmetics slowly release formaldehyde to keep the product
+        from spoiling. Hair-smoothing liquids often contain it under the names formaldehyde, formalin or methylene
+        glycol; a hot iron turns it into a gas that client and stylist breathe.
+      pl: >-
+        Niektóre konserwanty w kremach, szamponach i innych kosmetykach powoli uwalniają formaldehyd, by produkt się
+        nie psuł. Płyny do prostowania włosów często zawierają go pod nazwami formaldehyde, formalin lub methylene
+        glycol; gorąca prostownica zamienia go w gaz, który wdychają klient i fryzjer.
+    sources:
+      - { id: exp-body-water-reg-2022-1181, locator: "recital 2" }
+      - { id: exp-body-water-fda-hair-smoothing, locator: "introduction; What Should Consumers Know?" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    note:
+      en: >-
+        Repeated skin contact can lead to a lasting contact allergy. Among 1.35 million dermatitis patients in 158
+        studies, 2.9% reacted to formaldehyde. That is a share of patients, not of the whole population. Even small
+        amounts can set off a reaction once a person is allergic.
+      pl: >-
+        Powtarzany kontakt ze skórą może wywołać trwałą alergię kontaktową. Wśród 1,35 mln pacjentów z zapaleniem
+        skóry (158 badań) na formaldehyd reagowało 2,9%. To odsetek pacjentów, a nie całej populacji. U osoby
+        uczulonej reakcję mogą wywołać już niewielkie ilości.
+    sources:
+      - { id: exp-body-water-karimian-2026, locator: "abstract" }
+      - { id: exp-body-water-reg-2022-1181, locator: "recitals 3 and 4" }
+      - { id: exp-body-water-fda-hair-smoothing, locator: "What Should Consumers Know?" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Above 0.1 ppm in air, formaldehyde can make eyes water, burn the nose and throat and cause coughing or nausea
+        in some people. IARC classes it as a human carcinogen; the evidence comes mainly from workers with high or
+        long exposure, such as embalmers.
+      pl: >-
+        Powyżej 0,1 ppm w powietrzu formaldehyd może u części osób powodować łzawienie, pieczenie nosa i gardła,
+        kaszel lub nudności. IARC zalicza go do czynników rakotwórczych dla człowieka; dowody pochodzą głównie od
+        pracowników narażonych na duże ilości lub przez długi czas, np. balsamujących zwłoki.
+    sources:
+      - { id: exp-body-water-nci-formaldehyde, locator: "short-term health effects; Can formaldehyde cause cancer?" }
+      - { id: exp-body-water-fda-hair-smoothing, locator: "introduction" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    note:
+      en: >-
+        Some straighteners use glyoxylic acid instead. French authorities received four reports of sudden kidney
+        failure after such treatments in 2024, and a cream with it damaged the kidneys of mice. A 2026 study of two
+        products found that too little gets through the skin to explain this, so the question is open.
+      pl: >-
+        Część preparatów zamiast formaldehydu zawiera kwas glioksylowy. We Francji w 2024 r. zgłoszono cztery
+        przypadki nagłej niewydolności nerek po takich zabiegach, a krem z tym kwasem uszkadzał nerki myszy. Badanie
+        dwóch produktów z 2026 r. wykazało, że przez skórę przenika go zbyt mało, by to tłumaczyć, więc sprawa jest
+        otwarta.
+    sources:
+      - { id: exp-body-water-service-public-glyoxylic-2024, locator: "first paragraphs" }
+      - { id: exp-body-water-robert-2024, locator: "abstract" }
+      - { id: exp-body-water-hewitt-2026, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        "Formaldehyde-free" on a hair-smoothing product is not always true. When seven brands sold in South Africa
+        were tested in 2012, six contained 0.96 to 1.4%, among them five labelled formaldehyde-free.
+      pl: >-
+        Napis „bez formaldehydu” na preparacie do prostowania włosów nie zawsze jest prawdziwy. Gdy w 2012 r. zbadano
+        siedem marek sprzedawanych w RPA, sześć zawierało 0,96–1,4% formaldehydu, w tym pięć oznaczonych jako wolne od
+        niego.
+    sources:
+      - { id: exp-body-water-maneli-2014, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "formaldehyde added as an ingredient"
+      pl: "formaldehyd dodawany jako składnik"
+    detail:
+      en: >-
+        Formaldehyde, paraformaldehyde and methylene glycol are on the list of substances prohibited in cosmetics.
+      pl: >-
+        Formaldehyd, paraformaldehyd i glikol metylenowy są na liście substancji zakazanych w kosmetykach.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: EU
+    status: warning_label
+    scope:
+      en: "preservatives that release formaldehyde"
+      pl: "konserwanty uwalniające formaldehyd"
+    detail:
+      en: >-
+        The label must say that the product releases formaldehyde when the total released exceeds 0.001% (10 ppm).
+        Before, the threshold was 0.05%. Older stock could be sold until 31 July 2026.
+      pl: >-
+        Etykieta musi informować, że produkt uwalnia formaldehyd, gdy łączna uwalniana ilość przekracza 0,001% (10
+        ppm). Wcześniej próg wynosił 0,05%. Starsze zapasy można było sprzedawać do 31 lipca 2026 r.
+    since: "2024-08-01"
+    source: exp-body-water-reg-2022-1181
+  - jurisdiction: FR
+    status: advice
+    scope:
+      en: "hair smoothing with glyoxylic acid"
+      pl: "prostowanie włosów z kwasem glioksylowym"
+    detail:
+      en: >-
+        The health agency ANSES advises against using hair-smoothing products that contain glyoxylic acid.
+      pl: >-
+        Agencja zdrowia ANSES odradza używanie preparatów do prostowania włosów z kwasem glioksylowym.
+    since: "2024-10-16"
+    source: exp-body-water-service-public-glyoxylic-2024
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: >-
+        FDA tells consumers to check hair-smoothing labels for formaldehyde, formalin and methylene glycol, and has
+        sent warning letters to two companies.
+      pl: >-
+        FDA zaleca sprawdzać skład preparatów do prostowania pod kątem formaldehydu, formaliny i glikolu metylenowego;
+        dwóm firmom wysłała pisma ostrzegawcze.
+    source: exp-body-water-fda-hair-smoothing
+  - jurisdiction: US-CA
+    status: banned
+    detail:
+      en: >-
+        Cosmetics with intentionally added formaldehyde, paraformaldehyde, methylene glycol or quaternium-15 may not
+        be made or sold.
+      pl: >-
+        Nie wolno wytwarzać ani sprzedawać kosmetyków z celowo dodanym formaldehydem, paraformaldehydem, glikolem
+        metylenowym lub quaternium-15.
+    since: "2025-01-01"
+    source: exp-body-water-ca-hsc-108980
+actions:
+  - text:
+      en: >-
+        Before a smoothing treatment, ask for the ingredient list. If the salon cannot say whether it contains
+        formaldehyde, formalin or methylene glycol, consider not having it.
+      pl: >-
+        Przed zabiegiem prostowania poproś o skład. Jeśli salon nie wie, czy preparat zawiera formaldehyde, formalin
+        lub methylene glycol, rozważ rezygnację.
+    source: exp-body-water-fda-hair-smoothing
+  - text:
+      en: >-
+        Avoid hair-smoothing products with glyoxylic acid.
+      pl: >-
+        Unikaj preparatów do prostowania włosów z kwasem glioksylowym.
+    source: exp-body-water-service-public-glyoxylic-2024
+  - text:
+      en: >-
+        If you are allergic to formaldehyde, look for the label warning "releases formaldehyde": it is there to inform
+        people like you.
+      pl: >-
+        Przy alergii na formaldehyd szukaj na etykiecie ostrzeżenia „uwalnia formaldehyd”: ma ono informować właśnie
+        osoby uczulone.
+    source: exp-body-water-reg-2022-1181
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      For most people the realistic effect is a lasting skin allergy in a minority. Formaldehyde itself is banned in
+      EU cosmetics and releasers must be labelled. Skipping hair smoothing and reading labels remove most of the
+      contact.
+    pl: >-
+      Dla większości osób realnym skutkiem jest trwała alergia skórna u mniejszości. Sam formaldehyd jest w
+      kosmetykach w UE zakazany, a konserwanty, które go uwalniają, wymagają oznaczenia. Rezygnacja z prostowania i
+      czytanie etykiet usuwają większość kontaktu.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The later ANSES opinion of January 2025 on glyoxylic acid could not be opened (automated-access check on the site). The rule rests on the French public service page about the October 2024 alert."
+  - "A planned US proposal to ban formaldehyde in hair smoothing products is known only from press reports, so it is not listed as a rule."
+  - "Severity describes the skin allergy. For salon staff who breathe the gas often, the cancer classification matters more."

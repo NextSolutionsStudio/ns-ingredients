@@ -1,0 +1,129 @@
+id: aflatoxins-nuts-spices
+category: food
+name:
+  en: Aflatoxins in nuts, dried figs and spices
+  pl: Aflatoksyny w orzechach, suszonych figach i przyprawach
+summary:
+  en: >-
+    Substances made by Aspergillus moulds on crops kept warm and damp. Aflatoxin B1 can cause liver cancer. At average
+    EU intakes EFSA's estimate is well below one extra case a year per 100,000 people, yet it still calls the exposure a
+    health concern. Cooking does not remove them.
+  pl: >-
+    Substancje wytwarzane przez pleśnie Aspergillus na plonach trzymanych w cieple i wilgoci. Aflatoksyna B1 może
+    powodować raka wątroby. Przy średnim spożyciu w UE EFSA szacuje znacznie mniej niż jeden dodatkowy przypadek rocznie
+    na 100 000 osób, ale nadal uważa narażenie za budzące obawy. Gotowanie ich nie usuwa.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The moulds grow before or after harvest and during storage, mostly in warm and humid places. Peanuts,
+        pistachios, almonds, hazelnuts, Brazil nuts, dried figs, chilli, pepper, turmeric and ginger are often affected.
+        In the average EU diet grain products add the most aflatoxin B1.
+      pl: >-
+        Pleśnie rozwijają się przed zbiorem, po nim i podczas przechowywania, głównie w cieple i wilgoci. Często dotyczy
+        to orzeszków ziemnych, pistacji, migdałów, orzechów laskowych i brazylijskich, suszonych fig, chili, pieprzu,
+        kurkumy i imbiru. W przeciętnej diecie w UE najwięcej aflatoksyny B1 wnoszą produkty zbożowe.
+    sources:
+      - { id: exp-food-who-mycotoxins, locator: "Overview; Aflatoxins; How to minimize the risk" }
+      - { id: exp-food-efsa-aflatoxins-2020, locator: "Abstract" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Aflatoxin B1 damages DNA and can cause liver cancer in people. For carriers of hepatitis B the same dose carries
+        about 16 times the risk, going by the cancer potencies EFSA used.
+      pl: >-
+        Aflatoksyna B1 uszkadza DNA i może powodować raka wątroby u ludzi. U nosicieli wirusa zapalenia wątroby typu B
+        ta sama dawka oznacza około 16 razy większe ryzyko, jak wynika ze współczynników użytych przez EFSA.
+    sources: [{ id: exp-food-efsa-aflatoxins-2020, locator: "Abstract; risk characterisation, JECFA cancer potencies" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general, children]
+    note:
+      en: >-
+        EFSA's estimate for average intake: 0.004–0.057 extra liver cancers a year per 100,000 adults and up to 0.122 in
+        toddlers, assuming 0.2% of people carry hepatitis B or C. Its margins of exposure, 5,000 down to 29, all stay
+        below the 10,000 that would mean low concern.
+      pl: >-
+        Szacunek EFSA dla średniego spożycia: 0,004–0,057 dodatkowego raka wątroby rocznie na 100 000 dorosłych i do
+        0,122 u małych dzieci, przy założeniu 0,2% nosicieli wirusów zapalenia wątroby B lub C. Marginesy narażenia, od
+        5000 do 29, nie sięgają 10 000, czyli progu małych obaw.
+    sources: [{ id: exp-food-efsa-aflatoxins-2020, locator: "Abstract; Table 18 and the text above it" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Border and market checks keep finding them. In 2025 mould compounds were behind 53% of the EU's alerts on nuts
+        and seeds, mainly aflatoxins in peanuts and pistachios.
+      pl: >-
+        Kontrole na granicy i na rynku wciąż je wykrywają. W 2025 r. związki wytwarzane przez pleśnie stanowiły powód
+        53% unijnych powiadomień o orzechach i nasionach, głównie aflatoksyny w orzeszkach ziemnych i pistacjach.
+    sources: [{ id: exp-food-fsm-acn-2025, locator: "Nuts and seeds" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Roasting, frying or cooking does not make mouldy nuts fit to eat. Almost all mould toxins withstand heat and
+        acid, so a suspicious nut belongs in the bin.
+      pl: >-
+        Prażenie, smażenie ani gotowanie nie sprawi, że spleśniałe orzechy będą nadawać się do jedzenia. Prawie
+        wszystkie związki wytwarzane przez pleśnie są odporne na temperaturę i kwas, więc podejrzany orzech trzeba
+        wyrzucić.
+    sources: [{ id: exp-food-bfr-mould, locator: "What are mould toxins (mycotoxins)?; How should foods which are already visibly mouldy be handled?" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Maximum levels for ready-to-eat food, aflatoxin B1 / sum of four, in µg/kg: peanuts and most tree nuts 2 / 4,
+        hazelnuts and Brazil nuts 5 / 10, almonds and pistachios 8 / 10, dried figs 6 / 10, chilli, paprika, pepper,
+        nutmeg, turmeric and ginger 5 / 10.
+      pl: >-
+        Najwyższe dopuszczalne poziomy w gotowej żywności, aflatoksyna B1 / suma czterech, w µg/kg: orzeszki ziemne i
+        większość orzechów 2 / 4, orzechy laskowe i brazylijskie 5 / 10, migdały i pistacje 8 / 10, suszone figi 6 / 10,
+        chili, papryka, pieprz, gałka muszkatołowa, kurkuma i imbir 5 / 10.
+    source: exp-food-reg-2023-915
+actions:
+  - text:
+      en: Look through nuts and dried figs and throw away any that are mouldy, discoloured or shrivelled.
+      pl: Przeglądaj orzechy i suszone figi, a spleśniałe, przebarwione i pomarszczone wyrzucaj.
+    source: exp-food-who-mycotoxins
+  - text:
+      en: Store them dry and cool, and do not keep them for long.
+      pl: Przechowuj je w suchym i chłodnym miejscu i nie trzymaj długo.
+    source: exp-food-who-mycotoxins
+  - text:
+      en: Buy fresh, in small amounts, and do not store spices for years.
+      pl: Kupuj świeże i w małych ilościach, a przypraw nie trzymaj latami.
+    source: exp-food-bfr-mould
+priority:
+  severity: 3
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      A proven cause of liver cancer, but the estimated number of cases at EU intakes is very low and limits apply.
+      Sorting and dry storage help with nuts; the larger share, from grain, is out of a consumer's hands.
+    pl: >-
+      Udowodniona przyczyna raka wątroby, ale szacowana liczba przypadków przy spożyciu w UE jest bardzo mała i
+      obowiązują limity. Przebieranie i suche przechowywanie pomagają przy orzechach; na większą część, ze zbóż,
+      konsument nie ma wpływu.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The '16 times' is a calculation from the mean potencies quoted by EFSA: 0.269 against 0.017 cases per 100,000 person-years per ng/kg a day."
+  - "Limits already existed under Regulation (EC) No 1881/2006; the date is that of the current regulation."
+  - "The 53% figure comes from a trade-press summary; the Commission's 2025 annual report itself did not open."

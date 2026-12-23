@@ -1,0 +1,131 @@
+id: glyphosate-garden
+category: home
+name:
+  en: Glyphosate weedkiller in the garden
+  pl: Glifosat w ogrodzie
+summary:
+  en: >-
+    A widely used weedkiller. Expert bodies disagree about cancer: IARC calls it probably carcinogenic, while the EU agencies
+    found no basis to classify it so. The largest human studies concern people who sprayed at work. The EU
+    review did not assess use by amateurs.
+  pl: >-
+    Powszechnie używany środek chwastobójczy. Eksperci różnią się w sprawie raka: IARC uznaje go za prawdopodobnie rakotwórczy,
+    a agencje UE nie znalazły podstaw do takiej klasyfikacji. Największe badania dotyczą osób opryskujących zawodowo.
+    Unijny przegląd nie ocenił stosowania przez amatorów.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A non-selective herbicide: it kills weeds and grasses alike by blocking an enzyme plants need to grow. Products also
+        contain co-formulants. It is used in farming, forestry and horticulture and along railway lines.
+      pl: >-
+        Herbicyd nieselektywny: niszczy i chwasty, i trawy, blokując enzym potrzebny roślinom do wzrostu. Preparaty zawierają też
+        inne składniki. Stosuje się go w rolnictwie, leśnictwie, ogrodnictwie i na torowiskach.
+    sources: [{ id: exp-efsa-glyphosate-topic }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        A meta-analysis found a 41% higher risk of non-Hodgkin lymphoma in the most exposed groups (RR 1.41, 95% CI 1.13-1.75).
+        A cohort of 54,251 licensed pesticide applicators found no link with that lymphoma or with solid tumours, only an
+        unconfirmed signal for acute myeloid leukaemia at the highest exposure.
+      pl: >-
+        W metaanalizie ryzyko chłoniaka nieziarniczego w najbardziej narażonych grupach było o 41% wyższe (RR 1,41; 95% CI
+        1,13–1,75). W kohorcie 54 251 licencjonowanych operatorów oprysków nie było związku z tym chłoniakiem ani z guzami litymi,
+        a jedynie niepotwierdzony sygnał dotyczący ostrej białaczki szpikowej przy największym narażeniu.
+    sources:
+      - { id: exp-zhang-2019-glyphosate, locator: "abstract" }
+      - { id: exp-andreotti-2018-glyphosate, locator: "abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        IARC placed glyphosate in Group 2A (probably carcinogenic) in 2015. ECHA's risk committee concluded in 2022, and again in
+        2026 after a new study, that a cancer classification is not justified. IARC rates the strength of evidence for a
+        hazard, not the risk at a given dose.
+      pl: >-
+        IARC zaliczyła glifosat w 2015 r. do grupy 2A (prawdopodobnie rakotwórczy). Komitet ds. ryzyka ECHA uznał w 2022 r.
+        i ponownie w 2026 r., po nowym badaniu, że klasyfikacja jako rakotwórczy nie jest uzasadniona. IARC ocenia
+        siłę dowodów na zagrożenie, a nie ryzyko przy danej dawce.
+    sources:
+      - { id: exp-iarc-glyphosate-2015 }
+      - { id: exp-efsa-glyphosate-topic, locator: "timeline 2022-2026" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: The EU classification that does stand is for the eyes. Glyphosate can cause serious eye damage.
+      pl: Obowiązująca klasyfikacja UE dotyczy oczu. Glifosat może spowodować ich poważne uszkodzenie.
+    sources: [{ id: exp-efsa-glyphosate-topic, locator: "timeline, May 2022" }]
+  - topic: dose
+    certainty: unknown
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU review did not assess use by amateurs, because the applicants did not submit it. Member states must therefore look
+        at it closely when they authorise products.
+      pl: >-
+        Unijny przegląd nie ocenił stosowania przez amatorów, bo wnioskodawcy go nie zgłosili. Dlatego państwa członkowskie muszą
+        przyjrzeć mu się szczególnie przy wydawaniu zezwoleń na produkty.
+    sources: [{ id: exp-reg-2023-2660, locator: "recital on non-professional users; Annex I" }]
+rules:
+  - jurisdiction: EU
+    status: authorised
+    detail:
+      en: >-
+        Approved until 15 December 2033 as a herbicide only. Spraying crops to dry them before harvest is not allowed. Use must be
+        minimised or prohibited in the public areas listed in EU law. Each product needs national authorisation.
+      pl: >-
+        Zatwierdzony do 15 grudnia 2033 r., wyłącznie jako herbicyd. Nie wolno nim dosuszać upraw przed zbiorem. W miejscach
+        publicznych wskazanych w prawie UE użycie trzeba ograniczać do minimum lub zakazać. Każdy produkt wymaga zezwolenia
+        krajowego.
+    since: "2023-12-16"
+    source: exp-reg-2023-2660
+  - jurisdiction: DE
+    status: banned
+    scope:
+      en: in home gardens and allotments
+      pl: w ogrodach przydomowych i działkowych
+    detail:
+      en: Use is prohibited, except for products whose amateur or garden use was authorised by a decision before 8 September 2021.
+      pl: >-
+        Stosowanie jest zabronione, z wyjątkiem produktów, które do użytku amatorskiego lub ogrodowego dopuszczono decyzją sprzed
+        8 września 2021 r.
+    source: exp-de-pflschanwv-annex3
+actions:
+  - text:
+      en: Weed without chemicals where you can. The US EPA advises using fewer pesticides outdoors as well as indoors.
+      pl: Gdzie się da, usuwaj chwasty bez chemii. EPA zaleca ograniczanie pestycydów także na zewnątrz.
+    source: exp-epa-pesticides-indoor
+  - text:
+      en: If you spray, follow the label and mix only as much as you need, outdoors.
+      pl: Jeśli pryskasz, trzymaj się etykiety i przygotuj na zewnątrz tylko tyle roztworu, ile potrzebujesz.
+    source: exp-epa-pesticides-indoor
+priority:
+  severity: 2
+  exposure: 1
+  ease: 4
+  basis:
+    en: >-
+      The cancer question is disputed and the studies concern mostly high exposure; the undisputed effect is eye damage from a splash. A home
+      gardener uses it a few times a year at most, by our estimate, and weeds can be removed without it.
+    pl: >-
+      Sprawa raka jest sporna, a badania dotyczą głównie dużego narażenia; bezsporne jest uszkodzenie oczu przy kontakcie. Działkowiec
+      sięga po niego, jak szacujemy, najwyżej kilka razy w roku, a chwasty można usuwać inaczej.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Polish rules on selling glyphosate to amateurs were not found on an opened page."
+  - "EFSA plans to publish its own view of the 2025 Global Glyphosate Study by July 2027."
+  - "Residues in food are outside this entry."

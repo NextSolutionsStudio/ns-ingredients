@@ -1,0 +1,123 @@
+id: aspartame-e951
+category: drinks
+name:
+  en: Aspartame (E 951)
+  pl: Aspartam (E 951)
+summary:
+  en: >-
+    A sweetener in zero drinks, chewing gum and tabletop products. In 2023 IARC called it "possibly carcinogenic", which
+    rates the evidence, not the risk. WHO's expert committee and EFSA found no convincing link with cancer and kept the
+    daily limit. It does matter for people with phenylketonuria.
+  pl: >-
+    Słodzik z napojów zero, gum do żucia i słodzików stołowych. W 2023 r. IARC uznała go za „przypuszczalnie
+    rakotwórczy”, co ocenia siłę dowodów, a nie ryzyko. Komitet ekspertów WHO i EFSA nie znalazły przekonującego związku
+    z rakiem i utrzymały limit dzienny. Ma natomiast znaczenie dla osób z fenyloketonurią.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Synthesised from two amino acids, phenylalanine and aspartic acid. The gut quickly splits it into these two and
+        a little methanol, which fruit and vegetables also contain. EFSA found that this adds little to what people get
+        from other foods.
+      pl: >-
+        Wytwarzany syntetycznie z dwóch aminokwasów: fenyloalaniny i kwasu asparaginowego. W jelitach szybko rozpada się
+        na nie i niewielką ilość metanolu, obecnego też w owocach i warzywach. Według EFSA to niewielki dodatek do tego,
+        co dostarcza inna żywność.
+    sources:
+      - { id: exp-drinks-efsa-aspartame-news-2013 }
+      - { id: swm-fda-sweeteners, locator: "Aspartame" }
+  - topic: effect
+    certainty: maybe
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        IARC placed aspartame in group 2B in 2023 because of limited evidence on liver cancer in people. The same month
+        the WHO/FAO committee JECFA called the evidence of a cancer link in people not convincing. In 2026 EFSA reviewed
+        newer studies and confirmed its limit.
+      pl: >-
+        W 2023 r. IARC zaliczyła aspartam do grupy 2B z powodu ograniczonych dowodów dotyczących raka wątroby u ludzi. W
+        tym samym miesiącu komitet WHO/FAO JECFA uznał dowody na związek z rakiem u ludzi za nieprzekonujące. W 2026 r.
+        EFSA oceniła nowsze badania i potwierdziła swój limit.
+    sources:
+      - { id: swt-who-jecfa-iarc-aspartame-2023 }
+      - { id: swm-efsa-salt-2026, locator: "Abstract" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        People with phenylketonuria, a rare inherited disorder, cannot break down phenylalanine properly and follow a
+        strict diet low in it. EFSA's daily limit does not apply to them.
+      pl: >-
+        Osoby z fenyloketonurią, rzadką chorobą wrodzoną, nie rozkładają prawidłowo fenyloalaniny i stosują ścisłą dietę
+        ubogą w ten aminokwas. Limit dzienny EFSA ich nie dotyczy.
+    sources:
+      - { id: exp-drinks-efsa-aspartame-news-2013 }
+      - { id: swm-fda-sweeteners, locator: "Aspartame" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EFSA and JECFA limit is 40 mg per kg a day, or 2,800 mg at 70 kg. WHO counts 200–300 mg in a can of diet
+        drink, so it would take more than 9–14 cans a day. EU drinks may contain at most 600 mg per litre.
+      pl: >-
+        Limit EFSA i JECFA to 40 mg na kg masy ciała dziennie, czyli 2800 mg przy 70 kg. WHO przyjmuje 200–300 mg w
+        puszce napoju dietetycznego, więc trzeba by wypić ponad 9–14 puszek dziennie. Napoje w UE mogą zawierać najwyżej
+        600 mg na litr.
+    sources:
+      - { id: swt-who-jecfa-iarc-aspartame-2023 }
+      - { id: swm-efsa-salt-2026, locator: "Abstract" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        "WHO says aspartame causes cancer" misreads the decision. Group 2B is the third of four levels and says how
+        strong the evidence is. It says nothing about how likely cancer is at the amounts people eat.
+      pl: >-
+        „WHO mówi, że aspartam powoduje raka” to błędne odczytanie tej decyzji. Grupa 2B to trzeci z czterech poziomów i
+        określa siłę dowodów. Nie mówi, jak prawdopodobny jest rak przy spożywanych ilościach.
+    sources: [{ id: swt-who-jecfa-iarc-aspartame-2023 }]
+rules:
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: Approved since 1974, with a daily limit of 50 mg per kg of body weight. FDA disagrees with the IARC classification.
+      pl: Dopuszczony od 1974 r., z limitem dziennym 50 mg na kg masy ciała. FDA nie zgadza się z klasyfikacją IARC.
+    since: "1974"
+    source: swm-fda-sweeteners
+actions:
+  - text:
+      en: >-
+        With phenylketonuria in the family, look for the words "source of phenylalanine", which EU labels must carry
+        when aspartame is present.
+      pl: >-
+        Jeśli ktoś w rodzinie ma fenyloketonurię, szukaj na etykiecie słów „źródło fenyloalaniny”. W UE muszą się one
+        znaleźć na produktach z aspartamem.
+    source: reg-1169-2011
+priority:
+  severity: 1
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      JECFA and EFSA found no convincing cancer link, and the limit equals more than 9 cans of diet drink a day. Such
+      drinks are common, and the ingredient list names the sweetener.
+    pl: >-
+      JECFA i EFSA nie znalazły przekonującego związku z rakiem, a limit odpowiada ponad 9 puszkom napoju dietetycznego
+      dziennie. Takie napoje są powszechne, a słodzik jest wymieniony w składzie.
+ingredients: [aspartame, aspartame-acesulfame-salt]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Phenylketonuria is the one clear harm but affects few people; severity 1 describes everyone else."

@@ -1,0 +1,158 @@
+id: talc-powders
+category: personal_care
+name:
+  en: "Talc in body, baby and face powders"
+  pl: "Talk w zasypkach i pudrach"
+summary:
+  en: >-
+    Talc is a mined mineral used in baby, body and face powders. The open question is whether years of use on the
+    genital area raise the risk of ovarian cancer: studies disagree and any added risk looks small. Some talc has been
+    found to contain asbestos. Going without powder or using a talc-free one avoids both.
+  pl: >-
+    Talk to minerał kopalny używany w zasypkach oraz pudrach do ciała i twarzy. Otwarte pozostaje pytanie, czy
+    wieloletnie stosowanie w okolicy intymnej zwiększa ryzyko raka jajnika: badania są sprzeczne, a ewentualny wzrost
+    wydaje się niewielki. W części talku wykrywano azbest. Rezygnacja z zasypki lub wybór produktu bez talku usuwa oba
+    problemy.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Talc is dug from rock and can lie close to asbestos, which causes cancer when inhaled, so mines and ore have
+        to be chosen and tested with care. In 2019 the US FDA told consumers to stop using certain cosmetics that had
+        tested positive for asbestos.
+      pl: >-
+        Talk wydobywa się ze skał i może zalegać tuż obok azbestu, który wdychany wywołuje raka, dlatego złoża i
+        surowiec trzeba starannie dobierać i badać. W 2019 r. amerykańska FDA wezwała konsumentów do odstawienia
+        niektórych kosmetyków, w których wykryto azbest.
+    sources:
+      - { id: exp-body-water-fda-talc, locator: "Talc; Asbestos; Previous Activity" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        Studies disagree on genital use and ovarian cancer. In four US cohorts with 252,745 women, users had 61 cases
+        per 100,000 a year and non-users 55, a difference that could be chance. A later analysis of one of those
+        cohorts, which assumed various levels of reporting error, did find a link. The American Cancer Society expects
+        any increase to be very small.
+      pl: >-
+        Badania nad stosowaniem w okolicach intymnych i rakiem jajnika dają sprzeczne wyniki. W czterech kohortach z
+        USA (252 745 kobiet) było 61 zachorowań rocznie na 100 000 używających i 55 u pozostałych; ta różnica mogła
+        być przypadkowa. Późniejsza analiza jednej z tych kohort, zakładająca różne poziomy błędów w ankietach,
+        wykazała związek. American Cancer Society ocenia, że ewentualny wzrost jest bardzo mały.
+    sources:
+      - { id: exp-body-water-obrien-2020, locator: "abstract" }
+      - { id: exp-body-water-obrien-2024, locator: "abstract" }
+      - { id: exp-body-water-acs-talc, locator: "Does talcum powder cause cancer?" }
+  - topic: effect
+    certainty: maybe
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Expert bodies differ. In 2024 IARC classed talc as probably carcinogenic (Group 2A), on limited evidence in
+        people and stronger evidence in animals. The EU chemicals agency's risk committee proposed the class "presumed
+        human carcinogen". In 2026 the UK safety regulator found the data insufficient for any cancer class.
+      pl: >-
+        Instytucje oceniają talk różnie. W 2024 r. IARC uznała go za prawdopodobnie rakotwórczy (grupa 2A) na
+        podstawie ograniczonych dowodów u ludzi i mocniejszych u zwierząt. Komitet ds. ryzyka unijnej agencji
+        chemikaliów zaproponował klasę „domniemany czynnik rakotwórczy dla człowieka”. W 2026 r. brytyjski regulator
+        uznał dane za niewystarczające, by zaliczyć go do rakotwórczych.
+    sources:
+      - { id: exp-body-water-stayner-2024, locator: "summary of talc evaluation" }
+      - { id: exp-body-water-hse-talc-2026, locator: "Brief summary" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Talc is not banned in EU cosmetics today. If the EU adopts the committee's cancer class, a ban follows unless
+        an exemption is granted. Talc is not on the Commission's lists of substances from the two latest
+        classification updates.
+      pl: >-
+        Talk nie jest dziś w UE zakazany w kosmetykach. Jeśli UE przyjmie klasyfikację zaproponowaną przez komitet,
+        zakaz nastąpi, chyba że zostanie przyznany wyjątek. Talku nie ma na listach Komisji z dwóch ostatnich
+        aktualizacji klasyfikacji.
+    sources:
+      - { id: exp-body-water-reg-1223-2009, locator: "Annex III entry 59" }
+      - { id: exp-body-water-ec-cmr-cosmetics, locator: "EU rules for CMR substances; tables for ATP 23 and 24" }
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    scope:
+      en: "powders for children under 3"
+      pl: "zasypki dla dzieci do 3 lat"
+    detail:
+      en: >-
+        The label must tell users to keep the powder away from the child's nose and mouth.
+      pl: >-
+        Etykieta musi nakazywać trzymanie zasypki z dala od nosa i ust dziecka.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: EU
+    status: proposed
+    detail:
+      en: >-
+        The EU chemicals agency's risk committee holds that talc should be classed as a category 1B carcinogen. The
+        opinion is not law by itself.
+      pl: >-
+        Komitet ds. ryzyka unijnej agencji chemikaliów uważa, że talk należy zaklasyfikować jako rakotwórczy kategorii
+        1B. Sama opinia nie jest prawem.
+    source: exp-body-water-hse-talc-2026
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        Talc is allowed in cosmetics. FDA proposed mandatory asbestos test methods in December 2024 and withdrew the
+        proposal in November 2025.
+      pl: >-
+        Talk jest dozwolony w kosmetykach. FDA w grudniu 2024 r. zaproponowała obowiązkowe metody badania na azbest, a
+        w listopadzie 2025 r. wycofała projekt.
+    source: exp-body-water-fda-talc
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The Health and Safety Executive proposes to class talc as damaging the lungs after long or repeated
+        inhalation, but not as a carcinogen.
+      pl: >-
+        Urząd HSE proponuje uznać talk za uszkadzający płuca przy długim lub powtarzanym wdychaniu, ale nie za
+        rakotwórczy.
+    since: "2026-01"
+    source: exp-body-water-hse-talc-2026
+actions:
+  - text:
+      en: >-
+        Keep loose powder away from a child's nose and mouth.
+      pl: >-
+        Trzymaj sypką zasypkę z dala od nosa i ust dziecka.
+    source: exp-body-water-reg-1223-2009
+  - text:
+      en: >-
+        If the possible cancer link worries you, avoid or limit products that contain talc.
+      pl: >-
+        Jeśli niepokoi cię możliwy związek z rakiem, unikaj produktów z talkiem albo ogranicz ich używanie.
+    source: exp-body-water-acs-talc
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The possible effect is ovarian cancer, but studies disagree and any added risk looks small. It mainly concerns
+      regular genital use. Leaving powder out removes it.
+    pl: >-
+      Możliwym skutkiem jest rak jajnika, ale badania są sprzeczne, a ewentualny wzrost ryzyka wydaje się niewielki.
+      Dotyczy głównie regularnego stosowania w okolicy intymnej. Rezygnacja z zasypki go usuwa.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No EU act adopting the 1B class for talc was found as of 23 December 2026."
+  - "The ranking claim is graded C: the IARC class rates the hazard, and the evidence in people is limited."
+  - "The EU committee's opinion itself could not be opened (the agency's site refused access); it is cited through the UK regulator's report and the Commission's page on the consequences."
+  - "No figure for talc use in Poland was found."

@@ -383,3 +383,47 @@ Deno.test("fields= trims the analysis and the ingredient record; an unknown fiel
     await api.close();
   }
 });
+
+Deno.test("exposures: ranked list, category filter, detail, caching and unknown ids", async () => {
+  const api = await startApi();
+  try {
+    const r = await api.req("/v1/exposures?lang=pl");
+    assertEquals(r.status, 200);
+    const list = S.ExposuresResponse.parse(await r.json());
+    assertEquals(list.items.map((x) => [x.id, x.rank]), [["gas", 1], ["acid-drinks", 2], [
+      "low-concern",
+      null,
+    ]]);
+    assertEquals(list.items[0].name, "gas (pl)");
+    assertEquals(list.items[0].priority.kind, "estimate");
+    assert(list.ai_generated_content, "drafts are declared as AI-drafted");
+    assertFalse(JSON.stringify(list).includes("score"), "the parts and the rank, never one number");
+
+    const drinks = S.ExposuresResponse.parse(await (await api.req("/v1/exposures?category=drinks")).json());
+    assertEquals(drinks.items.map((x) => [x.id, x.rank]), [["acid-drinks", 2]]); // the rank stays the overall one
+    assertEquals((await api.req("/v1/exposures?category=nope")).status, 400);
+
+    const one = await api.req("/v1/exposures/acid-drinks?lang=en");
+    const x = S.Exposure.parse(await one.json());
+    assertEquals(x.ingredients[0].id, "malic-acid");
+    // Everything cited resolves, including what the linked ingredient cites for its status.
+    const cited = [
+      ...x.claims.flatMap((c) => c.sources.map((s) => s.id)),
+      ...x.ingredients.flatMap((i) => i.regulatory.map((g) => g.source)),
+    ];
+    assertEquals(cited.filter((id) => !x.sources[id]), []);
+
+    const etag = one.headers.get("etag")!;
+    assertMatch(etag, /^W\/"kb-fixture\./);
+    const again = await api.req("/v1/exposures/acid-drinks?lang=en", { headers: { "if-none-match": etag } });
+    assertEquals(again.status, 304);
+    // German text is not written for exposures yet: English is the documented fallback.
+    const de = S.Exposure.parse(await (await api.req("/v1/exposures/gas?lang=de")).json());
+    assertEquals(de.name, "gas (en)");
+    assertEquals((await api.req("/v1/exposures/nope")).status, 404);
+    const meta = S.MetaResponse.parse(await (await api.req("/v1/meta", { auth: false })).json());
+    assertEquals(meta.counts.exposures, 3);
+  } finally {
+    await api.close();
+  }
+});

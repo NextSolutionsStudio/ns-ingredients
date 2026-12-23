@@ -1,0 +1,126 @@
+id: carbon-monoxide
+category: air
+name:
+  en: Carbon monoxide from heaters, stoves and blocked flues
+  pl: Tlenek węgla (czad) z piecyków, pieców i niedrożnych kominów
+summary:
+  en: >-
+    A gas with no colour, smell or taste that forms when gas, coal, wood or oil burn without enough air. It keeps blood
+    from carrying oxygen and can kill. The Polish fire service counted 69 deaths in the 2025/26 heating season. A working
+    detector and a clear flue remove most of the risk.
+  pl: >-
+    Gaz bez koloru, zapachu i smaku, który powstaje, gdy gaz, węgiel, drewno lub olej spalają się przy niedoborze
+    powietrza. Blokuje przenoszenie tlenu przez krew i może zabić. W sezonie grzewczym 2025/26 straż pożarna odnotowała
+    69 ofiar śmiertelnych. Sprawna czujka i drożny komin usuwają większość ryzyka.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Most household cases trace back to faulty or badly used heating appliances, blocked or leaking flues, and blocked
+        room ventilation. Heating a room with a gas cooker, or running a generator, grill or engine indoors, does it too.
+      pl: >-
+        Większość domowych zatruć wynika z wadliwych lub źle używanych urządzeń grzewczych, niedrożnych lub nieszczelnych
+        przewodów kominowych i zatkanej wentylacji. Tak samo działa ogrzewanie mieszkania kuchenką gazową oraz agregat,
+        grill lub silnik uruchomiony w pomieszczeniu.
+    sources:
+      - { id: exp-rcb-czad, locator: "Kiedy występuje zagrożenie; Jak chronić się przed czadem" }
+      - { id: exp-kgpsp-detectors-2024 }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        It starves tissue of oxygen: headache, dizziness, weakness and vomiting first, then loss of consciousness, coma and
+        death. The senses give no warning. Children were about 27% of the people hurt and about 6% of those who died.
+      pl: >-
+        Prowadzi do niedotlenienia tkanek: najpierw ból i zawroty głowy, osłabienie i wymioty, potem utrata przytomności,
+        śpiączka i śmierć. Zmysły nie ostrzegają. Dzieci stanowiły około 27% poszkodowanych i około 6% ofiar śmiertelnych.
+    sources:
+      - { id: exp-rcb-czad, locator: "Objawy zatrucia" }
+      - { id: exp-kgpsp-detectors-2024, locator: "last section" }
+      - id: exp-kmpsp-wroclaw-co
+        locator: Czym jest tlenek węgla
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Polish fire service counts by heating season (October to March): 53 deaths in 2023/24, 42 in 2024/25 and 69 in
+        2025/26. The worst season on record there is 2010/11, with 111.
+      pl: >-
+        Dane straży pożarnej za sezony grzewcze (październik–marzec): 53 ofiary śmiertelne w sezonie 2023/24, 42 w 2024/25
+        i 69 w 2025/26. Najgorszy w tym zestawieniu był sezon 2010/11: 111 ofiar.
+    sources: [{ id: exp-kmpsp-wroclaw-co, locator: "table by heating season" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A detector does not replace a flue inspection: the fire service says so itself. It warns about the gas, it does not
+        fix the cause. A carbon monoxide alarm also does not detect leaking fuel gas unless it is built for both.
+      pl: >-
+        Czujka nie zastępuje przeglądu kominiarskiego, co podkreśla sama straż pożarna. Ostrzega przed gazem, ale nie usuwa
+        przyczyny. Czujka czadu nie wykrywa też ulatniającego się gazu palnego, chyba że zbudowano ją do obu zadań.
+    sources:
+      - { id: exp-kmpsp-wroclaw-co }
+      - { id: exp-rcb-czad, locator: "Rodzaje czujek" }
+rules:
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        New homes: at least one carbon monoxide detector in every room where solid, liquid or gas fuel burns. Closed-chamber
+        appliances and gas cookers are exempt.
+      pl: >-
+        Nowe mieszkania: co najmniej jedna czujka tlenku węgla w każdym pomieszczeniu, w którym spala się paliwo stałe,
+        ciekłe lub gazowe. Wyjątek: urządzenia z zamkniętą komorą spalania i kuchenki gazowe.
+    since: "2024-12-23"
+    source: exp-dzu-2024-1716
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: The same duty for homes already lived in on 23 December 2024.
+      pl: Ten sam obowiązek dla mieszkań użytkowanych już 23 grudnia 2024 r.
+    since: "2030-01-01"
+    source: exp-dzu-2024-1716
+actions:
+  - text:
+      en: Fit a carbon monoxide detector in every room where fuel is burned, and test it regularly.
+      pl: Zamontuj czujkę tlenku węgla w każdym pomieszczeniu, w którym spala się paliwo, i regularnie ją testuj.
+    source: exp-rcb-czad
+  - text:
+      en: Have the flue and the gas installation inspected at least once a year.
+      pl: Co najmniej raz w roku zleć przegląd komina i instalacji gazowej.
+    source: exp-rcb-czad
+  - text:
+      en: Never cover ventilation grilles, and never heat a room with a gas cooker or oven.
+      pl: Nie zasłaniaj kratek wentylacyjnych i nie ogrzewaj mieszkania kuchenką ani piekarnikiem gazowym.
+    source: exp-rcb-czad
+  - text:
+      en: If you suspect it, get into fresh air at once, warn the others and call 112. Do not go back in.
+      pl: Przy podejrzeniu zatrucia natychmiast wyjdź na świeże powietrze, ostrzeż innych i zadzwoń pod 112. Nie wracaj.
+    source: exp-rcb-czad
+priority:
+  severity: 5
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      It kills dozens of people in Poland every heating season, but only homes that burn fuel are exposed. One detector and
+      a yearly inspection remove most of the risk.
+    pl: >-
+      Co sezon grzewczy zabija w Polsce kilkadziesiąt osób, ale dotyczy tylko mieszkań, w których spala się paliwo. Jedna
+      czujka i coroczny przegląd usuwają większość ryzyka.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The season table on the Wrocław fire service page is undated; it includes 2025/26."
+  - "No breakdown of deaths by appliance type was found."

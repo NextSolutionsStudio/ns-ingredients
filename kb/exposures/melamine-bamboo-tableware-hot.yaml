@@ -1,0 +1,150 @@
+id: melamine-bamboo-tableware-hot
+category: kitchen
+name:
+  en: Melamine and "bamboo" tableware with hot food or drinks
+  pl: Naczynia z melaminy i „bambusowe” do gorącego jedzenia i napojów
+summary:
+  en: >-
+    Most "bamboo" cups and plates are melamine-formaldehyde plastic with bamboo powder in it. Hot liquids break the plastic
+    down, and formaldehyde and melamine pass into the drink, in some cups far above the tolerable amount. With cold or
+    lukewarm food the German BfR sees no risk.
+  pl: >-
+    Większość „bambusowych” kubków i talerzy to tworzywo melaminowo-formaldehydowe z dodatkiem proszku bambusowego. Gorące
+    płyny rozkładają to tworzywo, a formaldehyd i melamina przechodzą do napoju, w niektórych kubkach znacznie powyżej
+    tolerowanej ilości. Przy zimnym lub letnim jedzeniu niemiecki BfR nie widzi ryzyka.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Melamine tableware is a hard plastic made from melamine and formaldehyde. "Bamboo ware" is the same plastic with bamboo
+        as a filler, which can speed up its breakdown. Repeated tests on one item gave off more melamine each time, a sign that
+        hot liquid damages the material.
+      pl: >-
+        Naczynia melaminowe to twardy plastik z melaminy i formaldehydu. „Bambusowe” to ten sam plastik z bambusem jako
+        wypełniaczem, który może przyspieszać jego rozkład. W kolejnych testach tego samego naczynia uwalniało się coraz więcej
+        melaminy, co świadczy o niszczeniu materiału przez gorący płyn.
+    sources:
+      - { id: exp-kitchen-bfr-mfr-2020, locator: "pages 1-2" }
+      - { id: exp-kitchen-ec-bamboozling }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        High melamine intake over a long time can cause urinary stones and kidney damage; in animals, long intake of much
+        formaldehyde inflamed the stomach. BfR considers a health risk possible with daily hot use of such tableware, and likely
+        with the bamboo items that release the most formaldehyde.
+      pl: >-
+        Duże ilości melaminy przyjmowane długo mogą powodować kamicę dróg moczowych i uszkodzenie nerek; u zwierząt długotrwałe
+        duże dawki formaldehydu wywoływały zapalenie żołądka. BfR uznaje ryzyko dla zdrowia za możliwe przy codziennym używaniu
+        takich naczyń na gorąco, a za prawdopodobne przy wyrobach bambusowych uwalniających najwięcej formaldehydu.
+    sources: [{ id: exp-kitchen-bfr-mfr-2020, locator: "pages 1-2" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        German control data, 2014-2019: with about one in four bamboo items, daily hot drinks would bring formaldehyde intake up
+        to 30 times over the tolerable amount in adults and up to 120 times in small children. Melamine was no concern for
+        adults, but could reach three times the limit in infants.
+      pl: >-
+        Niemieckie dane kontrolne z lat 2014–2019: przy mniej więcej co czwartym wyrobie bambusowym codzienne gorące napoje
+        oznaczałyby pobranie formaldehydu do 30 razy wyższe od tolerowanego u dorosłych i do 120 razy u małych dzieci. Melamina nie
+        budziła obaw u dorosłych, ale u najmłodszych mogła sięgnąć trzykrotności limitu.
+    sources: [{ id: exp-kitchen-bfr-mfr-2020, locator: "pages 1-2" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        These cups are not a natural or biodegradable alternative to plastic. They are plastic, and the bamboo powder makes them
+        impossible to recycle. The European Commission calls the "eco" claims misleading.
+      pl: >-
+        Takie kubki nie są naturalną ani biodegradowalną alternatywą dla plastiku. To plastik, którego przez dodatek bambusa nie
+        da się poddać recyklingowi. Komisja Europejska uznaje hasła „eko” na tych wyrobach za wprowadzające w błąd.
+    sources: [{ id: exp-kitchen-ec-bamboozling }]
+rules:
+  - jurisdiction: EU
+    status: not_authorised
+    scope:
+      en: bamboo and similar plant powders in food contact plastic
+      pl: bambus i podobne proszki roślinne w tworzywach do kontaktu z żywnością
+    detail:
+      en: >-
+        Bamboo powder is not on the EU list of substances allowed in food contact plastic, so selling such tableware is illegal.
+        A joint action by 21 countries, Poland among them, notified 748 cases.
+      pl: >-
+        Proszku bambusowego nie ma w unijnym wykazie substancji dozwolonych w tworzywach do żywności, więc sprzedaż takich naczyń
+        jest nielegalna. We wspólnej akcji 21 krajów, w tym Polski, zgłoszono 748 przypadków.
+    source: exp-kitchen-ec-bamboozling
+  - jurisdiction: EU
+    status: phase_out
+    scope:
+      en: untreated wood flour and fibres in food contact plastic
+      pl: nieprzetworzona mączka i włókna drzewne w tworzywach do kontaktu z żywnością
+    detail:
+      en: >-
+        The authorisation ended on 1 August 2023. New products are allowed only for a named wood species whose
+        application was filed in time, found valid by EFSA by 31 January 2026 and is still being decided.
+      pl: >-
+        Zezwolenie wygasło 1 sierpnia 2023 r. Nowe wyroby są dozwolone tylko dla konkretnego gatunku drewna, którego
+        wniosek złożono w terminie, EFSA uznała za ważny do 31 stycznia 2026 r. i który nadal czeka na decyzję.
+    since: "2023-08-01"
+    source: exp-kitchen-reg-2025-2240
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: plastic tableware in general
+      pl: naczynia z tworzyw ogólnie
+    detail:
+      en: >-
+        Migration into food is limited to 15 mg/kg for formaldehyde and 2.5 mg/kg for melamine. BfR has recommended lowering the
+        formaldehyde limit to 6 mg/kg.
+      pl: >-
+        Limit migracji do żywności to 15 mg/kg dla formaldehydu i 2,5 mg/kg dla melaminy. BfR zalecił obniżenie limitu dla
+        formaldehydu do 6 mg/kg.
+    source: exp-kitchen-reg-10-2011
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: "BfR: do not use melamine or bamboo ware for hot food or drinks, and never put it in the microwave."
+      pl: "BfR: nie używaj naczyń melaminowych ani bambusowych do gorących potraw i napojów i nie wkładaj ich do mikrofalówki."
+    since: "2019-11-25"
+    source: exp-kitchen-bfr-bambooware-2019
+actions:
+  - text:
+      en: Do not pour hot coffee, tea, soup or milk into melamine or bamboo ware.
+      pl: Nie wlewaj gorącej kawy, herbaty, zupy ani mleka do naczyń z melaminy lub „bambusowych”.
+    source: exp-kitchen-bfr-bambooware-2019
+  - text:
+      en: Never heat food in it in the microwave.
+      pl: Nie podgrzewaj w nich jedzenia w mikrofalówce.
+    source: exp-kitchen-bfr-bambooware-2019
+  - text:
+      en: Keep it for cold or lukewarm food.
+      pl: Używaj ich tylko do zimnego lub letniego jedzenia.
+    source: exp-kitchen-bfr-bambooware-2019
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      Some cups exceed the tolerable intake many times over, but only with regular hot use, and the effects are known from high
+      doses and animals. Another cup solves it.
+    pl: >-
+      Niektóre kubki wielokrotnie przekraczają tolerowane pobranie, ale tylko przy regularnym używaniu na gorąco, a skutki znane
+      są z dużych dawek i badań na zwierzętach. Wystarczy inny kubek.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The 30-fold and 120-fold figures apply to the roughly one in four bamboo items with very high release, not to all of them. Plain melamine and the other bamboo items reached almost three times the tolerable intake at most."
+  - "BfR's advice to lower the formaldehyde limit is in its opinion 046/2019, not in the regulation cited for the limits."

@@ -1,0 +1,199 @@
+id: vapes-heated-tobacco
+category: tobacco
+name:
+  en: "E-cigarettes and heated tobacco"
+  pl: "E-papierosy i podgrzewany tytoń"
+summary:
+  en: >-
+    E-cigarettes heat a liquid, usually with nicotine; heated tobacco products heat real tobacco. Nicotine is highly
+    addictive, and young people who vape are about three times as likely to take up smoking. Long-term effects are not
+    yet known. For adults who already smoke, trials show e-cigarettes can help some to quit.
+  pl: >-
+    E-papierosy podgrzewają płyn, zwykle z nikotyną, a podgrzewacze prawdziwy tytoń. Nikotyna silnie uzależnia, a
+    młodzi ludzie, którzy wapują, około trzy razy częściej zaczynają palić. Długoterminowe skutki nie są jeszcze
+    znane. Badania pokazują, że dorosłym palaczom e-papierosy mogą pomóc rzucić palenie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        E-cigarettes heat a liquid that typically holds nicotine, flavourings and other additives into an aerosol;
+        some sold as nicotine-free were found to contain it. Heated tobacco products contain tobacco, and give off
+        many of the same cancer-causing substances as cigarette smoke. In 2019, 6% of people aged 15 and over in
+        Poland vaped.
+      pl: >-
+        E-papierosy zamieniają w aerozol płyn, który zwykle zawiera nikotynę, aromaty i inne dodatki; w niektórych
+        produktach „bez nikotyny” ją wykryto. Podgrzewane wyroby zawierają tytoń, a ich emisje obejmują wiele tych
+        samych substancji rakotwórczych co dym papierosowy. W 2019 r. w Polsce wapowało 6% osób w wieku co najmniej 15
+        lat.
+    sources:
+      - { id: exp-body-water-who-ecig-qa, locator: "introduction; first question" }
+      - { id: exp-body-water-who-tobacco, locator: "Newer tobacco and nicotine products" }
+      - { id: exp-body-water-eurostat-tobacco, locator: "Use of electronic smoking devices" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [children, general]
+    note:
+      en: >-
+        Young people who vape are about three times as likely to start smoking as those who do not, and more often
+        have asthma. This comes from a review of 56 earlier reviews. Its authors read the smoking link as likely
+        causal, though the studies behind it are observational.
+      pl: >-
+        Młodzi ludzie, którzy wapują, około trzy razy częściej zaczynają palić niż pozostali i częściej mają astmę.
+        Tak wynika z przeglądu 56 wcześniejszych przeglądów. Jego autorzy uważają związek z paleniem za prawdopodobnie
+        przyczynowy, choć stoją za nim badania obserwacyjne.
+    sources:
+      - { id: exp-body-water-golder-2025, locator: "abstract" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Nicotine is highly addictive and can affect the developing brain in adolescence. According to WHO, e-cigarette
+        aerosol carries some substances known to cause cancer and some that raise the risk of heart and lung
+        disorders, but it is too early to say what long-term use does.
+      pl: >-
+        Nikotyna silnie uzależnia i może wpływać na rozwijający się mózg nastolatków. Według WHO aerozol z
+        e-papierosów zawiera substancje rakotwórcze oraz takie, które zwiększają ryzyko chorób serca i płuc, ale na
+        ocenę skutków wieloletniego używania jest za wcześnie.
+    sources:
+      - { id: exp-body-water-who-tobacco, locator: "Overview" }
+      - { id: exp-body-water-who-ecig-qa, locator: "first question" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        People who switched from cigarettes to heated tobacco had lower levels of a tobacco carcinogen marker and of
+        carbon monoxide in the body than those who kept smoking, but higher levels of the carcinogen marker than those
+        who gave up tobacco.
+      pl: >-
+        U osób, które przeszły z papierosów na podgrzewany tytoń, poziom markera rakotwórczych składników tytoniu i
+        tlenku węgla w organizmie był niższy niż u dalej palących, ale poziom tego markera był wyższy niż u tych,
+        którzy zrezygnowali z tytoniu.
+    sources:
+      - { id: exp-body-water-tattan-birch-2022, locator: "abstract, main results" }
+  - topic: misconception
+    certainty: maybe
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Whether e-cigarettes help people quit is disputed. A 2026 Cochrane review of trials found about four more
+        quitters per 100 smokers than with nicotine replacement. WHO says they have not been shown to work across
+        whole populations as consumer products, and points to other proven methods.
+      pl: >-
+        Czy e-papierosy pomagają rzucić palenie, to kwestia sporna. Przegląd Cochrane z 2026 r. wykazał około czterech
+        rzucających więcej na 100 palaczy niż przy nikotynowej terapii zastępczej. WHO twierdzi, że w skali populacji
+        ich skuteczności jako produktów konsumenckich nie wykazano, i wskazuje inne sprawdzone metody.
+    sources:
+      - { id: exp-body-water-lindson-2026, locator: "abstract, synthesis of results" }
+      - { id: exp-body-water-who-ecig-qa, locator: "What role do ENDS play in smoking cessation?" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Nicotine liquid: at most 20 mg/ml, in refill bottles of up to 10 ml and tanks or cartridges of up to 2 ml.
+        Products must be child- and tamper-proof and notified six months before sale.
+      pl: >-
+        Płyn z nikotyną: najwyżej 20 mg/ml, w pojemnikach zapasowych do 10 ml oraz zbiornikach lub kartridżach do 2
+        ml. Produkty muszą być zabezpieczone przed dziećmi i zgłoszone sześć miesięcy przed sprzedażą.
+    since: "2016-05-20"
+    source: exp-body-water-dir-2014-40
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        No supply to under-18s, no online or vending-machine sales and no advertising. Since this date the rules also
+        cover nicotine-free e-cigarettes and nicotine pouches.
+      pl: >-
+        Zakaz udostępniania osobom poniżej 18 lat, sprzedaży przez internet i w automatach oraz reklamy. Od tej daty
+        przepisy obejmują też e-papierosy bez nikotyny i woreczki nikotynowe.
+    since: "2025-07-05"
+    source: exp-body-water-dzu-2025-799
+  - jurisdiction: PL
+    status: banned
+    scope:
+      en: "flavoured heated tobacco"
+      pl: "aromatyzowany podgrzewany tytoń"
+    detail:
+      en: >-
+        Heated tobacco with a characterising flavour may not be sold. Stock already approved had nine months to clear.
+        The act carries out an EU directive.
+      pl: >-
+        Nie wolno sprzedawać podgrzewanego tytoniu o aromacie charakterystycznym. Na wyprzedaż dopuszczonych wcześniej
+        zapasów dano dziewięć miesięcy. Ustawa wdraża dyrektywę UE.
+    since: "2025-04-17"
+    source: exp-body-water-dzu-2025-427
+  - jurisdiction: PL
+    status: proposed
+    scope:
+      en: "disposable e-cigarettes"
+      pl: "jednorazowe e-papierosy"
+    detail:
+      en: >-
+        A government bill (Sejm print 2362) would ban disposables with or without nicotine. In Sejm records of 23
+        October 2026 it had not been passed.
+      pl: >-
+        Rządowy projekt ustawy (druk sejmowy nr 2362) zakazałby jednorazówek z nikotyną i bez niej. Według danych
+        Sejmu z 23 października 2026 r. nie został uchwalony.
+    source: exp-body-water-sejm-2362
+  - jurisdiction: UK
+    status: banned
+    scope:
+      en: "single-use vapes"
+      pl: "jednorazowe e-papierosy"
+    detail:
+      en: >-
+        Selling or supplying single-use vapes is illegal, with or without nicotine.
+      pl: >-
+        Sprzedaż i dostarczanie jednorazowych e-papierosów jest nielegalne, niezależnie od zawartości nikotyny.
+    since: "2025-06-01"
+    source: exp-body-water-uk-single-use-vapes
+actions:
+  - text:
+      en: >-
+        If you do not smoke, do not start vaping.
+      pl: >-
+        Jeśli nie palisz, nie zaczynaj wapować.
+    source: exp-body-water-ecac-smoking
+  - text:
+      en: >-
+        If you smoke and want to stop, start with proven help: advice from a health professional or a quitline.
+      pl: >-
+        Jeśli palisz i chcesz przestać, zacznij od sprawdzonej pomocy: porady pracownika ochrony zdrowia lub poradni
+        telefonicznej.
+    source: exp-body-water-who-ecig-qa
+  - text:
+      en: >-
+        Keep e-liquid where children cannot reach it. Swallowing it is a serious risk for them.
+      pl: >-
+        Przechowuj płyn do e-papierosów poza zasięgiem dzieci. Połknięcie jest dla nich poważnym zagrożeniem.
+    source: exp-body-water-who-ecig-qa
+priority:
+  severity: 3
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      Vaping goes with a higher chance that a young person starts smoking, and some substances in the aerosol are
+      known to raise cancer, heart and lung risks; long-term effects are not known. About 6% of people in Poland vaped
+      in 2019. Not starting avoids it entirely.
+    pl: >-
+      Wapowanie wiąże się z większą szansą, że młody człowiek zacznie palić, a część substancji w aerozolu zwiększa
+      ryzyko raka oraz chorób serca i płuc; długoterminowe skutki nie są znane. W 2019 r. wapowało około 6% osób w
+      Polsce. Niezaczynanie usuwa to narażenie całkowicie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Sejm record used for the disposables bill was generated on 23 October 2026 and lists a first committee reading for 17 November 2026; what happened there was not found."
+  - "The cabinet adopted the bill on 10 March 2026. Its ban on nicotine disposables needs European Commission approval."
+  - "A second umbrella review (2026) reports a similar odds ratio (3.1) but rates the certainty of evidence as very low."

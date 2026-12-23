@@ -1,0 +1,102 @@
+id: xylitol-e967
+category: drinks
+name:
+  en: Xylitol (E 967)
+  pl: Ksylitol (E 967)
+summary:
+  en: >-
+    A sugar alcohol from birch wood or corn cobs, used in sugar-free gum, sweets and as a table sweetener. One research
+    group linked high blood xylitol with more heart attacks and strokes, but the body makes xylitol itself and a later
+    small trial found no effect on platelets. Large amounts have a laxative effect.
+  pl: >-
+    Alkohol cukrowy otrzymywany m.in. z drewna brzozy lub kolb kukurydzy, obecny w gumach i słodyczach bez cukru oraz
+    jako zamiennik cukru. Jeden zespół powiązał jego wysokie stężenie we krwi z zawałami i udarami, ale organizm sam
+    wytwarza ksylitol, a późniejsza mała próba nie wykazała wpływu na płytki krwi. W dużych ilościach działa
+    przeczyszczająco.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Made by breaking down plant material rich in xylan, such as hardwood or corn cobs, into xylose and adding
+        hydrogen over a nickel catalyst. Fruit and vegetables contain a little, and an adult's body makes about 5–15 g a
+        day.
+      pl: >-
+        Powstaje z surowców roślinnych bogatych w ksylan, np. drewna liściastego lub kolb kukurydzy: rozkłada się je do
+        ksylozy, a tę uwodornia na katalizatorze niklowym. Trochę jest go w owocach i warzywach, a organizm dorosłego
+        wytwarza około 5–15 g dziennie.
+    sources: [{ id: swt-frontiers-xylitol-2022, locator: "Introduction; Industrial production" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        Among 2,149 heart patients, the third with the most xylitol in blood had a 57% higher rate of heart attack,
+        stroke or death over three years than the third with the least. A drink with 30 g made platelets more reactive
+        in 10 volunteers, without a control group. In a 2026 trial, not yet peer reviewed, 33.5 g had no more effect
+        than water.
+      pl: >-
+        Wśród 2149 pacjentów kardiologicznych jedna trzecia z najwyższym stężeniem ksylitolu we krwi miała w ciągu 3 lat
+        o 57% więcej zawałów, udarów i zgonów niż jedna trzecia z najniższym. U 10 ochotników napój z 30 g zwiększył
+        reaktywność płytek krwi, ale nie było grupy kontrolnej. W próbie z 2026 r., jeszcze bez recenzji naukowej, 33,5
+        g działało tak samo jak woda.
+    sources:
+      - { id: exp-drinks-witkowski-2024-xylitol, locator: "Abstract" }
+      - { id: exp-drinks-woelnerhanssen-2025-xylitol-letter }
+      - { id: exp-drinks-woelnerhanssen-2026-platelets-preprint, locator: "Abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Foods with more than 10% added polyols, xylitol included, must carry the statement "excessive consumption may
+        produce laxative effects". The heart studies tested 30 g or more in a single drink.
+      pl: >-
+        Żywność zawierająca ponad 10% dodanych polioli, w tym ksylitolu, musi mieć napis „spożycie w nadmiernych
+        ilościach może mieć efekt przeczyszczający”. W badaniach nad sercem podawano co najmniej 30 g w jednym napoju.
+    sources:
+      - { id: reg-1169-2011, locator: "Annex III, point 2.4" }
+      - { id: exp-drinks-woelnerhanssen-2025-xylitol-letter }
+      - { id: exp-drinks-woelnerhanssen-2026-platelets-preprint, locator: "Abstract, Methods" }
+  - topic: misconception
+    certainty: no
+    kind: opinion
+    grade: D
+    note:
+      en: >-
+        "People who eat xylitol have more heart attacks" is not what the study showed. It measured xylitol in fasting
+        blood, which according to critics reflects what the body makes, not what was eaten.
+      pl: >-
+        „Kto je ksylitol, częściej ma zawał” – tego badanie nie wykazało. Mierzono ksylitol we krwi na czczo, a ten
+        zdaniem krytyków odzwierciedla produkcję własną organizmu, a nie dietę.
+    sources: [{ id: exp-drinks-woelnerhanssen-2025-xylitol-letter }]
+rules:
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: FDA permits sugar alcohols, xylitol included, as sugar substitutes.
+      pl: FDA dopuszcza alkohole cukrowe, w tym ksylitol, jako zamienniki cukru.
+    source: swm-fda-sweeteners
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The possible link is with heart attack and stroke, but it rests on one group's data and a trial without controls,
+      and a later trial did not confirm it. Amounts near 30 g come from using xylitol like sugar, which is easy to
+      change.
+    pl: >-
+      Możliwy związek dotyczy zawału i udaru, ale opiera się na danych jednego zespołu i próbie bez grupy kontrolnej, a
+      późniejsza próba go nie potwierdziła. Ilości rzędu 30 g wynikają z używania ksylitolu jak cukru, co łatwo zmienić.
+ingredients: [xylitol]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The xylitol content of typical chewing gum was not checked."
+  - "No published EFSA re-evaluation of E 967 was found."

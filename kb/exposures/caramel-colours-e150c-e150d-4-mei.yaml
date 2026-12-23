@@ -1,0 +1,171 @@
+id: caramel-colours-e150c-e150d-4-mei
+category: food_colours
+name:
+  en: Ammonia caramels (E150c, E150d) and their by-product 4-MEI
+  pl: Karmel amoniakalny (E150c), karmel amoniakalno-siarczynowy (E150d) i ich produkt uboczny 4-MEI
+summary:
+  en: >-
+    Brown colours used in cola, beer and dark sauces. Making them with ammonia leaves traces of 4-MEI, which caused lung
+    tumours in mice at doses far above what people get from food. EFSA saw no concern at food levels and the US FDA no
+    short-term risk; California requires warnings above a low daily dose.
+  pl: >-
+    Brązowe barwniki stosowane w coli, piwie i ciemnych sosach. Produkcja z użyciem amoniaku zostawia śladowe ilości
+    4-MEI, który u myszy wywołał guzy płuc przy dawkach znacznie większych niż te z żywności. EFSA nie widziała powodu
+    do obaw przy ilościach z żywności, a amerykańska FDA nie widzi ryzyka krótkoterminowego; Kalifornia wymaga ostrzeżeń
+    powyżej niskiej dawki dziennej.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        All caramel colours are made by heating sugars. E150c uses ammonium compounds, E150d ammonium and sulphite
+        compounds; E150a and E150b use no ammonium. By-products are 4-MEI (in E150c and E150d) and THI (in E150c). 4-MEI
+        also forms when coffee is roasted and meat is grilled.
+      pl: >-
+        Wszystkie karmele powstają przez ogrzewanie cukrów. E150c wytwarza się ze związkami amonowymi, E150d z amonowymi
+        i siarczynami, a E150a i E150b bez związków amonowych. Produkty uboczne to 4-MEI (w E150c i E150d) oraz THI (w
+        E150c). 4-MEI powstaje też przy paleniu kawy i grillowaniu mięsa.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 150a to E 150d, Definition (text of 23 April 2024)" }
+      - { id: exp-colours-efsa-caramel-2011 }
+      - { id: exp-colours-fda-4mei-qa }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        In two-year US studies 4-MEI caused lung tumours in mice at about 40 to 170 mg per kg of body weight a day; in
+        rats the result was negative or unclear. IARC lists it as possibly carcinogenic (Group 2B), which rates the
+        hazard, not the risk from food. EFSA found the highest intake from these colours of no concern.
+      pl: >-
+        W dwuletnich badaniach w USA 4-MEI wywołał guzy płuc u myszy przy dawkach około 40–170 mg na kg masy ciała
+        dziennie; u szczurów wynik był ujemny lub niejasny. IARC uznaje go za możliwie rakotwórczy (grupa 2B), co
+        opisuje zagrożenie, a nie ryzyko z żywności. Według EFSA nawet najwyższe spożycie z tych barwników nie budzi
+        obaw.
+    sources:
+      - { id: exp-colours-ntp-tr535, locator: "abstract" }
+      - { id: exp-colours-morita-2016, locator: "abstract" }
+      - { id: exp-colours-efsa-caramel-2011 }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        In one French cohort of about 108,700 adults (2026), those who ate the most E150d developed type 2 diabetes 30%
+        more often than those who ate little or none; for plain caramel E150a it was 46%. A cohort cannot prove the
+        cause, and the authors could not rule out other factors.
+      pl: >-
+        W jednej francuskiej kohorcie około 108 700 dorosłych (2026) osoby jedzące najwięcej E150d zapadały na cukrzycę
+        typu 2 o 30% częściej niż jedzące go mało lub wcale; dla zwykłego karmelu E150a było to 46%. Takie badanie nie
+        dowodzi przyczyny, a autorzy nie mogli wykluczyć innych czynników.
+    sources: [{ id: exp-colours-shah-diabetes-2026, locator: "abstract; Discussion, limitations" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA's acceptable daily intake is 300 mg per kg of body weight for all caramel colours together, at most 100 mg
+        of it E150c, because THI affected the immune system in animals. In 2012 only toddlers and adults with high
+        intakes could exceed the E150c limit. California counts up to 29 micrograms of 4-MEI a day as no significant
+        risk; above that a warning is due.
+      pl: >-
+        Dopuszczalne dzienne spożycie według EFSA to 300 mg na kg masy ciała dla wszystkich karmeli razem, w tym
+        najwyżej 100 mg E150c, bo THI wpływał na układ odpornościowy zwierząt. W 2012 r. limit dla E150c mogły
+        przekroczyć tylko małe dzieci i dorośli o wysokim spożyciu. Kalifornia uznaje do 29 mikrogramów 4-MEI dziennie
+        za ilość bez istotnego ryzyka; powyżej wymagane jest ostrzeżenie.
+    sources:
+      - { id: exp-colours-efsa-caramel-2011 }
+      - { id: exp-colours-efsa-caramel-2012 }
+      - { id: exp-colours-oehha-4mei-2011, locator: "Summary of findings" }
+      - { id: exp-colours-ca-prop65-faq, locator: "exposures that pose no significant risk of cancer" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        "Cola causes cancer" goes beyond the evidence. Per kg of body weight, the mouse doses were tens of thousands of
+        times higher than intake from caramel colour: about 0.04 mg a day for the average American in an FDA estimate,
+        and 0.016 mg in a 2026 update co-written by the drinks industry.
+      pl: >-
+        „Cola wywołuje raka” to więcej, niż mówią dowody. W przeliczeniu na kg masy ciała myszy dostawały dziesiątki
+        tysięcy razy więcej, niż ludzie przyjmują z karmelu: średnio około 0,04 mg dziennie na mieszkańca USA według
+        szacunku FDA i 0,016 mg w aktualizacji z 2026 r., którą współtworzyła branża napojowa.
+    sources:
+      - { id: exp-colours-tran-2026, locator: "abstract" }
+      - { id: exp-colours-ntp-tr535, locator: "abstract" }
+      - { id: exp-colours-fda-4mei-qa }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Allowed as colours, with limits on by-products: 4-MEI up to 200 mg/kg in E150c and 250 mg/kg in E150d, THI up to
+        10 mg/kg in E150c. The limits apply to the colour, not to the drink or sauce.
+      pl: >-
+        Dozwolone jako barwniki, z limitami produktów ubocznych: 4-MEI do 200 mg/kg w E150c i 250 mg/kg w E150d, THI do
+        10 mg/kg w E150c. Limity dotyczą barwnika, a nie gotowego napoju czy sosu.
+    source: reg-231-2012
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        No limit on 4-MEI, and the label need not say which type of caramel colour was used. The FDA does not advise
+        people to change their diet over it.
+      pl: >-
+        Brak limitu 4-MEI, a etykieta nie musi podawać rodzaju karmelu. FDA nie zaleca zmiany diety z tego powodu.
+    source: exp-colours-fda-4mei-qa
+  - jurisdiction: US-CA
+    status: warning_label
+    detail:
+      en: >-
+        4-MEI is on the Proposition 65 list of chemicals known to the state to cause cancer. A product needs no warning
+        if it exposes a person to 29 micrograms a day or less.
+      pl: >-
+        4-MEI jest na liście Proposition 65, czyli substancji uznanych przez stan za rakotwórcze. Produkt nie wymaga
+        ostrzeżenia, jeśli naraża na najwyżej 29 mikrogramów dziennie.
+    since: "2011-01-07"
+    source: exp-colours-oehha-4mei-2011
+actions:
+  - text:
+      en: >-
+        Check the letter after E150. Only c and d are made with ammonia; a and b are not.
+      pl: >-
+        Sprawdź literę przy E150. Z użyciem amoniaku powstają tylko c i d, a a i b bez niego.
+    source: reg-231-2012
+  - text:
+      en: >-
+        To take in less, cut back on cola and other dark drinks: caramel colours with 4-MEI are added to some of them,
+        and to some sauces.
+      pl: >-
+        Aby spożywać go mniej, ogranicz colę i inne ciemne napoje: do części z nich, a także do niektórych sosów,
+        dodaje się karmel zawierający 4-MEI.
+    source: exp-colours-oehha-4mei-2011
+priority:
+  severity: 2
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      EFSA saw no concern at food levels. Severity is one step above "no harm shown" because of the lung tumours in mice
+      and one cohort that links these colours to more diabetes. Cola and dark sauces are common; cutting back on them is
+      simple.
+    pl: >-
+      EFSA nie widziała powodu do obaw przy ilościach z żywności. Ocena jest o stopień wyższa niż „nie wykazano szkody”
+      z powodu guzów płuc u myszy i jednej kohorty, która łączy te barwniki z częstszą cukrzycą. Cola i ciemne sosy są
+      powszechne; łatwo je ograniczyć.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity 2 is a judgement: EFSA's opinion alone would give 1, the single cohort alone would give 3."
+  - "In the same French cohort's cancer analysis (2026) only plain caramel E150a, not E150c or E150d, stayed linked to cancer overall after correction (hazard ratio 1.15). E150a is therefore not presented as the better choice."
+  - "The exemption for exposures at or below the no-significant-risk level is stated in the California Attorney General's Proposition 65 FAQ, which was also read."
+  - "No measurements of 4-MEI in drinks sold in Poland were found."

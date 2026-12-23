@@ -1,0 +1,660 @@
+# Citations for the everyday exposures of the food category (kb/exposures). Same schema as kb/sources.yaml.
+sources:
+  - id: exp-food-reg-2023-915
+    type: regulation
+    title: "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food"
+    publisher: "European Commission (EUR-Lex)"
+    year: 2023
+    url: "https://eur-lex.europa.eu/eli/reg/2023/915/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Read in the consolidated version of 19 August 2026 (CELEX 02023R0915-20260819)."
+  - id: exp-food-reg-2023-2108
+    type: regulation
+    title: "Commission Regulation (EU) 2023/2108 amending Annex II to Regulation (EC) No 1333/2008 and the Annex to Regulation (EU) No 231/2012 as regards food additives nitrites (E 249-250) and nitrates (E 251-252)"
+    publisher: "European Commission (EUR-Lex)"
+    year: 2023
+    url: "https://eur-lex.europa.eu/eli/reg/2023/2108/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-reg-2017-2158
+    type: regulation
+    title: "Commission Regulation (EU) 2017/2158 establishing mitigation measures and benchmark levels for the reduction of the presence of acrylamide in food"
+    publisher: "European Commission (EUR-Lex)"
+    year: 2017
+    url: "https://eur-lex.europa.eu/eli/reg/2017/2158/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-reg-2011-835
+    type: regulation
+    title: "Commission Regulation (EU) No 835/2011 amending Regulation (EC) No 1881/2006 as regards maximum levels for polycyclic aromatic hydrocarbons in foodstuffs"
+    publisher: "European Commission (EUR-Lex)"
+    year: 2011
+    url: "https://eur-lex.europa.eu/eli/reg/2011/835/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Cited for its recitals, which summarise the 2008 EFSA opinion."
+  - id: exp-food-dzu-2023-2151
+    type: regulation
+    title: "Ustawa z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (tekst jednolity, Dz.U. 2023 poz. 2151)"
+    publisher: "Dziennik Ustaw"
+    year: 2023
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2023/2151/text.html"
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-food-dzu-2026-1703
+    type: regulation
+    title: "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz.U. 2026 poz. 1703)"
+    publisher: "Dziennik Ustaw"
+    year: 2026
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2026/1703/text.pdf"
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-food-dzu-2018-1102
+    type: regulation
+    title: "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 grudnia 2014 r. w sprawie wymagań weterynaryjnych przy produkcji produktów mięsnych wędzonych w odniesieniu do najwyższych dopuszczalnych poziomów zanieczyszczeń WWA (tekst jednolity, Dz.U. 2018 poz. 1102)"
+    publisher: "Dziennik Ustaw"
+    year: 2018
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2018/1102/text.html"
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-food-nci-alcohol
+    type: reference
+    title: "Alcohol and Cancer Risk Fact Sheet"
+    publisher: "US National Cancer Institute"
+    year: 2025
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/risk/alcohol/alcohol-fact-sheet"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-who-euro-alcohol-2023
+    type: reference
+    title: "No level of alcohol consumption is safe for our health"
+    publisher: "WHO Regional Office for Europe"
+    year: 2023
+    url: "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-ecac5-alcohol
+    type: reference
+    title: "Europejski kodeks walki z rakiem, wydanie piąte: Zalecenie 6 – Alkohol"
+    publisher: "International Agency for Research on Cancer / European Union"
+    year: 2025
+    url: "https://cancer-code-europe.iarc.who.int/wp-content/uploads/2026/06/6-european-code-against-cancer-alcohol-consumption-factsheet-PL.pdf"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-gis-alcohol-2025
+    type: reference
+    title: "Noworoczne postanowienie: ograniczam alkohol"
+    publisher: "Główny Inspektorat Sanitarny"
+    year: 2025
+    url: "https://www.gov.pl/web/gis/noworoczne-postanowienie-ograniczam-alkohol"
+    licence: "CC BY-SA 4.0 (gov.pl text content)"
+    accessed: 2026-12-23
+  - id: exp-food-gus-consumption-2025
+    type: dataset
+    title: "Domestic deliveries and consumption of selected consumer goods per capita in 2025"
+    publisher: "Statistics Poland (GUS)"
+    year: 2026
+    url: "https://publikacje.new.stat.gov.pl/en/publications-portal/domestic-deliveries-and-consumption-selected-consumer-goods-capita-2025"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-eurostat-alcohol-ehis
+    type: dataset
+    title: "Frequency of alcohol consumption by sex, age and educational attainment level (hlth_ehis_al1e)"
+    publisher: "Eurostat"
+    year: 2024
+    url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_ehis_al1e?format=JSON&geo=PL&geo=EU27_2020&sex=T&age=TOTAL&isced11=TOTAL&lang=en"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-ie-si-423-2025
+    type: regulation
+    title: "S.I. No. 423/2025 - Public Health (Alcohol) (Labelling) (Amendment) Regulations 2025"
+    publisher: "Irish Statute Book"
+    year: 2025
+    url: "https://www.irishstatutebook.ie/eli/2025/si/423/made/en/print"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-ie-si-249-2023
+    type: regulation
+    title: "S.I. No. 249/2023 - Public Health (Alcohol) (Labelling) Regulations 2023"
+    publisher: "Irish Statute Book"
+    year: 2023
+    url: "https://www.irishstatutebook.ie/eli/2023/si/249/made/en/print"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-us-27cfr16
+    type: regulation
+    title: "27 CFR § 16.21 - Mandatory label information (Alcoholic Beverage Health Warning Statement)"
+    publisher: "US Alcohol and Tobacco Tax and Trade Bureau (text at Legal Information Institute)"
+    url: "https://www.law.cornell.edu/cfr/text/27/16.21"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-dga-2025-2030
+    type: reference
+    title: "Dietary Guidelines for Americans, 2025–2030"
+    publisher: "US Department of Agriculture and US Department of Health and Human Services"
+    year: 2026
+    url: "https://www.realfood.gov/documents/DGA.pdf"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-nhs-alcohol-units
+    type: reference
+    title: "Calculating alcohol units"
+    publisher: "NHS"
+    year: 2024
+    url: "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-food-iarc-pr240
+    type: monograph
+    title: "IARC Monographs evaluate consumption of red meat and processed meat (Press Release No. 240)"
+    publisher: "International Agency for Research on Cancer"
+    year: 2015
+    url: "https://www.iarc.who.int/wp-content/uploads/2018/07/pr240_E.pdf"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-who-meat-qa
+    type: reference
+    title: "Cancer: Carcinogenicity of the consumption of red meat and processed meat (Q&A)"
+    publisher: "World Health Organization"
+    year: 2026
+    url: "https://www.who.int/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-cruk-meat
+    type: reference
+    title: "Bacon, sandwich ham and salami: How does processed and red meat cause cancer and how much matters?"
+    publisher: "Cancer Research UK"
+    year: 2024
+    url: "https://news.cancerresearchuk.org/2024/08/01/bacon-ham-hot-dogs-salami-how-does-processed-meat-cause-cancer-and-how-much-matters/"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-bell-2026
+    type: review
+    title: "Red and Processed Meat in the UK Diet and Cancer Risk"
+    publisher: "Nutrients"
+    year: 2026
+    url: "https://doi.org/10.3390/nu18234017"
+    doi: "10.3390/nu18234017"
+    pmid: "43174983"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-lescinsky-2022
+    type: systematic_review
+    title: "Health effects associated with consumption of unprocessed red meat: a Burden of Proof study"
+    publisher: "Nature Medicine"
+    year: 2022
+    url: "https://doi.org/10.1038/s41591-022-01968-z"
+    doi: "10.1038/s41591-022-01968-z"
+    pmid: "36216940"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-haile-2025
+    type: systematic_review
+    title: "Health effects associated with consumption of processed meat, sugar-sweetened beverages and trans fatty acids: a Burden of Proof study"
+    publisher: "Nature Medicine"
+    year: 2025
+    url: "https://doi.org/10.1038/s41591-025-03775-8"
+    doi: "10.1038/s41591-025-03775-8"
+    pmid: "40588677"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-nutrirecs-2019
+    type: systematic_review
+    title: "Unprocessed Red Meat and Processed Meat Consumption: Dietary Guideline Recommendations From the Nutritional Recommendations (NutriRECS) Consortium"
+    publisher: "Annals of Internal Medicine"
+    year: 2019
+    url: "https://doi.org/10.7326/M19-1621"
+    doi: "10.7326/M19-1621"
+    pmid: "31569235"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-nhs-meat
+    type: reference
+    title: "Meat in your diet"
+    publisher: "NHS"
+    year: 2024
+    url: "https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-food-pacjent-diet
+    type: reference
+    title: "Jak zdrowo się odżywiać"
+    publisher: "pacjent.gov.pl (Narodowy Fundusz Zdrowia, Ministerstwo Zdrowia)"
+    year: 2024
+    url: "https://pacjent.gov.pl/diety/jak-zdrowo-sie-odzywiac"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-nci-cooked-meat
+    type: reference
+    title: "Chemicals in Meat Cooked at High Temperatures and Cancer Risk"
+    publisher: "US National Cancer Institute"
+    year: 2017
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-nitrosamines-2023
+    type: regulatory_opinion
+    title: "Risk assessment of N-nitrosamines in food"
+    publisher: "EFSA Journal"
+    year: 2023
+    url: "https://doi.org/10.2903/j.efsa.2023.7884"
+    doi: "10.2903/j.efsa.2023.7884"
+    pmid: "36999063"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-nitrites-news-2017
+    type: reference
+    title: "EFSA confirms safe levels for nitrites and nitrates added to food"
+    publisher: "EFSA"
+    year: 2017
+    url: "https://www.efsa.europa.eu/en/press/news/170615"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-acrylamide-2015
+    type: reference
+    title: "Acrylamide in food is a public health concern"
+    publisher: "EFSA"
+    year: 2015
+    url: "https://www.efsa.europa.eu/en/press/news/150604"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-acrylamide-topic
+    type: reference
+    title: "Acrylamide (topic page)"
+    publisher: "EFSA"
+    url: "https://www.efsa.europa.eu/en/topics/topic/acrylamide"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-filippini-2022
+    type: systematic_review
+    title: "Dietary Acrylamide Exposure and Risk of Site-Specific Cancer: A Systematic Review and Dose-Response Meta-Analysis of Epidemiological Studies"
+    publisher: "Frontiers in Nutrition"
+    year: 2022
+    url: "https://doi.org/10.3389/fnut.2022.875607"
+    doi: "10.3389/fnut.2022.875607"
+    pmid: "35548558"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-psse-acrylamide
+    type: reference
+    title: "#EUChooseSafeFood – Akrylamid w żywności"
+    publisher: "Powiatowa Stacja Sanitarno-Epidemiologiczna w Szczecinie"
+    url: "https://www.gov.pl/web/psse-szczecin/euchoosesafefood--akrylamid-w-zywnosci"
+    licence: "CC BY-SA 4.0 (gov.pl text content)"
+    accessed: 2026-12-23
+  - id: exp-food-uk-acrylamide
+    type: reference
+    title: "Acrylamide"
+    publisher: "UK Food Standards Agency (GOV.UK)"
+    year: 2018
+    url: "https://www.gov.uk/government/publications/acrylamide/acrylamide"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-aflatoxins-2020
+    type: regulatory_opinion
+    title: "Risk assessment of aflatoxins in food"
+    publisher: "EFSA Journal"
+    year: 2020
+    url: "https://doi.org/10.2903/j.efsa.2020.6040"
+    doi: "10.2903/j.efsa.2020.6040"
+    pmid: "32874256"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-food-who-mycotoxins
+    type: reference
+    title: "Mycotoxins (fact sheet)"
+    publisher: "World Health Organization"
+    year: 2023
+    url: "https://www.who.int/news-room/fact-sheets/detail/mycotoxins"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-bfr-mould
+    type: reference
+    title: "Mould in foods – health risks and how to avoid them (FAQ)"
+    publisher: "German Federal Institute for Risk Assessment (BfR)"
+    year: 2026
+    url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/mould-in-foods-health-risks-and-how-to-avoid-them/"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-fsm-acn-2025
+    type: reference
+    title: "EU Report on Food Safety Alerts Highlights Top Hazards, Major Incidents in 2025"
+    publisher: "Food Safety Magazine"
+    year: 2026
+    url: "https://www.food-safety.com/articles/11563-eu-report-on-food-safety-alerts-highlights-top-hazards-major-incidents-in-2025"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Trade-press report on the Commission's Alert and Cooperation Network 2025 annual report."
+  - id: exp-food-efsa-metals
+    type: reference
+    title: "Metals as contaminants in food (topic page)"
+    publisher: "EFSA"
+    year: 2026
+    url: "https://www.efsa.europa.eu/en/topics/topic/metals-contaminants-food"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-mercury-2012
+    type: reference
+    title: "Mercury in food – EFSA updates advice on risks for public health"
+    publisher: "EFSA"
+    year: 2012
+    url: "https://www.efsa.europa.eu/en/press/news/121220"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-seafood-2015
+    type: reference
+    title: "Fish: scenarios indicate benefits versus risks"
+    publisher: "EFSA"
+    year: 2015
+    url: "https://www.efsa.europa.eu/en/press/news/150122"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-who-mercury
+    type: reference
+    title: "Mercury (fact sheet)"
+    publisher: "World Health Organization"
+    year: 2024
+    url: "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-kopylev-2025
+    type: systematic_review
+    title: "Relationship of prenatal methylmercury exposure and language/verbal function: a meta-analysis"
+    publisher: "Environmental Health"
+    year: 2025
+    url: "https://doi.org/10.1186/s12940-025-01228-w"
+    doi: "10.1186/s12940-025-01228-w"
+    pmid: "41024146"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-dack-2022
+    type: systematic_review
+    title: "Prenatal Mercury Exposure and Neurodevelopment up to the Age of 5 Years: A Systematic Review"
+    publisher: "International Journal of Environmental Research and Public Health"
+    year: 2022
+    url: "https://doi.org/10.3390/ijerph19041976"
+    doi: "10.3390/ijerph19041976"
+    pmid: "35206164"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-pacjent-fish
+    type: reference
+    title: "Bądź zdrów jak ryba"
+    publisher: "pacjent.gov.pl (Narodowy Fundusz Zdrowia, Ministerstwo Zdrowia)"
+    year: 2025
+    url: "https://pacjent.gov.pl/aktualnosc/badz-zdrow-jak-ryba"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-nhs-fish
+    type: reference
+    title: "Fish and shellfish"
+    publisher: "NHS"
+    year: 2026
+    url: "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-food-fda-fish
+    type: reference
+    title: "Advice about Eating Fish"
+    publisher: "US Food and Drug Administration"
+    year: 2024
+    url: "https://www.fda.gov/food/consumers/advice-about-eating-fish"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-cadmium-2009
+    type: reference
+    title: "EFSA sets lower tolerable intake level for cadmium in food"
+    publisher: "EFSA"
+    year: 2009
+    url: "https://www.efsa.europa.eu/en/news/efsa-sets-lower-tolerable-intake-level-cadmium-food"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-bfr-cadmium
+    type: reference
+    title: "Cadmium in food: What is known about intake and health risks? (FAQ)"
+    publisher: "German Federal Institute for Risk Assessment (BfR)"
+    url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/cadmium-in-food-what-is-known-about-intake-and-health-risks/"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-ages-chocolate
+    type: reference
+    title: "Chocolate"
+    publisher: "Austrian Agency for Health and Food Safety (AGES)"
+    year: 2025
+    url: "https://www.ages.at/en/human/nutrition-food/food-information/chocolate"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-doccioli-2024
+    type: systematic_review
+    title: "Association of cadmium environmental exposure with chronic kidney disease: A systematic review and meta-analysis"
+    publisher: "Science of the Total Environment"
+    year: 2024
+    url: "https://doi.org/10.1016/j.scitotenv.2023.167165"
+    doi: "10.1016/j.scitotenv.2023.167165"
+    pmid: "37758140"
+    licence: "CC BY-NC-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-kowalska-2025
+    type: observational
+    title: "Polycyclic Aromatic Hydrocarbons in Polish Traditionally and Industrially Smoked Meats as an Element of Monitoring and PAH Reduction Strategies"
+    publisher: "Foods"
+    year: 2025
+    url: "https://doi.org/10.3390/foods14030350"
+    doi: "10.3390/foods14030350"
+    pmid: "39941942"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-arsenic-2024
+    type: regulatory_opinion
+    title: "Update of the risk assessment of inorganic arsenic in food"
+    publisher: "EFSA Journal"
+    year: 2024
+    url: "https://doi.org/10.2903/j.efsa.2024.8488"
+    doi: "10.2903/j.efsa.2024.8488"
+    pmid: "38239496"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-food-fda-arsenic-rice
+    type: reference
+    title: "What You Can Do to Limit Exposure to Arsenic"
+    publisher: "US Food and Drug Administration"
+    year: 2022
+    url: "https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-uk-arsenic-rice
+    type: reference
+    title: "Arsenic in rice"
+    publisher: "UK Food Standards Agency (GOV.UK)"
+    year: 2026
+    url: "https://www.gov.uk/government/publications/arsenic-in-rice/arsenic-in-rice"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-food-menon-2021
+    type: observational
+    title: "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements"
+    publisher: "Science of the Total Environment"
+    year: 2021
+    url: "https://doi.org/10.1016/j.scitotenv.2020.143341"
+    doi: "10.1016/j.scitotenv.2020.143341"
+    pmid: "33153748"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Laboratory cooking study; abstract read."
+  - id: exp-food-who-lead
+    type: reference
+    title: "Lead poisoning (fact sheet)"
+    publisher: "World Health Organization"
+    year: 2026
+    url: "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-fda-applesauce
+    type: reference
+    title: "Investigation of Elevated Lead & Chromium Levels: Cinnamon Applesauce Pouches (November 2023)"
+    publisher: "US Food and Drug Administration"
+    year: 2025
+    url: "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-elevated-lead-chromium-levels-cinnamon-applesauce-pouches-november-2023"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-fda-cinnamon
+    type: reference
+    title: "More Ground Cinnamon Products Added to FDA Public Health Alert Due to Presence of Elevated Levels of Lead"
+    publisher: "US Food and Drug Administration"
+    year: 2026
+    url: "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-food-troeschel-2025
+    type: observational
+    title: "Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024"
+    publisher: "MMWR Morbidity and Mortality Weekly Report"
+    year: 2025
+    url: "https://doi.org/10.15585/mmwr.mm7414a2"
+    doi: "10.15585/mmwr.mm7414a2"
+    pmid: "40273027"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-hore-2019
+    type: observational
+    title: "A Spoonful of Lead: A 10-Year Look at Spices as a Potential Source of Lead Exposure"
+    publisher: "Journal of Public Health Management and Practice"
+    year: 2019
+    url: "https://doi.org/10.1097/PHH.0000000000000876"
+    doi: "10.1097/PHH.0000000000000876"
+    pmid: "30507772"
+    licence: "CC BY-NC-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-forsyth-2024
+    type: observational
+    title: "Evidence of turmeric adulteration with lead chromate across South Asia"
+    publisher: "Science of the Total Environment"
+    year: 2024
+    url: "https://doi.org/10.1016/j.scitotenv.2024.175003"
+    doi: "10.1016/j.scitotenv.2024.175003"
+    pmid: "39053552"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-forsyth-2023
+    type: observational
+    title: "Food safety policy enforcement and associated actions reduce lead chromate adulteration in turmeric across Bangladesh"
+    publisher: "Environmental Research"
+    year: 2023
+    url: "https://doi.org/10.1016/j.envres.2023.116328"
+    doi: "10.1016/j.envres.2023.116328"
+    pmid: "37286126"
+    licence: "CC BY-NC-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-ec-spices-2021
+    type: reference
+    title: "Herbs and spices (2019-2021): results of the first EU coordinated control plan"
+    publisher: "European Commission, DG Health and Food Safety"
+    year: 2021
+    url: "https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/herbs-and-spices-2019-2021_en"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-dioxins-2026
+    type: reference
+    title: "EFSA confirms health concern from dietary exposure to dioxins and dioxin-like PCBs in Europe"
+    publisher: "EFSA"
+    year: 2026
+    url: "https://www.efsa.europa.eu/en/news/efsa-confirms-health-concern-dietary-exposure-dioxins-and-dioxin-pcbs-europe"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "News item on the opinion with DOI 10.2903/j.efsa.2026.10103."
+  - id: exp-food-slv-dioxins
+    type: reference
+    title: "Dioxins and PCBs in Swedish food"
+    publisher: "Swedish Food Agency (Livsmedelsverket)"
+    url: "https://www.livsmedelsverket.se/en/food-and-content/oonskade-amnen/miljogifter/dioxiner-och-pcb"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-efsa-dioxins-topic
+    type: reference
+    title: "Dioxins and PCBs (topic page)"
+    publisher: "EFSA"
+    year: 2026
+    url: "https://www.efsa.europa.eu/en/topics/topic/dioxins-and-pcbs"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-food-cochrane-omega6-2018
+    type: systematic_review
+    title: "Omega-6 fats for the primary and secondary prevention of cardiovascular disease"
+    publisher: "Cochrane Database of Systematic Reviews"
+    year: 2018
+    url: "https://doi.org/10.1002/14651858.CD011094.pub4"
+    doi: "10.1002/14651858.CD011094.pub4"
+    pmid: "30488422"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-marklund-2019
+    type: observational
+    title: "Biomarkers of Dietary Omega-6 Fatty Acids and Incident Cardiovascular Disease and Mortality"
+    publisher: "Circulation"
+    year: 2019
+    url: "https://doi.org/10.1161/CIRCULATIONAHA.118.038908"
+    doi: "10.1161/CIRCULATIONAHA.118.038908"
+    pmid: "30971107"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Individual-level pooled analysis of 30 cohorts; abstract read."
+  - id: exp-food-johnson-2012
+    type: systematic_review
+    title: "Effect of dietary linoleic acid on markers of inflammation in healthy persons: a systematic review of randomized controlled trials"
+    publisher: "Journal of the Academy of Nutrition and Dietetics"
+    year: 2012
+    url: "https://doi.org/10.1016/j.jand.2012.03.029"
+    doi: "10.1016/j.jand.2012.03.029"
+    pmid: "22889633"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-ramsden-2013
+    type: rct
+    title: "Use of dietary linoleic acid for secondary prevention of coronary heart disease and death: evaluation of recovered data from the Sydney Diet Heart Study and updated meta-analysis"
+    publisher: "BMJ"
+    year: 2013
+    url: "https://doi.org/10.1136/bmj.e8707"
+    doi: "10.1136/bmj.e8707"
+    pmid: "23386268"
+    licence: "CC BY-NC (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-ramsden-2016
+    type: rct
+    title: "Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73)"
+    publisher: "BMJ"
+    year: 2016
+    url: "https://doi.org/10.1136/bmj.i1246"
+    doi: "10.1136/bmj.i1246"
+    pmid: "27071971"
+    licence: "CC BY-NC (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-food-who-fats-2023
+    type: reference
+    title: "WHO updates guidelines on fats and carbohydrates"
+    publisher: "World Health Organization"
+    year: 2023
+    url: "https://www.who.int/news/item/17-07-2023-who-updates-guidelines-on-fats-and-carbohydrates"
+    licence: "WHO — facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-food-bazina-2025
+    type: review
+    title: "Chemical Changes in Deep-Fat Frying: Reaction Mechanisms, Oil Degradation, and Health Implications"
+    publisher: "Food Science & Nutrition"
+    year: 2025
+    url: "https://doi.org/10.1002/fsn3.70969"
+    doi: "10.1002/fsn3.70969"
+    pmid: "41089756"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23

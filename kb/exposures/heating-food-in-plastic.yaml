@@ -1,0 +1,141 @@
+id: heating-food-in-plastic
+category: kitchen
+name:
+  en: Microwaving or keeping hot food in plastic
+  pl: Podgrzewanie i trzymanie gorącego jedzenia w plastiku
+summary:
+  en: >-
+    Heated plastic can release particles and additives such as phthalates into food. Laboratory counts are striking but
+    disputed, and no effect on people has been measured. EFSA cannot yet say what plastic particles do to health. Moving food
+    to glass or ceramic before heating is a cheap precaution.
+  pl: >-
+    Podgrzany plastik może uwalniać do jedzenia drobiny i dodatki, na przykład ftalany. Wyniki laboratoryjne robią wrażenie,
+    ale są podważane, a skutków u ludzi nie zmierzono. EFSA nie potrafi jeszcze ocenić, jak drobiny plastiku wpływają na
+    zdrowie. Przełożenie jedzenia do szkła lub ceramiki przed podgrzaniem to tani środek ostrożności.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In a 2023 laboratory study, microwaving released more particles from plastic containers and food pouches than storage in
+        the fridge or at room temperature: up to 4.22 million microplastic and 2.11 billion nanoplastic particles per cm² in
+        3 minutes. Polyethylene pouches shed more than polypropylene boxes.
+      pl: >-
+        W badaniu laboratoryjnym z 2023 r. podgrzewanie w mikrofalówce uwalniało z plastikowych pojemników i saszetek więcej drobin
+        niż przechowywanie w lodówce lub w temperaturze pokojowej: do 4,22 mln cząstek mikroplastiku i 2,11 mld nanoplastiku z cm²
+        w 3 minuty. Saszetki z polietylenu uwalniały więcej niż pojemniki z polipropylenu.
+    sources: [{ id: exp-kitchen-hussain-2023, locator: "abstract" }]
+  - topic: effect
+    certainty: unknown
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general, infants]
+    note:
+      en: >-
+        In the same study the particles killed about 77% of human kidney cells in a dish, at 1,000 µg per ml. No effect in people
+        has been shown. EFSA says it cannot yet conclude on health effects and plans an opinion by the end of 2027.
+      pl: >-
+        W tym samym badaniu cząstki zabiły około 77% ludzkich komórek nerki w hodowli, przy stężeniu 1000 µg na ml. U ludzi nie
+        wykazano żadnego skutku. EFSA podaje, że nie może jeszcze ocenić wpływu na zdrowie, i planuje opinię do końca 2027 r.
+    sources:
+      - { id: exp-kitchen-hussain-2023, locator: "abstract" }
+      - { id: exp-kitchen-efsa-microplastics }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Phthalates, used to soften plastic, lower testosterone in unborn animals. EFSA set a joint limit of 50 µg per kg of body
+        weight a day for four of them. Even high consumers in Europe reached at most 23% of it from food. How much of that comes
+        from plastic packaging is not known.
+      pl: >-
+        Ftalany, którymi zmiękcza się plastik, obniżają poziom testosteronu u płodów zwierząt. EFSA ustaliła dla czterech z nich
+        wspólny limit 50 µg na kg masy ciała dziennie. Nawet osoby o wysokim spożyciu w Europie osiągały z żywności najwyżej 23%
+        tej wartości. Nie wiadomo, jaka część pochodzi z plastikowych opakowań.
+    sources:
+      - { id: exp-kitchen-efsa-phthalates-2019, locator: "abstract" }
+      - { id: exp-kitchen-fda-chemical-review, locator: "Phthalates" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        The very high particle counts may not be real. EFSA's 2025 review found that additives which dissolve in hot water and
+        solidify on cooling are easily counted as plastic. With proper controls the release was far lower, and it came mainly from
+        rubbing and wear.
+      pl: >-
+        Bardzo wysokie liczby cząstek mogą nie być prawdziwe. Przegląd EFSA z 2025 r. pokazał, że dodatki, które rozpuszczają się
+        w gorącej wodzie i zestalają po ostygnięciu, łatwo policzyć jako plastik. Przy właściwej kontroli uwalnianie było znacznie
+        mniejsze i wynikało głównie z tarcia i zużycia.
+    sources: [{ id: exp-kitchen-efsa-mnp-2025, locator: "slides 12, 13 and 16" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Four phthalates together (DBP, DIBP, BBP and DEHP) may pass into food at no more than 0.6 mg per kg, counted
+        as DEHP. Stock first sold before 1 February 2025 may be sold off.
+      pl: >-
+        Cztery ftalany razem (DBP, DIBP, BBP i DEHP) mogą przechodzić do żywności w ilości najwyżej 0,6 mg na kg, w
+        przeliczeniu na DEHP. Zapasy wprowadzone do obrotu przed 1 lutego 2025 r. można wyprzedać.
+    scope:
+      en: food contact plastics
+      pl: tworzywa do kontaktu z żywnością
+    since: "2023"
+    source: exp-reg-2023-1442
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        A district sanitary station (Bochnia) advises glass, stainless steel or ceramic instead of plastic for hot food, and no
+        fatty or acidic food in cling film or soft plastic.
+      pl: >-
+        Powiatowa Stacja Sanitarno-Epidemiologiczna w Bochni zaleca szkło, stal nierdzewną lub ceramikę zamiast plastiku do
+        gorącej żywności oraz nieprzechowywanie tłustych i kwaśnych produktów w foliach i miękkim plastiku.
+    source: exp-kitchen-psse-bochnia
+  - jurisdiction: US
+    status: restricted
+    scope:
+      en: phthalates in food contact materials
+      pl: ftalany w materiałach do kontaktu z żywnością
+    detail:
+      en: >-
+        The FDA withdrew approval for 23 phthalates in 2022. Eight remain allowed as plasticisers and are under review.
+      pl: >-
+        W 2022 r. FDA wycofała zezwolenia na 23 ftalany. Osiem nadal wolno stosować jako plastyfikatory; są w trakcie oceny.
+    since: "2022-05-20"
+    source: exp-kitchen-fda-chemical-review
+actions:
+  - text:
+      en: Avoid microwaving food and drinks in plastic, infant formula and breast milk included.
+      pl: Unikaj podgrzewania w mikrofalówce jedzenia i napojów w plastiku, także mleka modyfikowanego i mleka matki.
+    source: exp-kitchen-aap-additives
+  - text:
+      en: Keep hot food in glass, stainless steel or ceramic.
+      pl: Gorące jedzenie trzymaj w szkle, stali nierdzewnej lub ceramice.
+    source: exp-kitchen-psse-bochnia
+  - text:
+      en: Wash plastic food containers by hand instead of in the dishwasher.
+      pl: Plastikowe pojemniki na żywność myj ręcznie, a nie w zmywarce.
+    source: exp-kitchen-aap-additives
+priority:
+  severity: 1
+  exposure: 4
+  ease: 5
+  basis:
+    en: >-
+      Many people heat food in plastic, and one habit ends it. No effect has been shown at real doses: cells died only at a very
+      high concentration and phthalate intake is below EFSA's limit.
+    pl: >-
+      Wiele osób podgrzewa jedzenie w plastiku, a wystarczy zmienić jeden nawyk. Przy rzeczywistych dawkach nie wykazano skutków:
+      komórki ginęły przy bardzo dużym stężeniu, a spożycie ftalanów mieści się poniżej limitu EFSA.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA's full review of particle release (EN-9733) would not open; EFSA's own slides on it are cited instead."
+  - "No source was found for what the 'microwave safe' symbol guarantees, so nothing is claimed about it."

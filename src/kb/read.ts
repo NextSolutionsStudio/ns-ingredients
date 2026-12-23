@@ -6,6 +6,8 @@ import { encodeHex } from "@std/encoding/hex";
 import type { z } from "zod";
 import {
   ClassesFile,
+  Exposure,
+  type ExposureT,
   GeneratedFile,
   ImplicationsFile,
   Ingredient,
@@ -85,6 +87,20 @@ export async function readKb(root: string): Promise<KbReadResult> {
     curated.push(r.data);
   }
 
+  const exposures: ExposureT[] = [];
+  for (const path of await listYaml(join(root, "exposures"))) {
+    const r = Exposure.safeParse(await load(path));
+    if (!r.success) {
+      errors.push(...zodErrors(path.slice(root.length + 1), r.error));
+      continue;
+    }
+    const expected = path.replace(/^.*[\\/]/, "").replace(/\.ya?ml$/, "");
+    if (r.data.id !== expected) {
+      errors.push(`exposures/${expected}.yaml: id "${r.data.id}" must match the file name`);
+    }
+    exposures.push(r.data);
+  }
+
   const generated: IngredientT[] = [];
   for (const path of await listYaml(join(root, "generated"))) {
     const r = GeneratedFile.safeParse(await load(path));
@@ -106,6 +122,7 @@ export async function readKb(root: string): Promise<KbReadResult> {
   dupes("implication", impls.data.implications.map((i) => i.code));
   dupes("class", classes.data.classes.map((c) => c.id));
   dupes("curated ingredient", curated.map((i) => i.id));
+  dupes("exposure", exposures.map((x) => x.id));
 
   const sourceIds = new Set(sources.data.sources.map((s) => s.id));
   const implCodes = new Set(impls.data.implications.map((i) => i.code));
@@ -212,6 +229,18 @@ export async function readKb(root: string): Promise<KbReadResult> {
     }
   }
 
+  // ---- per-exposure cross-references -------------------------------------------------------
+  const byId = new Map(all.map((i) => [i.id, i]));
+  for (const x of exposures) {
+    const where = `exposures/${x.id}`;
+    for (const [k, c] of x.claims.entries()) {
+      for (const s of c.sources) useSource(s.id, `${where} claim[${k}]`);
+    }
+    for (const r of x.rules ?? []) useSource(r.source, `${where} rule ${r.jurisdiction}`);
+    for (const a of x.actions ?? []) useSource(a.source, `${where} action`);
+    errors.push(...exposureErrors(x, byId));
+  }
+
   // ---- name collisions: one normalised name must mean one ingredient ------------------------
   const owner = new Map<string, string>();
   for (const ing of all) {
@@ -246,10 +275,44 @@ export async function readKb(root: string): Promise<KbReadResult> {
     implications: impls.data.implications,
     classes: classes.data.classes,
     ingredients: all,
+    exposures,
     version: `kb-${encodeHex(new Uint8Array(digest)).slice(0, 12)}`,
     counts: { curated: curated.length, generated: kept.length, superseded },
   };
   return { bundle: errors.length ? null : bundle, errors, warnings };
+}
+
+/** The rules of an everyday exposure that its schema cannot express. */
+export function exposureErrors(x: ExposureT, ingredients: Map<string, IngredientT>): string[] {
+  const errors: string[] = [];
+  const where = `exposures/${x.id}`;
+  for (const [k, c] of x.claims.entries()) {
+    if (c.kind === "fact" && c.grade !== "A") {
+      errors.push(
+        `${where} claim[${k}]: a fact graded ${c.grade}; facts are grade A, the rest are estimates`,
+      );
+    }
+  }
+  // The order weighs this claim's grade, so there is one, and it states an effect.
+  const ranking = x.claims.filter((c) => c.ranks);
+  if (ranking.length !== 1 || ranking[0].topic !== "effect") {
+    errors.push(`${where}: exactly one effect claim must carry "ranks: true"`);
+  }
+  for (const id of x.ingredients ?? []) {
+    if (!ingredients.has(id)) errors.push(`${where}: unknown ingredient "${id}"`);
+  }
+  // One owner per fact: a food additive's status lives in its ingredient entry.
+  for (const r of x.rules ?? []) {
+    const owner = (x.ingredients ?? []).find((id) =>
+      ingredients.get(id)?.regulatory?.some((g) => g.jurisdiction === r.jurisdiction)
+    );
+    if (owner && !r.scope) {
+      errors.push(
+        `${where} rule ${r.jurisdiction}: ingredients/${owner} owns that status; drop it or give a scope`,
+      );
+    }
+  }
+  return errors;
 }
 
 /**

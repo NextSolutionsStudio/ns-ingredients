@@ -1,0 +1,171 @@
+id: caffeine-and-energy-drinks
+category: drinks
+name:
+  en: Caffeine and energy drinks
+  pl: Kofeina i napoje energetyczne
+summary:
+  en: >-
+    A stimulant found naturally in coffee, tea and cocoa and added to colas and energy drinks. Poor sleep and
+    jitteriness are its best-documented unwanted effects, above all with energy drinks. EFSA raises no concern for
+    healthy adults up to 400 mg a day. Poland bans energy-drink sales to under-18s.
+  pl: >-
+    Substancja pobudzająca, naturalnie obecna w kawie, herbacie i kakao, dodawana do coli i napojów
+    energetycznych. Najlepiej udokumentowane skutki uboczne to gorszy sen i roztrzęsienie, zwłaszcza po
+    energetykach. EFSA nie ma zastrzeżeń do 400 mg dziennie u zdrowych dorosłych. W Polsce energetyków nie wolno
+    sprzedawać niepełnoletnim.
+claims:
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        In a meta-analysis of studies on energy drinks, drinkers had about five times the odds of insomnia and about 3.5
+        times the odds of jitteriness compared with controls. The margins of error are wide. A single 100 mg of caffeine
+        close to bedtime can already disturb sleep in some adults.
+      pl: >-
+        W metaanalizie badań nad napojami energetycznymi szansa bezsenności była u pijących około 5 razy, a roztrzęsienia
+        około 3,5 razy większa niż w grupach kontrolnych. Margines błędu jest duży. Już jednorazowe 100 mg kofeiny tuż przed
+        snem może u części dorosłych pogorszyć sen.
+    sources:
+      - { id: exp-drinks-nadeem-2021-energy-drinks, locator: "Abstract, Results" }
+      - { id: exp-drinks-efsa-caffeine-topic, locator: "Conclusions on single doses" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    population: [children]
+    note:
+      en: >-
+        A review of 57 studies links energy drinks in young people with short sleep, low mood and weaker school results; it
+        says longer studies are needed to show cause. Small trials found systolic blood pressure up to about 5 mmHg higher
+        after one energy drink. Lasting effects are unknown.
+      pl: >-
+        Przegląd 57 badań wiąże picie energetyków przez młodych ludzi z krótszym snem, obniżonym nastrojem i słabszymi
+        wynikami w nauce, ale do wykazania przyczyny potrzeba dłuższych badań. W małych próbach po jednej porcji energetyka
+        ciśnienie skurczowe było wyższe o maksymalnie około 5 mmHg. Trwałe skutki nie są znane.
+    sources:
+      - { id: exp-drinks-ajibo-2024-energy-drinks, locator: "Abstract, Results and Conclusions" }
+      - { id: exp-drinks-ahad-2026-caffeine-children, locator: "Abstract, Results and Conclusions" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [pregnancy]
+    note:
+      en: >-
+        In seven cohort studies each extra 100 mg of caffeine a day in pregnancy went with a 12% higher risk of a birth
+        weight below 2,500 g. EFSA raises no concern for the foetus up to 200 mg a day from all sources.
+      pl: >-
+        W siedmiu badaniach kohortowych każde dodatkowe 100 mg kofeiny dziennie w ciąży wiązało się z o 12% wyższym ryzykiem
+        masy urodzeniowej poniżej 2500 g. EFSA nie ma zastrzeżeń co do płodu przy spożyciu do 200 mg dziennie ze wszystkich
+        źródeł.
+    sources:
+      - { id: exp-drinks-soltani-2023-caffeine-birth-weight, locator: "Abstract, Results" }
+      - { id: efsa-caffeine-2015, locator: "Abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA raises no concern for healthy adults up to 200 mg at once and 400 mg a day. For children and teenagers it
+        proposes 3 mg per kg a day, so 150 mg at 50 kg. Rough amounts: espresso 80 mg, filter coffee 90 mg, black tea 50 mg,
+        a 250 ml energy drink 80 mg, a 355 ml cola 40 mg.
+      pl: >-
+        U zdrowych dorosłych EFSA nie ma zastrzeżeń do 200 mg jednorazowo i 400 mg dziennie. Dla dzieci i młodzieży proponuje
+        3 mg na kg masy ciała dziennie, czyli 150 mg przy 50 kg. Orientacyjnie: espresso 80 mg, kawa z ekspresu przelewowego
+        90 mg, czarna herbata 50 mg, energetyk 250 ml 80 mg, cola 355 ml 40 mg.
+    sources:
+      - { id: exp-drinks-efsa-caffeine-topic, locator: "Conclusions; table of caffeine content" }
+      - { id: efsa-caffeine-2015, locator: "Abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Taurine is often blamed for the effects of energy drinks. EFSA found that taurine and glucuronolactone, at the levels
+        usual in these drinks, do not change its view on single caffeine doses up to 200 mg.
+      pl: >-
+        Za działanie energetyków często obwinia się taurynę. Według EFSA tauryna i glukuronolakton w ilościach typowych dla
+        tych napojów nie zmieniają oceny jednorazowych dawek kofeiny do 200 mg.
+    sources: [{ id: efsa-caffeine-2015, locator: "Abstract" }]
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        Drinks with more than 150 mg of caffeine per litre must state "High caffeine content. Not recommended for children or
+        pregnant or breast-feeding women" and the mg per 100 ml. Drinks based on coffee or tea with that word in the name are
+        exempt.
+      pl: >-
+        Napoje zawierające ponad 150 mg kofeiny na litr muszą mieć napis „Wysoka zawartość kofeiny; nie zaleca się stosowania
+        u dzieci, kobiet w ciąży i kobiet karmiących piersią” oraz podaną zawartość w mg na 100 ml. Wyjątek: napoje na bazie
+        kawy lub herbaty z tym słowem w nazwie.
+    since: "2014-12-13"
+    source: reg-1169-2011
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        No sales to under-18s, on school and other education premises, or in vending machines. The ban covers drinks
+        with more than 150 mg of caffeine per litre or with any taurine, not counting what is there naturally. The
+        pack must say „Napój energetyzujący” or „Napój energetyczny”. Selling against the ban: a fine of up to PLN
+        2,000. Re-enacted by a new act from 1 January 2026.
+      pl: >-
+        Zakaz sprzedaży osobom poniżej 18 lat, w szkołach i innych jednostkach oświaty oraz w automatach. Dotyczy
+        napojów zawierających ponad 150 mg kofeiny na litr lub taurynę w dowolnej ilości, nie licząc substancji
+        obecnych naturalnie. Na opakowaniu musi być napis „Napój energetyzujący” lub „Napój energetyczny”. Za sprzedaż
+        wbrew zakazowi grozi grzywna do 2000 zł. Od 1 stycznia 2026 r. zakaz wynika z nowej ustawy.
+    since: "2024-01-01"
+    source: exp-drinks-dzu-2025-1698
+  - jurisdiction: UK
+    status: proposed
+    detail:
+      en: >-
+        England: draft regulations would ban sales to under-16s of drinks with more than 150 mg of caffeine per litre, apart
+        from coffee and tea. Planned start: 6 April 2027, if Parliament approves.
+      pl: >-
+        Anglia: projekt przepisów zakazuje sprzedaży osobom poniżej 16 lat napojów zawierających ponad 150 mg kofeiny na
+        litr, z wyjątkiem kawy i herbaty. Planowany początek: 6 kwietnia 2027 r., jeśli zgodzi się parlament.
+    source: exp-drinks-uk-energy-guidance-2026
+actions:
+  - text:
+      en: >-
+        Add up caffeine from every source. EFSA raises no concern up to 400 mg a day for healthy adults and 200 mg a day in
+        pregnancy.
+      pl: >-
+        Sumuj kofeinę ze wszystkich źródeł. EFSA nie ma zastrzeżeń do 400 mg dziennie u zdrowych dorosłych i 200 mg dziennie
+        w ciąży.
+    source: exp-drinks-efsa-caffeine-topic
+  - text:
+      en: If you sleep badly, leave out caffeine close to bedtime. Even 100 mg can be enough to disturb sleep.
+      pl: Jeśli źle śpisz, zrezygnuj z kofeiny tuż przed snem. Już 100 mg może pogorszyć sen.
+    source: exp-drinks-efsa-caffeine-topic
+  - text:
+      en: Do not make energy drinks a near-daily habit, and do not mix them with alcohol.
+      pl: Nie pij energetyków niemal codziennie i nie łącz ich z alkoholem.
+    source: exp-drinks-nadeem-2021-energy-drinks
+priority:
+  severity: 2
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      Disturbed sleep and restlessness are mild but common and return with every dose; the more serious links in teenagers and
+      in pregnancy are not proven to be causal. The 400 mg line equals four to five cups of filter coffee, which many adults do
+      not reach, but one cup late in the day is common.
+    pl: >-
+      Gorszy sen i niepokój są łagodne, ale częste i wracają po każdej dawce; poważniejsze powiązania u nastolatków i w ciąży
+      nie mają dowiedzionej przyczyny. Granica 400 mg to cztery do pięciu filiżanek kawy przelewowej, do których wielu
+      dorosłych nie dochodzi, ale jedna kawa późnym popołudniem to częsty nawyk.
+ingredients: [caffeine, taurine, guarana]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No 2026 Polish enforcement figures (inspections, fines) were found."
+  - "The Polish definition also requires the drink to fall in PKWiU class 10.89 or division 11 (art. 12o)."
+  - "England: the draft regulations were laid on 16 December 2026; update this rule when Parliament has voted."

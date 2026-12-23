@@ -1,0 +1,151 @@
+id: seed-oils-linoleic-acid
+category: food
+name:
+  en: Seed oils and linoleic acid (omega-6)
+  pl: Oleje z nasion i kwas linolowy (omega-6)
+summary:
+  en: >-
+    Sunflower, corn, soybean and rapeseed oils are major sources of linoleic acid, an omega-6 fat. Trials found little
+    or no difference in deaths or heart disease when people ate more of it, and no rise in markers of inflammation. The
+    benefits are less certain than often claimed, too.
+  pl: >-
+    Oleje słonecznikowy, kukurydziany, sojowy i rzepakowy to ważne źródła kwasu linolowego, tłuszczu omega-6. W
+    badaniach z losowym doborem większe spożycie prawie nie zmieniało liczby zgonów ani chorób serca i nie podnosiło
+    wskaźników stanu zapalnego. Korzyści też są mniej pewne, niż się często twierdzi.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        "Seed oil" is not one thing. In one published table linoleic acid makes up 39–61% of corn oil, 16–25% of
+        rapeseed oil and 3.5–21% of olive oil, and only 4–9% of a high-oleic type of sunflower oil.
+      pl: >-
+        „Olej z nasion” to nie jedna rzecz. Według jednego z zestawień kwas linolowy stanowi 39–61% oleju
+        kukurydzianego, 16–25% rzepakowego i 3,5–21% oliwy, a w wysokooleinowej odmianie oleju słonecznikowego tylko
+        4–9%.
+    sources: [{ id: exp-food-bazina-2025, locator: "Table 1" }]
+  - topic: effect
+    certainty: no
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        More omega-6 did not raise deaths in a Cochrane review of 19 trials: relative risk 1.00 for death and 0.97 for
+        heart and vascular events, low-certainty evidence. In 30 cohorts with 68,659 people, those with more linoleic
+        acid in blood or fat tissue had 22% lower cardiovascular mortality.
+      pl: >-
+        W przeglądzie Cochrane (19 badań) więcej omega-6 nie zwiększało liczby zgonów: ryzyko względne wyniosło 1,00 dla
+        zgonu i 0,97 dla zdarzeń sercowo-naczyniowych, przy małej pewności dowodów. W 30 kohortach (68 659 osób) większa
+        ilość kwasu linolowego we krwi lub tkance tłuszczowej szła w parze z o 22% niższą śmiertelnością
+        sercowo-naczyniową.
+    sources:
+      - { id: exp-food-cochrane-omega6-2018, locator: "Abstract, main results" }
+      - { id: exp-food-marklund-2019, locator: "Abstract, results" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        By Cochrane's low-certainty estimate, about 53 people would have to eat more omega-6 for one to avoid a heart
+        attack. Two old trials point the other way. In Sydney, among 458 men with heart disease, 17.6% died on safflower
+        oil and 11.8% without it; in Minnesota cholesterol fell but deaths did not. WHO still advises mostly unsaturated
+        fats.
+      pl: >-
+        Według szacunku Cochrane, o małej pewności, około 53 osoby musiałyby jeść więcej omega-6, by jedna uniknęła
+        zawału. Dwa dawne badania wypadły inaczej. W Sydney wśród 458 mężczyzn z chorobą serca zmarło 17,6% stosujących
+        olej krokoszowy i 11,8% pozostałych; w Minnesocie spadł cholesterol, ale nie liczba zgonów. WHO nadal zaleca
+        głównie tłuszcze nienasycone.
+    sources:
+      - { id: exp-food-cochrane-omega6-2018, locator: "Abstract, authors' conclusions" }
+      - { id: exp-food-ramsden-2013, locator: "Abstract, results" }
+      - { id: exp-food-ramsden-2016, locator: "Abstract, conclusions" }
+      - { id: exp-food-who-fats-2023, locator: "4th paragraph" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        The popular claim that seed oils cause chronic inflammation lacks support from trials. A review of 15 randomised
+        studies in healthy people found no rise in C-reactive protein, cytokines or similar markers when linoleic acid
+        was added to the diet.
+      pl: >-
+        Popularne twierdzenie, że oleje z nasion wywołują przewlekły stan zapalny, nie ma oparcia w badaniach. Przegląd
+        15 badań z losowym doborem u zdrowych osób nie wykazał wzrostu białka C-reaktywnego, cytokin ani podobnych
+        wskaźników po dodaniu kwasu linolowego do diety.
+    sources: [{ id: exp-food-johnson-2012, locator: "Abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Heat is a separate matter. Oils rich in linoleic acid oxidise faster in deep frying than oils rich in oleic
+        acid, and each round of heating and cooling speeds up the breakdown.
+      pl: >-
+        Osobną sprawą jest temperatura. Oleje bogate w kwas linolowy utleniają się przy głębokim smażeniu szybciej niż
+        oleje bogate w kwas oleinowy, a każde kolejne podgrzanie i ostudzenie przyspiesza rozkład.
+    sources: [{ id: exp-food-bazina-2025, locator: "sections on temperature and on oil composition" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: by-products of refining, not linoleic acid
+      pl: produkty uboczne rafinacji, a nie kwas linolowy
+    detail:
+      en: >-
+        In sunflower, rapeseed, corn, soybean and similar oils: at most 1,250 µg/kg of 3-MCPD with its esters and 1,000
+        µg/kg of glycidyl esters. Virgin olive oil is exempt.
+      pl: >-
+        W oleju słonecznikowym, rzepakowym, kukurydzianym, sojowym i podobnych: najwyżej 1250 µg/kg 3-MCPD z estrami i
+        1000 µg/kg estrów glicydylowych. Nie dotyczy oliwy z pierwszego tłoczenia.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: "The national healthy eating recommendations: use plant fats such as rapeseed oil and olive oil in place of animal fats, in small amounts."
+      pl: "Krajowe zalecenia zdrowego żywienia: zastępować tłuszcze zwierzęce roślinnymi, np. olejem rzepakowym i oliwą, w niewielkiej ilości."
+    since: "2020-10-17"
+    source: exp-food-pacjent-diet
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: "The 2025–2030 guidelines put oils with essential fatty acids first, naming olive oil, and accept butter or beef tallow; saturated fat up to 10% of energy."
+      pl: "Wytyczne na lata 2025–2030 stawiają na pierwszym miejscu oleje z niezbędnymi kwasami tłuszczowymi, np. oliwę, i dopuszczają masło lub łój wołowy; tłuszcze nasycone do 10% energii."
+    since: "2026-01"
+    source: exp-food-dga-2025-2030
+actions:
+  - text:
+      en: >-
+        Do not heat the same frying oil again and again: each round of heating and cooling breaks it down further.
+      pl: >-
+        Nie podgrzewaj wielokrotnie tego samego oleju do smażenia: każde kolejne grzanie i stygnięcie dalej go
+        rozkłada.
+    source: exp-food-bazina-2025
+  - text:
+      en: Boil, steam, stew or bake more often than you deep-fry.
+      pl: Częściej gotuj, duś i piecz, a rzadziej smaż.
+    source: exp-food-pacjent-diet
+priority:
+  severity: 1
+  exposure: 5
+  ease: 3
+  basis:
+    en: >-
+      Trials show little or no difference in deaths and no rise in inflammation, so the popular worry is not borne out.
+      The oils are in everyday food; the point worth attention is reusing frying oil.
+    pl: >-
+      Badania nie pokazują istotnej różnicy w liczbie zgonów ani wzrostu stanu zapalnego, więc popularne obawy się nie
+      potwierdzają. Oleje te są w codziennej żywności; uwagi wymaga raczej ponowne używanie oleju do smażenia.
+ingredients: [sunflower-oil, rapeseed-oil, corn-oil, soybean-oil]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Cochrane review also gives relative risk 1.36 for stroke with a very wide interval (0.45 to 4.11, very low certainty)."
+  - "The 4–9% linoleic acid figure for sunflower oil in the cited table matches a high-oleic type (80–87% oleic acid); ordinary sunflower oil was not verified."

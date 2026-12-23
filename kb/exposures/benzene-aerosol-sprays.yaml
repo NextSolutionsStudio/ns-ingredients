@@ -1,0 +1,135 @@
+id: benzene-aerosol-sprays
+category: personal_care
+name:
+  en: "Benzene traces in sunscreens and dry shampoos"
+  pl: "Ślady benzenu w kosmetykach przeciwsłonecznych i suchych szamponach"
+summary:
+  en: >-
+    Benzene is not an ingredient but has turned up as a contaminant in some sunscreens and dry shampoos in the US,
+    often from the spray gas. It causes leukaemia, though at the levels found any added risk is a calculation, not
+    something observed. Recalls followed from 2021. It is no reason to stop protecting skin from the sun.
+  pl: >-
+    Benzen nie jest składnikiem, ale w USA wykryto go jako zanieczyszczenie w części kosmetyków przeciwsłonecznych i
+    suchych szamponów, często z gazu w aerozolu. Wywołuje białaczkę, jednak przy wykrytych poziomach dodatkowe ryzyko
+    to wynik obliczeń, a nie obserwacji. Od 2021 r. wycofywano produkty. To nie powód, by rezygnować z ochrony przed
+    słońcem.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Benzene can come in with raw materials made from hydrocarbons: the propellant isobutane in sprays and
+        carbomers used as thickeners. In a 2022 US recall of dry shampoos the maker traced it to the propellant.
+      pl: >-
+        Benzen może trafić do produktu z surowcami otrzymywanymi z węglowodorów: z izobutanem, czyli gazem pędnym w
+        aerozolach, i z karbomerami, czyli zagęstnikami. Przy wycofaniu suchych szamponów w USA w 2022 r. producent
+        wskazał jako źródło gaz pędny.
+    sources:
+      - { id: exp-body-water-fda-benzene, locator: "introduction" }
+      - { id: exp-body-water-fda-unilever-2022, locator: "Company Announcement" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        Benzene is a known cause of leukaemia. For the traces in cosmetics the risk has only been calculated: in a
+        study of 50 US sunscreens, 38% exceeded a strict benchmark for adults: one extra cancer per million people
+        over a lifetime. The makers of recalled sprays expected no health effects at the levels found.
+      pl: >-
+        Benzen to znana przyczyna białaczki. W przypadku śladów w kosmetykach ryzyko jedynie obliczono: w badaniu 50
+        amerykańskich produktów przeciwsłonecznych 38% przekraczało surowy próg dla dorosłych: jeden dodatkowy
+        nowotwór na milion osób w ciągu życia. Producenci wycofanych aerozoli nie spodziewali się skutków zdrowotnych
+        przy wykrytych poziomach.
+    sources:
+      - { id: exp-body-water-fda-benzene, locator: "introduction" }
+      - { id: exp-body-water-pal-2023, locator: "abstract" }
+      - { id: exp-body-water-fda-unilever-2022, locator: "Company Announcement" }
+      - { id: exp-body-water-fda-jnj-2021, locator: "Company Announcement" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In 2021 a private US laboratory tested 294 batches of sunscreen and after-sun care. Most had no detectable
+        benzene, 14 had 2.78 to 6.26 ppm and others had less. It was found in sprays, gels and lotions alike.
+      pl: >-
+        W 2021 r. prywatne laboratorium w USA zbadało 294 partie kosmetyków przeciwsłonecznych i po opalaniu. W
+        większości nie wykryto benzenu, w 14 było go 2,78–6,26 ppm, a w innych mniej. Znajdowano go w aerozolach,
+        żelach i balsamach.
+    sources:
+      - { id: exp-body-water-valisure-2021, locator: "test results" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        This is not a reason to give up sunscreen. UV is the main cause of skin cancer, and sunscreen remains part of
+        the advice for skin you cannot cover.
+      pl: >-
+        To nie powód, by zrezygnować z kremu z filtrem. Główną przyczyną raka skóry jest UV, a krem nadal zaleca się
+        na skórę, której nie da się zakryć.
+    sources:
+      - { id: exp-body-water-who-uv, locator: "Key facts; Protective measures" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "benzene as an ingredient"
+      pl: "benzen jako składnik"
+    detail:
+      en: >-
+        Benzene is prohibited in cosmetics. A small trace is tolerated only if it cannot be avoided in good
+        manufacturing and the product still meets the general safety requirement.
+      pl: >-
+        Benzen jest w kosmetykach zakazany. Niewielki ślad jest tolerowany tylko wtedy, gdy nie da się go uniknąć w
+        dobrej praktyce produkcyjnej, a produkt nadal spełnia ogólny wymóg bezpieczeństwa.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: US
+    status: advice
+    scope:
+      en: "medicines, which there include sunscreens"
+      pl: "leki, do których zalicza się tam produkty przeciwsłoneczne"
+    detail:
+      en: >-
+        FDA guidance: makers should not use benzene. Where it cannot be avoided, 2 ppm is the ceiling, or 20 µg a day
+        for a product used at 10 g a day, and FDA has used that level to seek recalls.
+      pl: >-
+        Wytyczne FDA: producenci nie powinni używać benzenu. Jeśli nie da się go uniknąć, górna granica to 2 ppm,
+        czyli 20 µg dziennie przy zużyciu 10 g produktu; przy tym poziomie FDA występowała o wycofanie partii.
+    source: exp-body-water-fda-benzene
+actions:
+  - text:
+      en: >-
+        Do not use sunscreen that has been recalled.
+      pl: >-
+        Nie używaj wycofanych kosmetyków przeciwsłonecznych.
+    source: exp-body-water-fda-sunscreen
+  - text:
+      en: >-
+        Never spray sunscreen straight onto your face.
+      pl: >-
+        Nie rozpylaj kosmetyku przeciwsłonecznego bezpośrednio na twarz.
+    source: exp-body-water-fda-sunscreen
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      Leukaemia is serious, but the amounts found imply a very small calculated risk and no cases have been tied to
+      cosmetics here. Only some batches were affected, and the findings come from the US.
+    pl: >-
+      Białaczka jest poważna, ale wykryte ilości oznaczają bardzo małe, obliczone ryzyko, a w przytoczonych źródłach
+      nie ma przypadków powiązanych z kosmetykami. Problem dotyczył tylko części partii, a wyniki pochodzą z USA.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity 2 is a compromise: the disease is severe, but at the levels found the calculated risk is far below that of a step 3 entry."
+  - "The EU alert system was not searched for recalls of cosmetics over benzene."
+  - "Advice to prefer lotions over sprays is left out: the 2021 tests found benzene in lotions and gels too."

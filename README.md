@@ -14,6 +14,9 @@ It is built for the questions most ingredient apps can't answer:
 - **Allergens, including hidden ones.** "lecytyny (z soi)", "koncentrat białek serwatkowych (z MLEKA)" and
   precautionary "może zawierać…" clauses are read in Polish, English and German.
 
+It also has a separate layer of **everyday exposures** (carbon monoxide, smog, fabric finishes, drink additives,
+cosmetics and more), ordered by how severe, how common and how well proven they are: `GET /v1/exposures`.
+
 > **Status: v0.1, pre-release.** Every curated entry is `review_status: draft`. Most were drafted with AI
 > assistance from sources that were opened and cited, and none has had specialist review yet. Responses say
 > so (`ai_generated_content: true`). Informational only, not medical advice.

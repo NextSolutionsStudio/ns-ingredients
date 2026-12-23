@@ -1,0 +1,138 @@
+id: inorganic-arsenic-rice
+category: food
+name:
+  en: Inorganic arsenic in rice, rice cakes and rice drinks
+  pl: Arsen nieorganiczny w ryżu, waflach i napojach ryżowych
+summary:
+  en: >-
+    Arsenic occurs naturally in soil and water, and rice takes up more of it than other cereals. Years of intake raise
+    the risk of skin, bladder and lung cancer. EFSA sees a health concern at current EU intakes. It matters most for
+    small children and for people who eat rice every day.
+  pl: >-
+    Arsen występuje naturalnie w glebie i wodzie, a ryż pobiera go więcej niż inne zboża. Wieloletnie spożywanie
+    zwiększa ryzyko raka skóry, pęcherza moczowego i płuca. EFSA uważa, że obecne spożycie w UE budzi obawy zdrowotne.
+    Największe znaczenie ma to dla małych dzieci i osób jedzących ryż codziennie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        How much arsenic rice absorbs depends on the variety and the way it is grown, and more of it is in the inorganic
+        form, the one linked to cancer. Across Europe rice, rice products, other grain products and drinking water add
+        the most to intake.
+      pl: >-
+        Ilość arsenu pobierana przez ryż zależy od odmiany i sposobu uprawy, a większa jego część ma postać
+        nieorganiczną, właśnie tę wiązaną z rakiem. W Europie najwięcej do spożycia wnoszą ryż i produkty ryżowe, inne
+        produkty zbożowe oraz woda pitna.
+    sources:
+      - { id: exp-food-uk-arsenic-rice, locator: "main text" }
+      - { id: exp-food-efsa-arsenic-2024, locator: "Summary, dietary exposure" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        EFSA (2024) judged the human evidence sufficient and causal for cancers of the skin, bladder and lung at low to
+        moderate long-term exposure. Most of that evidence comes from drinking water and biomarkers, not from rice
+        itself.
+      pl: >-
+        EFSA (2024) uznała dowody u ludzi za wystarczające, by potwierdzić związek przyczynowy z rakiem skóry, pęcherza
+        moczowego i płuca przy małym i umiarkowanym wieloletnim narażeniu. Większość dowodów dotyczy wody pitnej i
+        biomarkerów, a nie samego ryżu.
+    sources: [{ id: exp-food-efsa-arsenic-2024, locator: "Summary, observations in humans" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        EFSA's margin of exposure for adults is 2 to 0.4 at average intake and 0.9 to 0.2 at high intake; 1 marks the
+        intake tied to 5% more skin cancer than usual. In absolute terms, a US estimate from 2016 gives 39 extra lung
+        and bladder cancers per million people from a lifetime of eating rice, next to 90,000 from all causes.
+      pl: >-
+        Margines narażenia dorosłych według EFSA to od 2 do 0,4 przy średnim spożyciu i od 0,9 do 0,2 przy dużym; 1
+        oznacza spożycie wiązane ze wzrostem zachorowań na raka skóry o 5%. W liczbach bezwzględnych amerykański
+        szacunek z 2016 r. mówi o 39 dodatkowych przypadkach raka płuca i pęcherza na milion osób jedzących ryż przez
+        całe życie, przy 90 000 ze wszystkich przyczyn.
+    sources: [{ id: exp-food-efsa-arsenic-2024, locator: "Abstract; Summary; section on previous risk assessments (US FDA 2016)" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Cooking changes the amount. Boiling rice in 6–10 parts of water and draining it removes 40–60% of the inorganic
+        arsenic. In one laboratory study parboiling, discarding the water and finishing in fresh water removed 54% from
+        brown and 73% from white rice.
+      pl: >-
+        Sposób gotowania zmienia zawartość. Gotowanie ryżu w 6–10 częściach wody i odcedzenie usuwa 40–60% arsenu
+        nieorganicznego. W badaniu laboratoryjnym obgotowanie, wylanie wody i dogotowanie w świeżej usunęło 54% z ryżu
+        brązowego i 73% z białego.
+    sources:
+      - { id: exp-food-fda-arsenic-rice, locator: "Rice" }
+      - { id: exp-food-menon-2021, locator: "Abstract" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Rinsing raw rice is not enough: US FDA research found a minimal effect on arsenic. Draining cooking water has a
+        price as well. In enriched white rice it also removes half or more of the added iron and B vitamins.
+      pl: >-
+        Samo płukanie surowego ryżu nie wystarcza: w badaniach FDA prawie nie zmieniało ilości arsenu. Odcedzanie wody
+        też ma swoją cenę. Ze wzbogacanego białego ryżu usuwa co najmniej połowę dodanego żelaza i witamin z grupy B.
+    sources: [{ id: exp-food-fda-arsenic-rice, locator: "Rice" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Maximum levels of inorganic arsenic in mg/kg: white rice 0.15, parboiled and brown rice 0.25, rice flour 0.25,
+        rice cakes, wafers, crackers and flakes 0.30, rice for baby food 0.10, rice drinks 0.030.
+      pl: >-
+        Najwyższe dopuszczalne poziomy arsenu nieorganicznego w mg/kg: ryż biały 0,15, parzony i brązowy 0,25, mąka
+        ryżowa 0,25, wafle, krakersy i płatki ryżowe 0,30, ryż do żywności dla niemowląt 0,10, napoje ryżowe 0,030.
+    source: exp-food-reg-2023-915
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: "Children under 5 should not be given rice drinks in place of breast milk, infant formula or cow's milk."
+      pl: "Dzieciom poniżej 5 lat nie należy podawać napojów ryżowych zamiast mleka matki, mleka modyfikowanego ani krowiego."
+    source: exp-food-uk-arsenic-rice
+actions:
+  - text:
+      en: Boil rice in 6–10 parts of water, like pasta, and pour the water off.
+      pl: Gotuj ryż jak makaron, w 6–10 częściach wody, i odcedzaj.
+    source: exp-food-fda-arsenic-rice
+  - text:
+      en: Vary the grains, for small children too. Oats and barley can take turns with rice.
+      pl: Zmieniaj zboża, także u małych dzieci. Owies i jęczmień mogą zastępować ryż.
+    source: exp-food-fda-arsenic-rice
+  - text:
+      en: Do not replace milk with a rice drink for a child under 5.
+      pl: Nie zastępuj mleka napojem ryżowym u dziecka poniżej 5 lat.
+    source: exp-food-uk-arsenic-rice
+priority:
+  severity: 3
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      The link with cancer is well established, but the absolute risk from rice is small. Other grains and water add to
+      intake, so nearly everyone is exposed a little; draining rice and varying grains lower it.
+    pl: >-
+      Związek z rakiem jest dobrze potwierdzony, ale bezwzględne ryzyko z ryżu jest małe. Spożycie zwiększają też inne
+      zboża i woda, więc w niewielkim stopniu narażony jest prawie każdy; odcedzanie i zmienianie zbóż je obniża.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The US figure of 39 per million is quoted by EFSA; the FDA assessment itself was not opened."
+  - "The UK page writes 'rice milk'; 'rice drink' is used here."
+  - "No Polish advice on rice and arsenic was found in this pass."

@@ -1,0 +1,107 @@
+id: illegal-dyes-sudan-rhodamine
+category: food_colours
+name:
+  en: Illegal industrial dyes in spices and palm oil (Sudan dyes, Rhodamine B)
+  pl: Nielegalne barwniki przemysłowe w przyprawach i oleju palmowym (barwniki Sudan, rodamina B)
+summary:
+  en: >-
+    Industrial dyes that are not allowed in food but keep turning up in some imported chilli, curry powder and palm oil.
+    EFSA says most of them are, or may be, able to damage DNA and cause cancer. The evidence is thin and comes from
+    animals and cells. The risk from an occasional small amount is probably very low.
+  pl: >-
+    Barwniki przemysłowe niedozwolone w żywności, które wciąż trafiają do części importowanego chili, curry i oleju
+    palmowego. Według EFSA większość z nich uszkadza lub może uszkadzać DNA i wywoływać raka. Dowody są skąpe i pochodzą
+    z badań na zwierzętach i komórkach. Ryzyko po sporadycznym zjedzeniu małej ilości jest prawdopodobnie bardzo niskie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Sudan I to IV are synthetic azo dyes that do not occur naturally in food. EU control reports list them in curry
+        powder from Türkiye (2024), palm oil from Côte d'Ivoire (2025, 2026) and ground chilli from Lebanon (2026), and
+        Rhodamine B in chilli powder from Bangladesh (2024).
+      pl: >-
+        Sudan I–IV to syntetyczne barwniki azowe, które nie występują naturalnie w żywności. Unijne raporty z kontroli
+        wymieniają je w curry z Turcji (2024), oleju palmowym z Wybrzeża Kości Słoniowej (2025, 2026) i mielonym chili
+        z Libanu (2026), a rodaminę B w chili w proszku z Bangladeszu (2024).
+    sources:
+      - { id: exp-colours-bfr-sudan-2003, locator: "introduction" }
+      - { id: exp-colours-acn-2024-08, locator: "herbs and spices" }
+      - { id: exp-colours-acn-2024-12, locator: "herbs and spices" }
+      - { id: exp-colours-acn-2025-02, locator: "fats and oils" }
+      - { id: exp-colours-acn-2026-04, locator: "fats and oils; herbs and spices" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        EFSA (2005): Sudan I to IV, Para Red and Rhodamine B are, or may be, both DNA-damaging and carcinogenic; for
+        Orange II only DNA damage is suspected. The data were too poor for a full risk assessment. In a two-year study
+        Sudan I caused liver tumours in rats but not in mice.
+      pl: >-
+        EFSA (2005): Sudan I–IV, Para Red i rodamina B uszkadzają lub mogą uszkadzać DNA i wywoływać raka; w przypadku
+        oranżu II podejrzewa się tylko uszkodzenia DNA. Dane były zbyt słabe na pełną ocenę ryzyka. W dwuletnim badaniu
+        Sudan I wywoływał guzy wątroby u szczurów, ale nie u myszy.
+    sources:
+      - { id: exp-colours-efsa-illegal-dyes-2005 }
+      - { id: exp-colours-ntp-tr226, locator: "abstract" }
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Germany's BfR (2003) could name no level without an effect, but called the cancer risk from an occasional few
+        milligrams probably very low; it rises with frequent use. Chilli powders then held 2.8 to 3,500 mg/kg. A 2026
+        finding in ground chilli was 0.08 mg/kg.
+      pl: >-
+        Niemiecki BfR (2003) nie potrafił wskazać poziomu bez efektu, ale ryzyko raka po sporadycznym zjedzeniu kilku
+        miligramów uznał za prawdopodobnie bardzo niskie; rośnie ono przy częstym spożyciu. Chili w proszku zawierało
+        wtedy od 2,8 do 3500 mg/kg. W 2026 r. w mielonym chili wykryto 0,08 mg/kg.
+    sources:
+      - { id: exp-colours-bfr-sudan-2003, locator: "introduction" }
+      - { id: exp-colours-acn-2026-04, locator: "herbs and spices" }
+rules:
+  - jurisdiction: EU
+    status: not_authorised
+    detail:
+      en: >-
+        Only additives on the EU list may be used in food, and none of these dyes is on it. Food that contains them may
+        not be sold.
+      pl: >-
+        W żywności wolno używać tylko dodatków z unijnego wykazu, a żadnego z tych barwników w nim nie ma. Żywności,
+        która je zawiera, nie wolno sprzedawać.
+    source: reg-1333-2008
+  - jurisdiction: EU
+    status: restricted
+    scope: { en: palm oil from Côte d'Ivoire and Ghana, pl: olej palmowy z Wybrzeża Kości Słoniowej i Ghany }
+    detail:
+      en: >-
+        Extra border checks for Sudan dyes: 30% of consignments from Côte d'Ivoire and 50% from Ghana are inspected and
+        sampled.
+      pl: >-
+        Dodatkowe kontrole graniczne pod kątem barwników Sudan: sprawdza się 30% przesyłek z Wybrzeża Kości Słoniowej
+        i 50% z Ghany.
+    source: exp-colours-reg-2019-1793
+priority:
+  severity: 3
+  exposure: 1
+  ease: 3
+  basis:
+    en: >-
+      Cancer is the concern, but the evidence is from animals and cells, and the levels reported lately are low. The
+      findings are single batches of a few imported foods.
+    pl: >-
+      Obawa dotyczy raka, ale dowody pochodzą z badań na zwierzętach i komórkach, a ostatnio wykrywane ilości są małe.
+      Wykrycia to pojedyncze partie kilku importowanych produktów.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No actions: no official buying advice for consumers was found that could be opened. Polish sanitary inspectorate pages answered automated requests with a placeholder page."
+  - "The control reports list suspicions, not prevalence. How many spices on the Polish market are affected is not known."
+  - "In its 2005 decision on chilli and palm oil the Commission noted that IARC had placed Sudan I to IV in its category 3. The IARC pages themselves did not show these entries, so this is not claimed."

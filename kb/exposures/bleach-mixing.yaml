@@ -1,0 +1,113 @@
+id: bleach-mixing
+category: home
+name:
+  en: Mixing chlorine bleach with other cleaners
+  pl: Mieszanie wybielacza chlorowego z innymi środkami czystości
+summary:
+  en: >-
+    Chlorine bleach mixed with an acid, such as a toilet cleaner or vinegar, gives off chlorine gas; mixed with ammonia it
+    gives off chloramine. Both quickly irritate the eyes and airways. A high dose of chlorine can cause fluid in the
+    lungs, above all in a closed room.
+  pl: >-
+    Wybielacz chlorowy zmieszany z kwasem, na przykład środkiem do WC lub octem, uwalnia chlor, a z amoniakiem chloraminę. Oba
+    gazy szybko drażnią oczy i drogi oddechowe. Duża dawka chloru może wywołać obrzęk płuc, zwłaszcza w zamkniętym
+    pomieszczeniu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Acids are found in toilet bowl cleaners, some drain openers and vinegar; ammonia in some floor, glass and jewellery
+        cleaners. The UK health agency notes accidental chlorine exposures at home every year from mixing cleaning products.
+      pl: >-
+        Kwasy są w środkach do muszli klozetowych, niektórych udrażniaczach rur i w occie, a amoniak w części środków do podłóg,
+        szyb i biżuterii. Brytyjska agencja zdrowia odnotowuje co roku przypadkowe narażenia na chlor w domu po zmieszaniu
+        środków czystości.
+    sources:
+      - { id: exp-chop-household-cleaners }
+      - { id: exp-ukhsa-chlorine, locator: "Sources and route of human exposure" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Chlorine burns the eyes and throat, then causes coughing, wheezing and shortness of breath. After a high dose, fluid in
+        the lungs can appear up to 36 hours later. Some evidence suggests that a small proportion of people are left with
+        irritant-induced asthma. Chloramine symptoms can last up to 24 hours.
+      pl: >-
+        Chlor piecze w oczy i gardło, a potem wywołuje kaszel, świszczący oddech i duszność. Po dużej dawce obrzęk płuc może
+        się pojawić nawet po 36 godzinach. Są przesłanki, że u niewielkiej części osób pozostaje potem astma
+        wywołana czynnikiem drażniącym. Objawy po chloraminie mogą trwać do 24 godzin.
+    sources:
+      - { id: exp-ukhsa-chlorine, locator: "Health effects of acute or single exposure" }
+      - { id: exp-chop-household-cleaners }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Approximate air levels of chlorine: 1-3 ppm mildly irritates the mucous membranes, 30 ppm brings immediate chest pain,
+        vomiting and coughing, and about 430 ppm kills within 30 minutes. The serious cases usually happen in closed, badly
+        aired rooms.
+      pl: >-
+        Przybliżone stężenia chloru w powietrzu: 1–3 ppm lekko drażni błony śluzowe, 30 ppm natychmiast wywołuje ból w klatce
+        piersiowej, wymioty i kaszel, a około 430 ppm zabija w ciągu 30 minut. Do poważnych przypadków dochodzi zwykle
+        w zamkniętych, źle wietrzonych pomieszczeniach.
+    sources:
+      - { id: exp-ukhsa-chlorine, locator: "Table 1" }
+      - { id: exp-chop-household-cleaners }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Vinegar is not a harmless booster for bleach. It is an acid, and bleach mixed with an acid releases chlorine
+        gas, just as with a toilet cleaner.
+      pl: >-
+        Ocet nie jest niewinnym dodatkiem do wybielacza. To kwas, a wybielacz zmieszany z kwasem uwalnia chlor, tak
+        samo jak z płynem do toalet.
+    sources: [{ id: exp-chop-household-cleaners }]
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        Products for the public with more than 1% active chlorine must carry the text "Warning! Do not use together with other
+        products. May release dangerous gases (chlorine)."
+      pl: >-
+        Produkty dla konsumentów zawierające ponad 1% aktywnego chloru muszą mieć napis „Uwaga! Nie stosować razem z innymi
+        produktami. Może wydzielać niebezpieczne gazy (chlor)”.
+    source: exp-air-home-clp-annex-ii
+actions:
+  - text:
+      en: 'Do not use a product with this warning (EUH206: "Do not use together with other products") with any other cleaner.'
+      pl: 'Środka z ostrzeżeniem EUH206 („Nie stosować razem z innymi produktami”) nie łącz z żadnym innym preparatem.'
+    source: exp-ec-hazard-statements-pl
+  - text:
+      en: Open the windows while cleaning, and stop for a break as soon as you feel unwell.
+      pl: Podczas sprzątania otwórz okna, a gdy tylko poczujesz się źle, przerwij i odpocznij.
+    source: exp-chop-household-cleaners
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      Most episodes mean hours of irritation, but a high dose in a closed room can injure the lungs. It happens only when
+      products are mixed, and one habit prevents it.
+    pl: >-
+      Zwykle kończy się na kilku godzinach podrażnienia, ale duża dawka w zamkniętym pomieszczeniu może uszkodzić płuca.
+      Dochodzi do tego tylko po zmieszaniu środków, a zapobiega temu jeden nawyk.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EUR-Lex did not serve the text of Regulation 1272/2008 on the access date; the rule was read in the UK copy of the EU text, and the Polish wording in the European Commission's list of hazard statements."
+  - "No measured chlorine levels from mixing products at home and no Polish case counts were found."
+  - "Severity 3 weighs the usual short irritation against rare lung injury; by the worst case alone it would be higher."

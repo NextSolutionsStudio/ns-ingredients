@@ -1,0 +1,164 @@
+id: winter-smog-pm25-bap
+category: air
+name:
+  en: "Winter smog: fine particles and benzo[a]pyrene from coal and wood heating"
+  pl: "Zimowy smog: pył drobny i benzo[a]piren z ogrzewania węglem i drewnem"
+summary:
+  en: >-
+    Fine particles (PM2.5) and benzo[a]pyrene in outdoor air come, in Poland, mostly from solid fuel burned in home
+    stoves. Years of breathing them raise the risk of heart disease, stroke, lung disease and lung cancer. A 2025 EEA
+    estimate put the toll of PM2.5 in Poland at about 25,000 deaths in 2023; the method in use since November 2026
+    gives higher numbers.
+  pl: >-
+    Pył drobny (PM2,5) i benzo[a]piren w powietrzu pochodzą w Polsce głównie ze spalania paliw stałych w domowych
+    piecach. Wieloletnie wdychanie zwiększa ryzyko chorób serca, udaru, chorób płuc i raka płuca. Według szacunku EEA
+    z 2025 r. PM2,5 odpowiadał za około 25 tys. zgonów w Polsce w 2023 r.; metoda stosowana od listopada 2026 r. daje
+    wyższe liczby.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The main source of particle pollution in Poland is solid fuel burned in household stoves, mostly for heating;
+        transport comes second. Burning wet wood gives off especially large amounts of benzo[a]pyrene and of the smallest
+        particles.
+      pl: >-
+        Głównym źródłem zanieczyszczenia pyłem w Polsce jest spalanie paliw stałych w domowych piecach, przede wszystkim
+        na potrzeby ogrzewania. Na drugim miejscu jest transport. Szczególnie dużo benzo[a]pirenu i najdrobniejszego pyłu
+        powstaje przy paleniu mokrym drewnem.
+    sources:
+      - { id: exp-eea-poland-air-2025, locator: "Assessment" }
+      - { id: exp-wroclaw-antismog-2018, locator: "wilgotne drewno" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general, children, older_people, pregnancy]
+    note:
+      en: >-
+        IARC lists outdoor air pollution and particulate matter as causes of lung cancer (Group 1), with risk rising with
+        exposure. Of the deaths WHO attributes to outdoor air, 68% are from heart disease and stroke, 14% from COPD, 14%
+        from lower respiratory infections and 4% from lung cancer. Ill or older people, pregnant women and small children
+        are the most sensitive.
+      pl: >-
+        IARC uznaje zanieczyszczenie powietrza i pył zawieszony za przyczynę raka płuca (grupa 1), a ryzyko rośnie wraz
+        z narażeniem. Wśród zgonów przypisywanych przez WHO powietrzu zewnętrznemu 68% to choroba niedokrwienna serca
+        i udar, 14% POChP, 14% zakażenia dolnych dróg oddechowych, a 4% rak płuca. Najbardziej wrażliwi są chorzy, osoby
+        starsze, kobiety w ciąży i małe dzieci.
+    sources:
+      - { id: exp-iarc-pr221-2013, locator: "p. 1" }
+      - { id: exp-who-ambient-air, locator: "Overview" }
+      - { id: exp-gios-index-health, locator: "index categories" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Poland's yearly average PM2.5 fell from 33 µg/m³ in 2010 to 14.5 µg/m³ in 2023; the WHO guideline is 5 µg/m³. In
+        2024 the benzo[a]pyrene target of 1 ng/m³ was exceeded in 21 of 46 Polish zones, with yearly station averages of
+        up to 7.3 ng/m³.
+      pl: >-
+        Średnie roczne stężenie PM2,5 w Polsce spadło z 33 µg/m³ w 2010 r. do 14,5 µg/m³ w 2023 r.; zalecenie WHO to
+        5 µg/m³. W 2024 r. poziom docelowy benzo[a]pirenu (1 ng/m³) przekroczono w 21 z 46 stref w kraju, a średnie
+        roczne na stacjach sięgały 7,3 ng/m³.
+    sources:
+      - { id: exp-eea-poland-air-2025, locator: "Assessment" }
+      - { id: exp-eea-pm25-deaths-2026, locator: "Background" }
+      - { id: exp-gios-zones-2024, locator: "Tables B.12 and D.5" }
+      - { id: exp-dir-2024-2881, locator: "Annex I, Section 1, Table 3" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The death figures are not counted cases but model estimates with a range. The 2025 edition gave 25,268 (95% CI
+        19,302–28,170) for Poland in 2023. In November 2026 the EEA changed its method, which raised the numbers for
+        every year, so that figure is superseded and editions should not be compared.
+      pl: >-
+        Liczby zgonów to nie policzone przypadki, lecz szacunki z modelu, podawane z przedziałem. Wydanie z 2025 r.
+        wskazywało dla Polski 25 268 zgonów w 2023 r. (95% CI 19 302–28 170). W listopadzie 2026 r. EEA zmieniła
+        metodę, co podniosło liczby dla każdego roku, więc ta wartość jest już nieaktualna, a wydań nie należy
+        porównywać.
+    sources:
+      - { id: exp-eea-country-facts-2025, locator: "Poland" }
+      - { id: exp-eea-poland-air-2025 }
+      - { id: exp-eea-pm25-deaths-2026, locator: "Change in methodology" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        The yearly PM2.5 limit drops to 10 µg/m³ (25 µg/m³ before that) and 1 ng/m³ of benzo[a]pyrene turns from a target
+        into a binding limit. Member states may postpone the deadline for particular zones.
+      pl: >-
+        Roczny limit PM2,5 spada do 10 µg/m³ (wcześniej 25 µg/m³), a 1 ng/m³ benzo[a]pirenu z poziomu docelowego staje się
+        wiążącym limitem. Państwa mogą odroczyć termin dla wybranych stref.
+    since: "2030-01-01"
+    source: exp-dir-2024-2881
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        Voivodeship assemblies may restrict or ban fuels and heating installations. By October 2022, 14 of 16 had passed
+        such anti-smog resolutions; warmińsko-mazurskie and podlaskie had not.
+      pl: >-
+        Sejmiki województw mogą ograniczać lub zakazywać używania określonych paliw i instalacji grzewczych. Do października
+        2022 r. uchwały antysmogowe przyjęło 14 z 16 województw; nie miały ich warmińsko-mazurskie i podlaskie.
+    source: exp-mkis-antismog
+  - jurisdiction: PL
+    status: banned
+    scope:
+      en: in Wrocław
+      pl: we Wrocławiu
+    detail:
+      en: >-
+        Boilers and stoves below class 3 may no longer be used; classes 3, 4 and 5 are allowed until 30 June 2028. The fine
+        is up to PLN 500 on the spot and up to PLN 5,000 in court.
+      pl: >-
+        Nie wolno używać pieców pozaklasowych ani klas niższych niż 3; klasy 3, 4 i 5 są dopuszczone do 30 czerwca 2028 r.
+        Grozi mandat do 500 zł, a przed sądem grzywna do 5000 zł.
+    since: "2024-07-01"
+    source: exp-wroclaw-boilers-2024
+actions:
+  - text:
+      en: >-
+        Check the Polish air quality index before going out. When it reads "zły" (bad) or worse, keep physical effort
+        outdoors to a minimum.
+      pl: >-
+        Przed wyjściem sprawdź Polski indeks jakości powietrza. Gdy wskazuje „zły” lub „bardzo zły”, ogranicz do minimum
+        wysiłek fizyczny na zewnątrz.
+    source: exp-gios-index-health
+  - text:
+      en: >-
+        Indoors, use an air cleaner with a particle (HEPA) filter sized for the room. Avoid devices that produce ozone.
+      pl: >-
+        W domu używaj oczyszczacza z filtrem cząstek (HEPA) dobranym do wielkości pokoju. Unikaj urządzeń wytwarzających
+        ozon.
+    source: exp-epa-air-cleaners
+  - text:
+      en: If you burn wood, burn only dry wood (at most 20% moisture), best seasoned for at least two years.
+      pl: Jeśli palisz drewnem, używaj tylko suchego (wilgotność do 20%), najlepiej sezonowanego co najmniej dwa lata.
+    source: exp-wroclaw-antismog-2018
+priority:
+  severity: 4
+  exposure: 5
+  ease: 2
+  basis:
+    en: >-
+      It causes heart and lung disease and lung cancer, and Poland's average is still almost three times the WHO guideline.
+      Everyone breathes it in the heating season, and one person can only lower the dose.
+    pl: >-
+      Powoduje choroby serca i płuc oraz raka płuca, a średnia w Polsce wciąż jest prawie trzykrotnie wyższa od zalecenia
+      WHO. W sezonie grzewczym oddycha nim każdy, a pojedyncza osoba może tylko zmniejszyć dawkę.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The number of zones above the benzo[a]pyrene target was counted from class C entries in GIOŚ table B.12."
+  - "No trial showing that air cleaners prevent deaths was found; the EPA describes the measured health gains as small."
+  - "Whether Poland transposed Directive (EU) 2024/2881 by 11 December 2026 was not checked."
+  - "The ministry's list of anti-smog resolutions describes the state of October 2022."

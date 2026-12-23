@@ -1,0 +1,141 @@
+id: polyester-antimony-catalyst
+category: clothing
+name:
+  en: Polyester and its antimony residue
+  pl: Poliester i pozostałość antymonu
+summary:
+  en: >-
+    The most common clothing fibre, made from oil and gas with an antimony catalyst that stays in the fibre in small
+    amounts. Sweat releases a little of it. Germany's risk assessment institute puts the dose from wearing polyester
+    at about 1% of the tolerable intake and sees no health risk.
+  pl: >-
+    Najpopularniejsze włókno odzieżowe, wytwarzane z ropy i gazu z użyciem katalizatora antymonowego, którego
+    niewielka ilość zostaje we włóknie. Pot uwalnia jej trochę. Niemiecki instytut oceny ryzyka szacuje dawkę z
+    noszenia poliestru na około 1% tolerowanego pobrania i nie widzi ryzyka dla zdrowia.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Polyester (PET) is made from ethylene glycol and terephthalic acid or its methyl ester, all from oil and gas.
+        The usual catalyst is antimony trioxide at 150–300 ppm; titanium does the same job at 10–30 ppm and leaves no
+        antimony. Polyester was 59% of all fibre made in 2025.
+      pl: >-
+        Poliester (PET) powstaje z glikolu etylenowego i kwasu tereftalowego lub jego estru metylowego, czyli z ropy i
+        gazu. Typowym katalizatorem jest trójtlenek antymonu w ilości 150–300 ppm; tytan działa tak samo przy 10–30
+        ppm i nie zostawia antymonu. W 2025 r. poliester stanowił 59% wszystkich wyprodukowanych włókien.
+    sources:
+      - { id: exp-kim-pet-catalyst-2019, locator: "sections 1 and 3" }
+      - { id: exp-textiles-eea-plastic-2021 }
+      - { id: exp-textiles-fibre-market-2026 }
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Recycled polyester is mostly old plastic bottles, and bottle PET is made with antimony too, at around 300
+        mg/kg. The larger antimony problem is at the factory: in China, making the fibre was estimated to release
+        2,926 tonnes and dyeing it 2,223 tonnes.
+      pl: >-
+        Poliester z recyklingu to głównie stare butelki, a PET na butelki też robi się z antymonem, około 300 mg/kg.
+        Większy problem z antymonem powstaje w fabrykach: w Chinach produkcja włókna uwolniła według szacunków 2926
+        ton, a jego barwienie 2223 tony.
+    sources:
+      - { id: exp-textiles-refashion-mmr-2025 }
+      - { id: exp-antimony-speciation-2025, locator: "abstract" }
+      - { id: exp-chu-antimony-china-2021, locator: "abstract" }
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Germany's BfR calculates that wearing polyester gives about 1% of the daily antimony intake the WHO considers
+        tolerable, even with cautious assumptions, and sees no health risk. IARC rates trivalent antimony as probably
+        carcinogenic (group 2A). That describes a hazard, not the risk from clothes; IARC expects higher exposure at
+        work than in the general population.
+      pl: >-
+        Niemiecki BfR wylicza, że noszenie poliestru daje około 1% dziennego pobrania antymonu, które WHO uznaje za
+        tolerowane, nawet przy ostrożnych założeniach, i nie widzi ryzyka dla zdrowia. IARC uznaje antymon
+        trójwartościowy za prawdopodobnie rakotwórczy (grupa 2A). To opis zagrożenia, a nie ryzyka z ubrań; według
+        IARC narażenie w pracy jest wyższe niż w ogólnej populacji.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Antimon-Verbindungen" }
+      - { id: exp-textiles-bfr-2012, locator: "section 3.4" }
+      - { id: exp-textiles-iarc-131-news }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In 433 polyester garments sold in Germany the content was 87–147 mg of antimony per kg depending on the type
+        of clothing, with a maximum of 270 mg. Artificial sweat drew out 0.33–4.57 mg/kg on average and at most 22.9
+        mg/kg, from swimwear. In another test 0.05–2% came out, the largest share in the first extraction.
+      pl: >-
+        W 433 poliestrowych ubraniach z niemieckiego rynku było 87–147 mg antymonu na kg, zależnie od rodzaju odzieży,
+        a najwięcej 270 mg. Sztuczny pot wypłukiwał średnio 0,33–4,57 mg/kg, a najwięcej 22,9 mg/kg, ze stroju
+        kąpielowego. W innym badaniu uwalniało się 0,05–2%, najwięcej przy pierwszej ekstrakcji.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "section 3.4" }
+      - { id: exp-biver-antimony-sweat-2021, locator: "abstract" }
+  - topic: misconception
+    certainty: unknown
+    kind: opinion
+    grade: D
+    note:
+      en: >-
+        It has not been shown that polyester underwear causes infertility. The experiments cited here come from one
+        Cairo surgeon in the early 1990s: 12 dogs wore polyester pants non-stop for 24 months and 14 men a polyester
+        sling day and night for a year. Sperm counts fell and mostly recovered. A 2018 study of 656 men linked looser
+        underwear to higher counts, but did not record the fabric.
+      pl: >-
+        Nie wykazano, że poliestrowa bielizna powoduje niepłodność. Cytowane tu doświadczenia przeprowadził na
+        początku lat 90. jeden chirurg z Kairu: 12 psów nosiło poliestrowe majtki bez przerwy przez 24 miesiące, a 14
+        mężczyzn poliestrowy suspensor dzień i noc przez rok. Liczba plemników spadła i na ogół wróciła do normy.
+        Badanie 656 mężczyzn z 2018 r. powiązało luźniejszą bieliznę z większą liczbą plemników, ale nie odnotowano w
+        nim materiału.
+    sources:
+      - { id: exp-shafik-polyester-dogs-1993, locator: "abstract" }
+      - { id: exp-shafik-polyester-sling-1992, locator: "abstract" }
+      - { id: exp-minguez-underwear-2018, locator: "abstract" }
+actions:
+  - text:
+      en: >-
+        Wash new polyester clothes before wearing them. In tests with artificial sweat, the first extraction released
+        the most antimony.
+      pl: >-
+        Nowe ubrania z poliestru upierz przed założeniem. W testach ze sztucznym potem najwięcej antymonu uwalniało
+        się przy pierwszej ekstrakcji.
+    source: exp-biver-antimony-sweat-2021
+  - text:
+      en: >-
+        For clothes worn next to the skin, OEKO-TEX STANDARD 100 caps the antimony that sweat can draw out at 30
+        mg/kg.
+      pl: >-
+        Przy ubraniach noszonych na skórze znak OEKO-TEX STANDARD 100 ogranicza antymon wypłukiwany przez pot do 30
+        mg/kg.
+    source: exp-oeko-tex-100-2026
+priority:
+  severity: 1
+  exposure: 5
+  ease: 3
+  basis:
+    en: >-
+      Nearly everyone wears polyester every day, but the modelled antimony dose is about 1% of the tolerable intake
+      and no harm to wearers is expected. One wash before wearing lowers it further.
+    pl: >-
+      Prawie każdy nosi poliester codziennie, ale wyliczona dawka antymonu to około 1% tolerowanego pobrania i nie
+      oczekuje się szkód u użytkowników. Jedno pranie przed założeniem jeszcze ją zmniejsza.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Antimony is not in the list of substances limited in clothing by Regulation (EU) 2018/1513 (Appendix 12); later amendments were not checked, so there is no rule row."
+  - "The Textile Exchange site refused access. The fibre shares come from two published summaries of its Materials Market Reports 2025 and 2026."
+  - "The share of polyester made with antimony or titanium catalysts was not found. No independent repeat of the 1990s fertility experiments turned up in a short PubMed search."
+  - "The sling study also found changed temperature regulation, so fabric alone cannot explain its result."

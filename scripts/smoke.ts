@@ -74,6 +74,16 @@ if (key) {
       },
     },
     {
+      name: "everyday exposures",
+      run: async () => {
+        const list = await (await get("/v1/exposures")).json();
+        expect(list.items?.[0]?.rank === 1, "the list does not start at rank 1");
+        const one = await get(`/v1/exposures/${list.items[0].id}`);
+        expect(one.status === 200 && (await one.json()).claims?.length, "the first entry has no claims");
+        return `${list.total} entries`;
+      },
+    },
+    {
       name: "analyze",
       run: async () => {
         const r = await fetch(base + "/v1/analyze", {

@@ -1,0 +1,124 @@
+id: non-sugar-sweeteners-weight-control
+category: drinks
+name:
+  en: Sweeteners as a way to lose weight
+  pl: Słodziki jako sposób na odchudzanie
+summary:
+  en: >-
+    Zero drinks and sweetened products replace sugar with substances such as aspartame, acesulfame K, sucralose or
+    stevia. WHO advises against relying on them to control weight: it saw no long-term benefit and possible links with
+    diabetes and heart disease. The evidence is weak, and UK advisers read it more mildly.
+  pl: >-
+    Napoje zero i produkty ze słodzikami zawierają zamiast cukru np. aspartam, acesulfam K, sukralozę lub stewię. WHO
+    odradza je jako metodę kontroli masy ciała: nie widzi trwałej korzyści, a widzi możliwy związek z cukrzycą i
+    chorobami serca. Dowody są słabe, a brytyjscy eksperci oceniają je łagodniej.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The WHO advice covers acesulfame K, aspartame, advantame, cyclamates, neotame, saccharin, sucralose and stevia
+        products. It does not cover polyols such as xylitol or erythritol, sweeteners in toothpaste or medicines, or
+        people who already have diabetes.
+      pl: >-
+        Zalecenie WHO obejmuje acesulfam K, aspartam, adwantam, cyklaminiany, neotam, sacharynę, sukralozę i produkty ze
+        stewii. Nie dotyczy polioli (np. ksylitolu i erytrytolu), słodzików w pastach do zębów i lekach ani osób, które
+        już mają cukrzycę.
+    sources: [{ id: who-nss-guideline-2023 }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        In long cohort studies, people who took in more sweeteners more often had type 2 diabetes, cardiovascular
+        disease and early death. The certainty is low to very low: people may choose sweeteners because they already
+        gain weight, so cause and effect may be reversed.
+      pl: >-
+        W wieloletnich badaniach kohortowych u osób spożywających więcej słodzików częściej występowały cukrzyca typu 2,
+        choroby układu krążenia i przedwczesne zgony. Pewność tych danych jest niska lub bardzo niska: po słodziki mogą
+        sięgać osoby, które już tyją, więc przyczyna i skutek mogą być odwrócone.
+    sources:
+      - { id: who-nss-guideline-2023 }
+      - { id: exp-drinks-sacn-nss-2025, locator: "Summary of the WHO evidence; SACN considerations" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        In trials, most of them three months or shorter, people given sweeteners instead of sugar lost a little
+        weight. WHO does not count this as a lasting benefit. In a 2019 review, two small trials put the difference at
+        about 0.6 BMI points.
+      pl: >-
+        W próbach klinicznych, zwykle trwających do trzech miesięcy, osoby dostające słodziki zamiast cukru
+        nieznacznie chudły. WHO nie uznaje tego za trwałą korzyść. W przeglądzie z 2019 r. dwie małe próby wskazały
+        różnicę około 0,6 punktu BMI.
+    sources:
+      - { id: exp-drinks-sacn-nss-2025, locator: "Summary of the WHO evidence" }
+      - { id: exp-drinks-toews-2019-nss, locator: "Abstract, Results" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The WHO guideline is not a finding that sweeteners are worse than sugar. It is a conditional recommendation,
+        given because the evidence is uncertain. WHO and the UK advisory committee SACN agree that eating less sugar is
+        likely to benefit health.
+      pl: >-
+        Wytyczne WHO nie stwierdzają, że słodziki są gorsze od cukru. To zalecenie warunkowe, bo dowody są niepewne. WHO
+        i brytyjski komitet doradczy SACN zgadzają się, że ograniczenie cukru prawdopodobnie służy zdrowiu.
+    sources:
+      - { id: who-nss-guideline-2023 }
+      - { id: exp-drinks-sacn-nss-2025, locator: "SACN conclusions" }
+rules:
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The advisory committee SACN recommends keeping sweetener intake to a minimum. It says swapping sugar for
+        sweeteners may help limit weight gain in the short to medium term, but is neither essential nor the only
+        option.
+      pl: >-
+        Komitet doradczy SACN zaleca ograniczyć spożycie słodzików do minimum. Zamiana cukru na słodziki może jego
+        zdaniem pomóc ograniczyć tycie w krótkim i średnim okresie, ale nie jest ani niezbędna, ani jedyna.
+    since: "2025-04-02"
+    source: exp-drinks-sacn-nss-2025
+actions:
+  - text:
+      en: Make the whole diet less sweet. Choose unsweetened drinks and food, or food that is naturally sweet, such as fruit.
+      pl: Ogranicz słodki smak w całej diecie. Wybieraj niesłodzone napoje i jedzenie albo produkty naturalnie słodkie, np. owoce.
+    source: who-nss-guideline-2023
+  - text:
+      en: If zero drinks help you give up sugary ones, treat them as an option for a while, not as a must.
+      pl: Jeśli napoje zero pomagają Ci odstawić słodzone cukrem, traktuj je jako rozwiązanie na jakiś czas, a nie konieczność.
+    source: exp-drinks-sacn-nss-2025
+priority:
+  severity: 3
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      The possible links are with chronic diseases, but they rest on observational studies of low certainty. Sweetened
+      drinks are common, and unsweetened ones are an easy swap.
+    pl: >-
+      Możliwe powiązania dotyczą chorób przewlekłych, ale wynikają z badań obserwacyjnych o niskiej pewności. Napoje ze
+      słodzikami są powszechne, a zamiana na niesłodzone jest łatwa.
+ingredients:
+  - acesulfame-k
+  - aspartame
+  - advantame
+  - cyclamates
+  - neotame
+  - saccharin
+  - sucralose
+  - steviol-glycosides
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The full WHO guideline (NCBI Bookshelf NBK592245) would not open; WHO's own summary and SACN's description of the evidence are cited instead."
+  - "No position of a Polish authority on the WHO guideline was found."

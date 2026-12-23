@@ -1,0 +1,179 @@
+id: pfas-water-repellent-finishes
+category: clothing
+name:
+  en: PFAS in water- and stain-repellent clothes
+  pl: PFAS w ubraniach odpychających wodę i brud
+summary:
+  en: >-
+    Long-lasting fluorine chemicals that make jackets and shoes repel water, oil and dirt. Harm to the wearer is not
+    expected. The concern is what escapes into water and food, which is why the EU and several countries now limit
+    them in clothes.
+  pl: >-
+    Trwałe związki fluoru, dzięki którym kurtki i buty odpychają wodę, tłuszcz i brud. Nie oczekuje się, by szkodziły
+    osobie, która je nosi. Problemem jest to, co trafia do wody i żywności, dlatego UE i kilka krajów ograniczają je w
+    odzieży.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The finish is a polymer with fluorinated side chains; some jackets and shoes also have a fluoropolymer
+        membrane. Textiles take about a third of the PFAS used in the EU, and some of it escapes, for example in the
+        wash. Workable alternatives exist for consumer clothing.
+      pl: >-
+        Wykończenie to polimer z fluorowanymi łańcuchami bocznymi, a część kurtek i butów ma też membranę z
+        fluoropolimeru. Na tekstylia przypada około jednej trzeciej PFAS zużywanych w UE, a część z nich się uwalnia,
+        na przykład w praniu. Dla zwykłej odzieży istnieją sprawdzone zamienniki.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "PFAS" }
+      - { id: exp-textiles-eea-pfas-2024 }
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        On current knowledge the BfR does not expect the PFAS in textiles to affect the health of the people who wear
+        them. In 2012 it explained that the polymers are large and firmly bound to the fibre.
+      pl: >-
+        Przy obecnym stanie wiedzy BfR nie spodziewa się, by PFAS w tekstyliach wpływały na zdrowie osób, które je
+        noszą. W 2012 r. instytut wyjaśniał, że te polimery są duże i mocno związane z włóknem.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "PFAS" }
+      - { id: exp-textiles-bfr-2012, locator: "section 3.8" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        People take in PFAS with food and drinking water. EFSA set a limit for four of them together: 4.4 ng per kg of
+        body weight a week, because they weaken the response to vaccines. Blood tests in teenagers from nine European
+        countries in 2014–2021 could not rule out a risk for 14.3% of them.
+      pl: >-
+        PFAS trafiają do organizmu z żywnością i wodą pitną. EFSA ustaliła limit dla czterech z nich łącznie: 4,4 ng
+        na kg masy ciała tygodniowo, bo osłabiają odpowiedź na szczepionki. Badania krwi nastolatków z dziewięciu
+        krajów Europy z lat 2014–2021 nie pozwoliły wykluczyć ryzyka u 14,3% z nich.
+    sources:
+      - { id: exp-textiles-efsa-pfas-2020 }
+      - { id: exp-textiles-eea-pfas-2024, locator: "Figure 2" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: PFHxA and related substances in clothing and footwear
+      pl: PFHxA i substancje pokrewne w odzieży i obuwiu
+    detail:
+      en: >-
+        Less than 25 ppb of PFHxA and its salts and less than 1,000 ppb of related substances. Items placed on the
+        market earlier may still be sold, and some protective equipment is exempt.
+      pl: >-
+        Mniej niż 25 ppb PFHxA i jego soli oraz mniej niż 1000 ppb substancji pokrewnych. Wyroby wprowadzone do obrotu
+        wcześniej nadal można sprzedawać, a część odzieży ochronnej jest wyłączona.
+    since: "2026-10-10"
+    source: exp-textiles-reg-2024-2462
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: PFHxA and related substances in other consumer textiles
+      pl: PFHxA i substancje pokrewne w innych tekstyliach konsumenckich
+    detail:
+      en: "The same limits for textiles, leather, furs and hides other than clothing."
+      pl: "Te same limity dla tekstyliów, skór i futer innych niż odzież."
+    since: "2027-10-10"
+    source: exp-textiles-reg-2024-2462
+  - jurisdiction: EU
+    status: proposed
+    scope:
+      en: PFAS as a whole group
+      pl: Cała grupa PFAS
+    detail:
+      en: >-
+        Denmark, Germany, the Netherlands, Norway and Sweden proposed to restrict all PFAS. The two committees of the
+        EU Chemicals Agency have adopted their final opinions, in March and November 2026. No restriction has been
+        adopted yet.
+      pl: >-
+        Dania, Niemcy, Holandia, Norwegia i Szwecja zaproponowały ograniczenie wszystkich PFAS. Oba komitety
+        Europejskiej Agencji Chemikaliów przyjęły ostateczne opinie, w marcu i listopadzie 2026 r. Samego ograniczenia
+        jeszcze nie uchwalono.
+    source: exp-body-water-uba-pfas-2026
+  - jurisdiction: US-NY
+    status: banned
+    scope:
+      en: New clothes with intentionally added PFAS
+      pl: Nowa odzież z celowo dodanymi PFAS
+    detail:
+      en: >-
+        May not be sold. Outdoor clothing for severe wet conditions follows on 1 January 2028, and protective work
+        uniforms are exempt.
+      pl: >-
+        Nie wolno jej sprzedawać. Odzież na bardzo mokre warunki obejmie zakaz od 1 stycznia 2028 r., a ochronna
+        odzież zawodowa jest wyłączona.
+    since: "2025-01-01"
+    source: exp-ny-pfas-apparel-law
+  - jurisdiction: FR
+    status: banned
+    scope:
+      en: "Clothes, shoes and waterproofing products for them"
+      pl: "Odzież, obuwie i środki do ich impregnacji"
+    detail:
+      en: >-
+        Making, importing, exporting and selling them with PFAS is banned, apart from traces. Protective clothing is
+        exempt. From 2030 the ban covers all textiles, with listed exceptions.
+      pl: >-
+        Zakaz produkcji, importu, eksportu i sprzedaży wyrobów z PFAS, poza śladowymi ilościami. Odzież ochronna jest
+        wyłączona. Od 2030 r. zakaz obejmie wszystkie tekstylia z wyjątkami z listy.
+    since: "2026-01-01"
+    source: exp-fr-pfas-law-2025
+  - jurisdiction: DK
+    status: banned
+    scope:
+      en: "Clothes, shoes and waterproofing products for consumers"
+      pl: "Odzież, obuwie i środki do ich impregnacji dla konsumentów"
+    detail:
+      en: >-
+        No import or sale at 50 mg of total fluorine per kg or more, unless the fluorine does not come from PFAS. This
+        also covers orders from abroad for private use. Shops may sell old stock until 1 January 2027.
+      pl: >-
+        Zakaz importu i sprzedaży od 50 mg fluoru całkowitego na kg, chyba że fluor nie pochodzi z PFAS. Dotyczy to
+        także prywatnych zamówień z zagranicy. Sklepy mogą wyprzedawać zapasy do 1 stycznia 2027 r.
+    since: "2026-07-01"
+    source: exp-dk-bek-464-2025
+actions:
+  - text:
+      en: "Ask whether you need \"water-repellent\" at all: such labels usually mean more chemicals in the fabric."
+      pl: >-
+        Zastanów się, czy „wodoodporne” jest ci w ogóle potrzebne: takie określenia zwykle oznaczają więcej
+        chemikaliów w tkaninie.
+    source: exp-textiles-bfr-faq-2026
+  - text:
+      en: >-
+        If you do, look for a PFAS-free one: alternatives exist for everyday and sports clothing.
+      pl: >-
+        Jeśli jej potrzebujesz, szukaj wersji bez PFAS: dla odzieży codziennej i sportowej istnieją zamienniki.
+    source: exp-textiles-eea-pfas-2024
+  - text:
+      en: "OEKO-TEX STANDARD 100 caps total fluorine at 50 mg/kg, the same level as the Danish ban."
+      pl: "OEKO-TEX STANDARD 100 ogranicza fluor całkowity do 50 mg/kg, czyli tyle, ile duński zakaz."
+    source: exp-oeko-tex-100-2026
+priority:
+  severity: 1
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      No effect on the wearer is expected; the reason to avoid these finishes is what ends up in water and food. They
+      are found on outdoor and stain-resistant clothes, not in every wardrobe item, and PFAS-free versions exist.
+    pl: >-
+      Nie oczekuje się skutków u osoby noszącej; powodem, by unikać tych wykończeń, jest to, co trafia do wody i
+      żywności. Mają je ubrania outdoorowe i plamoodporne, a nie cała szafa, i istnieją wersje bez PFAS.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "A law firm reported that the second committee (SEAC) adopted its final opinion on the group-wide restriction on 19 November 2026; no official page saying so was opened."
+  - "California (AB 1817, banned from 1 January 2025) is left out: only a testing company's summary would open, not the law or a state page."
+  - "The French threshold values were not opened; the ministry page says only that a decree sets them."

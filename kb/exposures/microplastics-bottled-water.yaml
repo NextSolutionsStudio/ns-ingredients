@@ -1,0 +1,116 @@
+id: microplastics-bottled-water
+category: water
+name:
+  en: "Micro- and nanoplastics in bottled water"
+  pl: "Mikro- i nanoplastik w wodzie butelkowanej"
+summary:
+  en: >-
+    Bottled water contains plastic particles shed by the packaging and by bottling equipment. One study counted about
+    240,000 per litre, most of them nanoplastics. What this means for health is not known: WHO saw no apparent risk at
+    current levels in 2019 but called for better data. No limit exists.
+  pl: >-
+    Woda butelkowana zawiera cząstki plastiku z opakowania i z urządzeń do butelkowania. W jednym badaniu naliczono
+    około 240 000 na litr, głównie nanoplastiku. Nie wiadomo, co to oznacza dla zdrowia: w 2019 r. WHO nie widziała
+    wyraźnego ryzyka przy obecnych poziomach, ale wezwała do lepszych badań. Nie ma żadnego limitu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Some particles match the bottle and cap material (PET, polyethylene) and were probably released during
+        transport or storage. Others, such as polyamide, probably come from membranes used to treat the water before
+        bottling.
+      pl: >-
+        Część cząstek odpowiada materiałowi butelki i nakrętki (PET, polietylen) i prawdopodobnie uwolniła się w
+        transporcie lub podczas przechowywania. Inne, np. poliamid, prawdopodobnie pochodzą z membran używanych do
+        uzdatniania wody przed butelkowaniem.
+    sources:
+      - { id: exp-body-water-qian-2024, locator: "Discussion" }
+      - { id: exp-body-water-pbs-nanoplastics-2024, locator: "statement by the lead author" }
+  - topic: effect
+    certainty: unknown
+    kind: opinion
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        In 2019 the WHO judged, on limited information, that microplastics in drinking water do not appear to pose a
+        health risk at current levels, and asked for more research. In 2024 patients with plastic in their neck-artery
+        plaque had more heart attacks, strokes and deaths, but such a study cannot show that plastic was the cause,
+        and it did not look at water.
+      pl: >-
+        W 2019 r. WHO oceniła na podstawie skąpych danych, że mikroplastik w wodzie do picia przy obecnych ilościach
+        nie wydaje się zagrażać zdrowiu, i wezwała do dalszych badań. W badaniu z 2024 r. pacjenci z plastikiem w
+        blaszce tętnicy szyjnej częściej mieli zawał lub udar albo umierali, ale takie badanie nie dowodzi, że
+        przyczyną był plastik, i nie dotyczyło wody.
+    sources:
+      - { id: exp-body-water-who-microplastics-2019, locator: "news release" }
+      - { id: exp-body-water-marfella-2024, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Three US brands held about 240,000 particles per litre on average, some 90% of them nanoplastics. A review of
+        older studies, which could count only larger particles, found up to 4,889 per litre in bottled and up to 628
+        in tap water.
+      pl: >-
+        W wodzie trzech amerykańskich marek było średnio około 240 000 cząstek na litr, z czego około 90% to
+        nanoplastik. Przegląd starszych badań, które liczyły tylko większe cząstki, wykazał do 4889 na litr w wodzie
+        butelkowanej i do 628 w kranówce.
+    sources:
+      - { id: exp-body-water-qian-2024, locator: "abstract" }
+      - { id: exp-body-water-danopoulos-2020, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        In 2024 the EU adopted a common method for measuring microplastics in drinking water. It notes that the evidence on
+        health effects is still limited and inconclusive.
+      pl: >-
+        W 2024 r. UE przyjęła wspólną metodę pomiaru mikroplastiku w wodzie do picia. Zaznacza w niej, że dane o wpływie
+        na zdrowie są nadal ograniczone i nierozstrzygające.
+    sources: [{ id: exp-dec-2024-1441, locator: "recital 2; Art. 1" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A large count does not mean a large amount. In the same study the particles added up to roughly 10 nanograms
+        per litre, because most are smaller than a micrometre.
+      pl: >-
+        Duża liczba cząstek nie oznacza dużej ilości plastiku. W tym samym badaniu ważyły one łącznie około 10
+        nanogramów na litr, bo większość jest mniejsza niż mikrometr.
+    sources:
+      - { id: exp-body-water-qian-2024, locator: "section 5" }
+actions:
+  - text:
+      en: >-
+        If the particles worry you, one of the researchers suggests a reusable bottle instead of single-use plastic
+        ones.
+      pl: >-
+        Jeśli niepokoją cię te cząstki, jeden z badaczy radzi butelkę wielorazową zamiast jednorazowych z plastiku.
+    source: exp-body-water-pbs-nanoplastics-2024
+priority:
+  severity: 1
+  exposure: 4
+  ease: 4
+  basis:
+    en: >-
+      No effect on health has been shown, so this is listed as a common worry, not a proven hazard. Anyone who drinks
+      bottled water meets the particles; a reusable bottle avoids the single-use one.
+    pl: >-
+      Nie wykazano wpływu na zdrowie, więc to częsta obawa, a nie potwierdzone zagrożenie. Styka się z nimi każdy, kto
+      pije wodę butelkowaną; butelka wielorazowa zastępuje jednorazową.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity 1 means that no effect has been established, not that safety is proven."
+  - "Whether microplastics have since been added to the EU watch list was not checked."
+  - "Whether heat makes bottles shed more particles was not checked."

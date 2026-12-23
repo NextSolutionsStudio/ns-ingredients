@@ -1,0 +1,130 @@
+id: antimicrobial-anti-odour-finishes
+category: clothing
+name:
+  en: Antibacterial and anti-odour clothes
+  pl: Odzież antybakteryjna i antyzapachowa
+summary:
+  en: >-
+    Silver and other biocides are added to sportswear, socks and workwear against smell. They can cause skin reactions
+    and may help resistant bacteria spread. In a year-long trial antibacterial clothing did not help people with
+    eczema more than the same clothing without it.
+  pl: >-
+    Srebro i inne biocydy dodaje się do odzieży sportowej, skarpet i odzieży roboczej, żeby nie pachniała. Mogą
+    powodować reakcje skórne i sprzyjać odpornym bakteriom. W rocznym badaniu odzież antybakteryjna nie pomagała
+    osobom z egzemą bardziej niż taka sama bez dodatków.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Common agents are silver, quaternary ammonium compounds, isothiazolinones and pyrethroids. They are put on the
+        finished fabric or built into the fibre, against smell, mites and insects. Silver added to a finished textile
+        is easily lost through wear and washing.
+      pl: >-
+        Typowe środki to srebro, czwartorzędowe związki amoniowe, izotiazolinony i pyretroidy. Nakłada się je na
+        gotową tkaninę albo wbudowuje we włókno, przeciw zapachom, roztoczom i owadom. Srebro naniesione na gotowy
+        wyrób łatwo znika podczas noszenia i prania.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Biozide" }
+      - { id: exp-textiles-bfr-2012, locator: "sections 3.9 and 5.1" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Germany's risk assessment institute (BfR) says these agents can cause allergic reactions, disturb the skin's
+        own bacteria and help resistant germs develop. It gives no figure for how often this happens to people who
+        wear such clothes.
+      pl: >-
+        Według niemieckiego Federalnego Instytutu Oceny Ryzyka (BfR) te środki mogą wywoływać reakcje alergiczne,
+        zaburzać naturalną florę skóry i sprzyjać powstawaniu odpornych drobnoustrojów. Instytut nie podaje, jak
+        często zdarza się to osobom noszącym takie ubrania.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Biozide" }
+      - { id: exp-textiles-bfr-2012, locator: "section 3.9" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Antibacterial does not mean better for the skin. In a trial with 159 people with moderate to severe eczema,
+        clothing with silver or chitosan worked no better over 52 weeks than the same clothing without. The silver
+        group did slightly worse after week 26. No silver was found to be absorbed.
+      pl: >-
+        Antybakteryjne nie znaczy lepsze dla skóry. W badaniu 159 osób z umiarkowaną lub ciężką egzemą odzież ze
+        srebrem albo chitozanem przez 52 tygodnie nie działała lepiej niż taka sama bez dodatków. Grupa ze srebrem
+        miała po 26. tygodniu nieco gorsze wyniki. Wchłaniania srebra nie stwierdzono.
+    sources:
+      - { id: exp-abc-antibacterial-clothing-2024, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Textiles may be treated only with active substances approved in the EU for that use or still under EU review.
+        If the maker advertises the effect, the label must name the active substance and mark nanomaterials with
+        "nano".
+      pl: >-
+        Do tekstyliów wolno stosować tylko substancje czynne zatwierdzone w UE do tego celu lub nadal w niej oceniane.
+        Jeśli producent reklamuje działanie, etykieta musi podawać substancję czynną, a nanomateriały oznaczać słowem
+        „nano”.
+    since: "2013-09-01"
+    source: exp-reg-528-2012
+  - jurisdiction: EU
+    status: not_authorised
+    scope:
+      en: "Triclosan as a preservative for fibres, leather and rubber"
+      pl: "Triklosan jako środek konserwujący włókna, skórę i gumę"
+    detail:
+      en: "Not approved, so it may not be used in textiles for this purpose."
+      pl: "Niezatwierdzony, więc nie wolno go w tym celu stosować w tekstyliach."
+    since: "2014"
+    source: exp-dec-2014-227
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR advises against triclosan in textiles, and against silver wherever ordinary household hygiene gives
+        the same result.
+      pl: >-
+        BfR odradza triklosan w tekstyliach, a srebro wszędzie tam, gdzie ten sam efekt daje zwykła domowa higiena.
+    since: "2012"
+    source: exp-textiles-bfr-2012
+actions:
+  - text:
+      en: >-
+        For everyday clothes, skip "antibacterial", "anti-odour" and silver versions if ordinary washing gives the
+        same result.
+      pl: >-
+        Na co dzień nie wybieraj wersji „antybakteryjnych”, „antyzapachowych” ani ze srebrem, jeśli ten sam efekt daje
+        zwykłe pranie.
+    source: exp-textiles-bfr-2012
+  - text:
+      en: >-
+        Ask the seller which biocide the item was treated with. EU law gives them 45 days to answer, free of charge.
+      pl: >-
+        Zapytaj sprzedawcę, jakim środkiem biobójczym potraktowano produkt. Zgodnie z prawem UE ma 45 dni na bezpłatną
+        odpowiedź.
+    source: exp-reg-528-2012
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The effects named are allergy and resistant germs, without figures for wearers. Such finishes are used mainly in
+      sportswear and workwear, and leaving them out costs nothing.
+    pl: >-
+      Wskazywane skutki to alergia i odporne drobnoustroje, bez danych liczbowych o użytkownikach. Takie wykończenia
+      ma głównie odzież sportowa i robocza, a rezygnacja z nich nic nie kosztuje.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Older active substances may stay in use while the EU review is running (BfR FAQ 2026); the approval status of silver for textiles was not checked."
+  - "The ABC trial is about treatment clothing for eczema; it is cited only for the claim of benefit."

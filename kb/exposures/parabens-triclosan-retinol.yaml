@@ -1,0 +1,195 @@
+id: parabens-triclosan-retinol
+category: personal_care
+name:
+  en: "Parabens, triclosan and vitamin A in cosmetics"
+  pl: "Parabeny, triklosan i witamina A w kosmetykach"
+summary:
+  en: >-
+    Parabens are preservatives, triclosan fights bacteria and vitamin A (retinol) is a skin-care active. They worry
+    people because some can act like hormones in laboratory tests. The EU has banned five parabens and capped the
+    rest, along with triclosan and vitamin A. At the allowed levels no effect on health has been shown.
+  pl: >-
+    Parabeny to konserwanty, triklosan działa przeciwbakteryjnie, a witamina A (retinol) to składnik pielęgnacyjny.
+    Budzą obawy, bo część z nich w testach laboratoryjnych działa podobnie do hormonów. UE zakazała pięciu parabenów,
+    a pozostałe oraz triklosan i witaminę A ograniczyła. Przy dozwolonych stężeniach nie wykazano skutków zdrowotnych.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Parabens keep cosmetics from spoiling. Triclosan is a preservative allowed in toothpaste, soaps, shower gels,
+        non-spray deodorants, face powders and concealers. Retinol and its esters are added to condition the skin.
+      pl: >-
+        Parabeny chronią kosmetyki przed zepsuciem. Triklosan to konserwant dozwolony w pastach do zębów, mydłach,
+        żelach pod prysznic, dezodorantach innych niż w sprayu, pudrach i korektorach. Retinol i jego estry dodaje się
+        dla pielęgnacji skóry.
+    sources:
+      - { id: exp-body-water-reg-1004-2014, locator: "recital 1" }
+      - { id: exp-body-water-reg-2024-996, locator: "recitals 1, 9 and 16" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [pregnancy]
+    note:
+      en: >-
+        Parabens have oestrogen-like activity, and triclosan was reviewed in the EU for possible hormonal effects. In
+        people the picture is unclear: a review of six studies of exposure in pregnancy found no definite link with
+        birth weight or head size, and judged the studies too weak to settle it.
+      pl: >-
+        Parabeny wykazują działanie podobne do estrogenu, a triklosan oceniano w UE pod kątem możliwego wpływu na
+        hormony. U ludzi obraz jest niejasny: przegląd sześciu badań narażenia w ciąży nie wykazał jednoznacznego
+        związku z masą urodzeniową ani obwodem głowy, a same badania uznano za zbyt słabe, by sprawę rozstrzygnąć.
+    sources:
+      - { id: exp-body-water-jamal-2019, locator: "abstract" }
+      - { id: exp-body-water-reg-2024-996, locator: "recital 11" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Vitamin A from cosmetics adds little to the total, but the EU's scientific committee noted that it may matter
+        for the 5% of people who already get the most from food and supplements.
+      pl: >-
+        Witamina A z kosmetyków niewiele dodaje do całkowitej ilości, ale komitet naukowy UE zaznaczył, że może mieć
+        znaczenie dla 5% osób, które najwięcej dostarczają jej z żywności i suplementów.
+    sources:
+      - { id: exp-body-water-reg-2024-996, locator: "recital 2" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EU limits: methyl- and ethylparaben 0.4% each and 0.8% for all parabens together; butyl- and propylparaben
+        0.14% combined; triclosan 0.3%; vitamin A 0.05% in body lotion and 0.3% in other products (as retinol
+        equivalents).
+      pl: >-
+        Limity UE: metylo- i etyloparaben po 0,4%, a wszystkie parabeny razem 0,8%; butylo- i propyloparaben łącznie
+        0,14%; triklosan 0,3%; witamina A 0,05% w balsamach do ciała i 0,3% w innych produktach (w przeliczeniu na
+        retinol).
+    sources:
+      - { id: exp-body-water-reg-1004-2014, locator: "Annex" }
+      - { id: exp-body-water-reg-2024-996, locator: "recitals 3 and 16; Annex" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        "Paraben-free" alone says little about risk. The EU's scientific committee repeatedly raised no concern about
+        methyl- and ethylparaben at the allowed levels. For butyl- and propylparaben its remaining question was
+        leave-on products on the nappy area of babies under six months. Five other parabens were banned because safety
+        data were missing.
+      pl: >-
+        Sam napis „bez parabenów” niewiele mówi o ryzyku. Komitet naukowy UE wielokrotnie nie zgłaszał obaw co do
+        metylo- i etyloparabenu w dozwolonych ilościach. Przy butylo- i propyloparabenie wątpliwość dotyczyła
+        produktów pozostawianych na skórze pod pieluszką u dzieci poniżej szóstego miesiąca. Pięciu innych parabenów
+        zakazano, bo brakowało danych o bezpieczeństwie.
+    sources:
+      - { id: exp-body-water-reg-1004-2014, locator: "recitals 3, 6 and 7" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "isopropyl-, isobutyl-, phenyl-, benzyl- and pentylparaben"
+      pl: "izopropylo-, izobutylo-, fenylo-, benzylo- i pentyloparaben"
+    detail:
+      en: >-
+        Banned because too little data was supplied to judge the risk, not because an effect was shown.
+      pl: >-
+        Zakazane, bo dostarczono za mało danych, by ocenić ryzyko, a nie dlatego, że wykazano skutki.
+    since: "2014-10-30"
+    source: exp-body-water-reg-358-2014
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "butyl- and propylparaben"
+      pl: "butylo- i propyloparaben"
+    detail:
+      en: >-
+        At most 0.14% combined, and not allowed in leave-on products for the nappy area of children under 3.
+      pl: >-
+        Łącznie najwyżej 0,14%; niedozwolone w niespłukiwanych produktach na okolicę pieluszkową dla dzieci do 3 lat.
+    since: "2015-04-16"
+    source: exp-body-water-reg-1004-2014
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "vitamin A (retinol, retinyl acetate, retinyl palmitate)"
+      pl: "witamina A (retinol, octan i palmitynian retinylu)"
+    detail:
+      en: >-
+        Capped at 0.05% in body lotion and 0.3% in other products, with a label asking people to consider their daily
+        intake. Older stock may be sold until 1 May 2027.
+      pl: >-
+        Najwyżej 0,05% w balsamach do ciała i 0,3% w innych produktach oraz napis, by uwzględnić dzienne spożycie
+        witaminy A. Starsze zapasy można sprzedawać do 1 maja 2027 r.
+    since: "2025-11-01"
+    source: exp-body-water-reg-2024-996
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "triclosan and triclocarban"
+      pl: "triklosan i triklokarban"
+    detail:
+      en: >-
+        As preservatives, no longer allowed in mouthwash. Toothpaste with triclosan is barred for children under 3,
+        and with triclocarban for children under 6. Older stock had to leave shops by 31 October 2025.
+      pl: >-
+        Jako konserwanty nie są już dozwolone w płynach do ust. Pasta do zębów z triklosanem jest niedozwolona dla
+        dzieci do 3 lat, a z triklokarbanem do 6 lat. Starsze zapasy musiały zniknąć ze sklepów do 31 października
+        2025 r.
+    since: "2025-01-01"
+    source: exp-body-water-reg-2024-996
+  - jurisdiction: US-CA
+    status: banned
+    scope:
+      en: "isobutyl- and isopropylparaben"
+      pl: "izobutylo- i izopropyloparaben"
+    detail:
+      en: >-
+        Cosmetics with these two added on purpose may not be made or sold.
+      pl: >-
+        Nie wolno wytwarzać ani sprzedawać kosmetyków z celowo dodanymi tymi dwoma parabenami.
+    since: "2025-01-01"
+    source: exp-body-water-ca-hsc-108980
+actions:
+  - text:
+      en: >-
+        Do not put leave-on creams with butyl- or propylparaben on a baby's nappy area.
+      pl: >-
+        Nie nakładaj niespłukiwanych kremów z butylo- lub propyloparabenem na okolicę pieluszkową niemowlęcia.
+    source: exp-body-water-reg-1004-2014
+  - text:
+      en: >-
+        If you take vitamin A supplements, count creams with retinol towards your daily intake.
+      pl: >-
+        Jeśli bierzesz suplementy z witaminą A, wliczaj kremy z retinolem do dziennego spożycia.
+    source: exp-body-water-reg-2024-996
+  - text:
+      en: >-
+        Wash your hands with plain soap. Antibacterial soap has not been shown to protect better.
+      pl: >-
+        Myj ręce zwykłym mydłem. Nie wykazano, by mydło antybakteryjne chroniło lepiej.
+    source: exp-body-water-fda-soap
+priority:
+  severity: 1
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      At the levels allowed in the EU no effect on health has been shown; the forms with the least data are banned.
+      Traces of concern remain only for narrow uses such as the nappy area.
+    pl: >-
+      Przy stężeniach dozwolonych w UE nie wykazano skutków zdrowotnych, a formy najsłabiej zbadane są zakazane.
+      Wątpliwości dotyczą tylko wąskich zastosowań, np. okolicy pieluszkowej.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity follows the EU scientific committee's conclusions for products within the limits. Products bought from outside the EU may not follow them."
+  - "The start date for triclosan is the regulation's entry into force; products meeting the old rules could still be placed on the market until 31 December 2024."

@@ -1,0 +1,140 @@
+id: indoor-wood-coal-stoves
+category: air
+name:
+  en: Smoke from wood fireplaces and coal stoves inside the home
+  pl: Dym z kominków i pieców na węgiel lub drewno w mieszkaniu
+summary:
+  en: >-
+    Fireplaces and stoves let some smoke into the room, mostly when the door is open, the flue draws badly or the stove
+    leaks. People who used mainly coal at home had about 64% higher odds of lung cancer than users of gas, oil or electricity,
+    and those using wood about 21% higher.
+  pl: >-
+    Kominki i piece wpuszczają do pokoju część dymu, zwłaszcza przy otwartych drzwiczkach, słabym ciągu lub
+    nieszczelnościach. U osób używających głównie węgla szanse zachorowania na raka płuca były o około 64% wyższe niż przy
+    gazie, oleju lub prądzie, a przy drewnie o około 21%.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Fuel that burns incompletely gives off fine particles, carbon monoxide and benzo[a]pyrene. They reach the room
+        through badly installed or neglected chimneys, or are drawn back down the flue, above all in tightly sealed homes.
+      pl: >-
+        Przy niepełnym spalaniu powstają drobny pył, tlenek węgla i benzo[a]piren. Do pokoju trafiają przez źle wykonane lub
+        zaniedbane kominy albo wskutek ciągu wstecznego, przede wszystkim w szczelnie ocieplonych domach.
+    sources: [{ id: exp-epa-combustion-products }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        A pooled analysis of seven studies (5,105 people with lung cancer) found an odds ratio of 1.64 (95% CI
+        1.49–1.81) for mainly coal users overall, driven by Asia (4.93), and 1.21 (1.06–1.38) for mainly wood users in
+        Europe and North America.
+      pl: >-
+        Wspólna analiza siedmiu badań (5105 osób z rakiem płuca) dała iloraz szans 1,64 (95% CI 1,49–1,81) dla osób
+        palących głównie węglem ogółem, najwyższy w Azji (4,93), oraz 1,21 (1,06–1,38) dla palących głównie drewnem w
+        Europie i Ameryce Północnej.
+    sources: [{ id: exp-hosgood-2010-solid-fuel, locator: "abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        IARC lists indoor emissions from household coal as carcinogenic to humans (Group 1) and those from biomass, mainly
+        wood, as probably carcinogenic (Group 2A). These groups say how strong the evidence is, not how large the risk is.
+      pl: >-
+        IARC zalicza domowe emisje ze spalania węgla do czynników rakotwórczych dla ludzi (grupa 1), a z biomasy, głównie
+        drewna, do prawdopodobnie rakotwórczych (grupa 2A). Grupy opisują siłę dowodów, a nie wielkość ryzyka.
+    sources: [{ id: exp-hosgood-2010-solid-fuel, locator: "abstract, Background" }]
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        In a US cohort of 50,226 women, those who used a wood stove or fireplace on 30 or more days a year developed lung
+        cancer more often than women without one (hazard ratio 1.68, 95% CI 1.27-2.20). Among never-smokers it was 1.99 for
+        such use and an uncertain 1.64 for fewer days.
+      pl: >-
+        W amerykańskiej kohorcie 50 226 kobiet te, które używały pieca na drewno lub kominka co najmniej 30 dni w roku,
+        częściej chorowały na raka płuca niż kobiety bez paleniska (współczynnik hazardu 1,68; 95% CI 1,27–2,20). Wśród
+        nigdy niepalących było to 1,99, a przy rzadszym używaniu niepewne 1,64.
+    sources: [{ id: exp-mehta-2023-wood-burning, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Wood being a natural fuel does not make its smoke clean. The US EPA names fine particles as its main health threat:
+        they can worsen asthma and trigger heart attacks and strokes, mainly in people already at risk.
+      pl: >-
+        To, że drewno jest naturalne, nie znaczy, że jego dym jest czysty. Amerykańska EPA za główne zagrożenie uznaje drobny
+        pył: może nasilać astmę oraz wywoływać zawały i udary, głównie u osób już obciążonych ryzykiem.
+    sources: [{ id: exp-epa-wood-smoke }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        New stoves and fireplaces placed on the market must keep dust in the flue gas to 50 mg/m³ (open front), 40 mg/m³
+        (closed front) or 20 mg/m³ (pellets).
+      pl: >-
+        Nowe piece i kominki wprowadzane do obrotu mogą emitować w spalinach najwyżej 50 mg/m³ pyłu (otwarte palenisko),
+        40 mg/m³ (zamknięte) lub 20 mg/m³ (na pellet).
+    since: "2022-01-01"
+    source: exp-reg-2015-1185
+  - jurisdiction: PL
+    status: restricted
+    scope:
+      en: in Wrocław
+      pl: we Wrocławiu
+    detail:
+      en: >-
+        No lignite, coal dust under 3 mm, coal slurry or wood above 20% moisture. Every fireplace used for leisure must meet
+        the ecodesign dust limits. The fine is up to PLN 5,000.
+      pl: >-
+        Zakaz spalania węgla brunatnego, miału poniżej 3 mm, mułów węglowych i drewna o wilgotności powyżej 20%. Każdy
+        kominek rekreacyjny musi spełniać limity pyłu z ekoprojektu. Grozi grzywna do 5000 zł.
+    since: "2018-07-01"
+    source: exp-wroclaw-antismog-2018
+actions:
+  - text:
+      en: Burn only dry, seasoned wood (below 20% moisture), never rubbish, painted wood or chipboard.
+      pl: Pal tylko suchym, sezonowanym drewnem (wilgotność poniżej 20%), nigdy śmieciami, drewnem malowanym ani płytą wiórową.
+    source: exp-epa-burn-wise
+  - text:
+      en: Keep the stove or fireplace door closed except when adding wood.
+      pl: Trzymaj drzwiczki pieca lub kominka zamknięte, z wyjątkiem dokładania drewna.
+    source: exp-epa-burn-wise
+  - text:
+      en: Have the flue of a solid-fuel stove cleaned at least every 3 months while it is in use.
+      pl: Czyść przewód kominowy od pieca na paliwo stałe co najmniej raz na 3 miesiące w okresie używania.
+    source: exp-rcb-czad
+  - text:
+      en: Fit a carbon monoxide detector in the room with the stove.
+      pl: Zamontuj czujkę tlenku węgla w pomieszczeniu z piecem lub kominkiem.
+    source: exp-rcb-czad
+priority:
+  severity: 4
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      Regular use goes with more lung cancer, though the increase for wood is modest. Only homes with a stove or fireplace
+      are exposed. Dry wood and a closed door are easy; replacing the stove is not.
+    pl: >-
+      Regularne używanie wiąże się z częstszym rakiem płuca, choć przy drewnie wzrost jest umiarkowany. Dotyczy tylko domów
+      z piecem lub kominkiem. Suche drewno i zamknięte drzwiczki to proste kroki, wymiana pieca już nie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The IARC groups were read in the abstract of Hosgood et al. 2010, not in IARC Monograph Volume 95 itself."
+  - "No measurements of particle levels in Polish homes with modern stoves were found."

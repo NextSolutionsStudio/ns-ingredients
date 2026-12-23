@@ -1,0 +1,134 @@
+id: flame-retardants-in-clothing
+category: clothing
+name:
+  en: Flame retardants in clothes and nightwear
+  pl: Środki zmniejszające palność w odzieży i piżamach
+summary:
+  en: >-
+    Used mainly in work clothes for jobs with a fire risk; everyday clothes rarely contain them. One used in
+    children's pyjamas in the 1970s was absorbed through the skin and is now banned in such textiles. Today the amount
+    absorbed depends on whether the agent is part of the fibre or added later.
+  pl: >-
+    Stosowane głównie w odzieży roboczej tam, gdzie grozi pożar; zwykłe ubrania rzadko je zawierają. Jeden z nich,
+    używany w latach 70. w dziecięcych piżamach, wchłaniał się przez skórę i jest dziś w takich tekstyliach zakazany.
+    Obecnie to, ile się wchłania, zależy od tego, czy środek jest częścią włókna, czy dodano go później.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        They go into protective workwear, public curtains and upholstery, and car interiors, and can make up as much
+        as 20% of a garment's weight. Some polyester has the retardant built into the fibre; other fabrics get a
+        coating after spinning. For private use such textiles are unusual, at least in Germany.
+      pl: >-
+        Trafiają do ochronnej odzieży roboczej, zasłon i tapicerki w miejscach publicznych oraz wnętrz samochodów i
+        mogą stanowić nawet 20% masy ubrania. W niektórych włóknach poliestrowych środek jest wbudowany, a inne
+        tkaniny pokrywa się nim później. W tekstyliach do użytku prywatnego to rzadkość, przynajmniej w Niemczech.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Flammschutzmittel; Antimon" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [children, general]
+    note:
+      en: >-
+        In the 1970s children's sleepwear was treated with TRIS, which causes cancer and sterility in animals. Its
+        breakdown product was found in the urine of ten children who had worn it. For today's textiles the BfR sees no
+        relevant uptake when the retardant is built into polyester, and usually clearly higher uptake from finishes
+        added later.
+      pl: >-
+        W latach 70. dziecięcą odzież do spania nasączano środkiem TRIS, który u zwierząt powoduje raka i bezpłodność.
+        Produkt jego rozpadu wykryto w moczu dziesięciorga dzieci, które ją nosiły. W dzisiejszych tekstyliach BfR nie
+        widzi istotnego wchłaniania, gdy środek jest wbudowany w poliester, a przy wykończeniach dodanych później jest
+        ono zwykle wyraźnie większe.
+    sources:
+      - { id: exp-blum-tris-sleepwear-1978, locator: "abstract" }
+      - { id: exp-textiles-bfr-faq-2026, locator: "Flammschutzmittel" }
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        The BfR expected considerable exposure only from finishes that are not permanent. As far as it knew in 2012,
+        German makers used just salts that the skin absorbs poorly for these, such as ammonium sulphate and borax.
+      pl: >-
+        Znacznego narażenia BfR spodziewał się tylko przy wykończeniach nietrwałych. Według jego wiedzy z 2012 r. w
+        Niemczech stosowano do nich wyłącznie sole słabo wchłaniane przez skórę, na przykład siarczan amonu i boraks.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "section 3.3" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "TRIS, TEPA and polybrominated biphenyls (PBB)"
+      pl: "TRIS, TEPA i polibromowane bifenyle (PBB)"
+    detail:
+      en: >-
+        May not be used in textiles meant to touch the skin, such as clothes, underwear and bed linen, and such items
+        may not be sold.
+      pl: >-
+        Nie wolno ich stosować w tekstyliach stykających się ze skórą, takich jak ubrania, bielizna i pościel, ani
+        takich wyrobów sprzedawać.
+    source: exp-reg-2009-552
+  - jurisdiction: EU
+    status: proposed
+    scope:
+      en: Certain brominated flame retardants
+      pl: Niektóre bromowane środki zmniejszające palność
+    detail:
+      en: >-
+        A restriction covering textiles, building products and electrical equipment is being prepared; the file was
+        expected in December 2026. The reason is that they persist and build up in nature.
+      pl: >-
+        Przygotowywane jest ograniczenie obejmujące tekstylia, wyroby budowlane i sprzęt elektryczny; dokumentacja
+        miała być gotowa w grudniu 2026 r. Powodem jest ich trwałość i gromadzenie się w przyrodzie.
+    source: exp-textiles-ec-roadmap-2026
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR sees no place for flame retardants in private clothes, home textiles and toys, and says that products
+        containing them should at least be labelled.
+      pl: >-
+        Według BfR środków zmniejszających palność nie powinno być w prywatnej odzieży, tekstyliach domowych i
+        zabawkach, a wyroby, które je zawierają, należy przynajmniej oznaczać.
+    since: "2012"
+    source: exp-textiles-bfr-2012
+  - jurisdiction: UK
+    status: warning_label
+    scope:
+      en: Nightwear treated with a flame retardant
+      pl: Bielizna nocna nasączona środkiem zmniejszającym palność
+    detail:
+      en: "The label must say: \"DO NOT WASH AT MORE THAN 50°C. CHECK SUITABILITY OF WASHING AGENT\"."
+      pl: >-
+        Etykieta musi zawierać napis: „DO NOT WASH AT MORE THAN 50°C. CHECK SUITABILITY OF WASHING AGENT” (nie prać
+        powyżej 50°C, sprawdzić, czy środek piorący jest odpowiedni).
+    since: "1987-03-01"
+    source: exp-textiles-uk-nightwear-1985
+actions:
+  - text:
+      en: "At home, choose textiles with a flame-retardant finish only when there is a real need for it."
+      pl: "W domu wybieraj tekstylia z wykończeniem zmniejszającym palność tylko wtedy, gdy naprawdę jest potrzebne."
+    source: exp-textiles-bfr-faq-2026
+priority:
+  severity: 1
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      Everyday clothes rarely contain these agents, the ones with the clearest evidence are banned in textiles that
+      touch the skin, and no effect on today's wearers is shown in the sources cited. Not buying them is easy.
+    pl: >-
+      Zwykłe ubrania rzadko zawierają te środki, najlepiej udokumentowane są zakazane w tekstyliach stykających się ze
+      skórą, a cytowane źródła nie pokazują skutków u dzisiejszych użytkowników. Łatwo ich nie kupować.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity describes a typical adult today. For people who wear treated work clothes every day it could be higher; no source on them was opened."
+  - "How children's nightwear sold in the EU usually meets EN 14878 (fibre choice or chemical treatment) was not found."
