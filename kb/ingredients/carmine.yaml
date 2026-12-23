@@ -26,14 +26,14 @@ assertions:
     kind: fact
     grade: A
     note:
-      en: "The EU specification defines carmine/carminic acid as an aqueous, aqueous-alcoholic or alcoholic extract of dried Cochineal — the dried bodies of the female insect Dactylopius coccus Costa."
-      pl: "Specyfikacja UE definiuje karmin/kwas karminowy jako wodny, wodno-alkoholowy lub alkoholowy ekstrakt z koszenili — wysuszonych ciał samic Dactylopius coccus Costa."
-    sources: [{ id: reg-231-2012, locator: "Annex, E 120 definition" }]
+      en: "The EU specification defines carminic acid as an aqueous, aqueous-alcoholic or alcoholic extract of cochineal (the dried bodies of the female insect Dactylopius coccus Costa) and carmine as its aluminium lake. Since 23 October 2019 EU law has named E 120 'Carminic acid, Carmine'; before that it was 'Cochineal, Carminic acid, Carmines'."
+      pl: "Specyfikacja UE definiuje kwas karminowy jako wodny, wodno-alkoholowy lub alkoholowy ekstrakt z koszenili (wysuszonych ciał samic owada Dactylopius coccus Costa), a karmin jako jego lak glinowy. Od 23 października 2019 r. prawo UE nazywa E 120 „Kwas karminowy, karmin”; wcześniej była to „Koszenila, kwas karminowy, karminy”."
+    sources: [{ id: reg-231-2012, locator: "Annex, E 120 definition" }, { id: col-reg-2018-1472, locator: "Articles 1 and 3" }]
   - code: diet.vegan
     certainty: "no"
     kind: fact
     grade: A
-    note: { en: "Made from an insect; no plant or microbial route exists.", pl: "Wytwarzany z owada; nie istnieje roślinna lub mikrobiologiczna metoda otrzymywania." }
+    note: { en: "Made from an insect; the EU specification allows no other source.", pl: "Wytwarzany z owada; specyfikacja UE nie dopuszcza innego źródła." }
     sources: [{ id: reg-231-2012, locator: "Annex, E 120 definition" }]
   - code: diet.vegetarian
     certainty: "no"
@@ -53,10 +53,10 @@ assertions:
 regulatory:
   - jurisdiction: EU
     status: authorised
-    conditions: { en: "Group III colour: authorised only in specific food categories, each with its own maximum level (Annex II).", pl: "Barwnik grupy III: dopuszczony jedynie w określonych kategoriach żywności, każda z własnym poziomem maksymalnym (Załącznik II)." }
+    conditions: { en: "Listed as 'Carminic acid, Carmine'. Group III colour: authorised only in specific food categories, nearly all with a maximum level (Annex II).", pl: "Wymieniony jako „Kwas karminowy, karmin”. Barwnik grupy III: dopuszczony jedynie w określonych kategoriach żywności, prawie zawsze z poziomem maksymalnym (Załącznik II)." }
     source: reg-1333-2008
 review_status: draft
 provenance: ai-drafted
 review_notes:
   - "Per-category Annex II maximum levels for E120 not transcribed here (avoid a wrong number); add if a specific product category needs it."
-  - "Carmine (the Al/Ca lake of carminic acid) and plain carminic acid are both covered by this one specification entry in Reg 231/2012; not modelled as separate variants here."
+  - "Carmine (the aluminium lake of carminic acid) and plain carminic acid are both covered by this one specification entry in Reg 231/2012; not modelled as separate variants here."

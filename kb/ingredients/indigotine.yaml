@@ -11,21 +11,22 @@ summary:
   en: >-
     A synthetic blue dye made by sulfonating indigo (the disodium salt of indigo disulfonic acid), used
     in the EU as the food colour E132. In the US it is certified as FD&C Blue No. 2, one of the six
-    remaining US-approved synthetic dyes the FDA asked industry to phase out by the end of 2026.
+    remaining US-approved synthetic dyes the FDA is asking industry to phase out voluntarily by the end
+    of 2027.
   pl: >-
     Syntetyczny niebieski barwnik otrzymywany przez sulfonowanie indygo (sól disodowa kwasu
     indygodisulfonowego), stosowany w UE jako barwnik spożywczy E132. W USA jest certyfikowany jako
     FD&C Blue No. 2 i należy do sześciu wciąż dopuszczonych tam syntetycznych barwników, o których
-    wycofanie z rynku FDA poprosiła przemysł do końca 2026 r.
+    dobrowolne wycofanie FDA prosi przemysł do końca 2027 r.
 assertions:
   - code: origin.petrochemical_synthetic
     certainty: yes
     kind: fact
     grade: B
     note:
-      en: "Made by heating indigo with sulfuric acid to sulfonate it. In the US specification for FD&C Blue No. 2 the indigo itself is synthetic, produced by fusing N-phenylglycine (an aniline derivative) in molten alkali under ammonia. Named by US HHS/FDA (April 2025) among the 'petroleum-based synthetic dyes' it asked industry to phase out (as 'blue dye 2'). This describes the production route only and implies nothing about safety."
-      pl: "Otrzymywany przez ogrzewanie indygo z kwasem siarkowym (sulfonowanie). W amerykańskiej specyfikacji FD&C Blue No. 2 samo indygo jest syntetyczne i powstaje przez stapianie N-fenyloglicyny (pochodnej aniliny) w stopionej zasadzie pod ciśnieniem amoniaku. Wymieniony przez amerykańskie HHS/FDA (kwiecień 2025) wśród „syntetycznych barwników pochodzenia petrochemicznego”, o których wycofanie z rynku poproszono przemysł (jako „blue dye 2”). Opis dotyczy wyłącznie drogi produkcji i nie oznacza niczego w kwestii bezpieczeństwa."
-    sources: [{ id: cs-cfr-74-102-fdc-blue-2, locator: "74.102(a)" }, { id: cs-wikipedia-indigo-carmine }, { id: col-fda-dye-phaseout-2025 }]
+      en: "Made by heating indigo with sulfuric acid to sulfonate it. In the US specification for FD&C Blue No. 2 the indigo itself is synthetic, produced by fusing N-phenylglycine (an aniline derivative) in molten alkali under ammonia. Named by US HHS/FDA (April 2025) among the 'petroleum-based synthetic dyes' it asked industry to phase out (as 'blue dye 2'). The FDA's target, at first the end of 2026, is now the end of 2027. This describes the production route only and implies nothing about safety."
+      pl: "Otrzymywany przez ogrzewanie indygo z kwasem siarkowym (sulfonowanie). W amerykańskiej specyfikacji FD&C Blue No. 2 samo indygo jest syntetyczne i powstaje przez stapianie N-fenyloglicyny (pochodnej aniliny) w stopionej zasadzie pod ciśnieniem amoniaku. Wymieniony przez amerykańskie HHS/FDA (kwiecień 2025) wśród „syntetycznych barwników pochodzenia petrochemicznego”, o których wycofanie z rynku poproszono przemysł (jako „blue dye 2”). Termin wyznaczony przez FDA, początkowo koniec 2026 r., to obecnie koniec 2027 r. Opis dotyczy wyłącznie drogi produkcji i nie oznacza niczego w kwestii bezpieczeństwa."
+    sources: [{ id: cs-cfr-74-102-fdc-blue-2, locator: "74.102(a)" }, { id: cs-wikipedia-indigo-carmine }, { id: col-fda-dye-phaseout-2025 }, { id: csh-fda-petroleum-dye-pledges }]
 regulatory:
   - jurisdiction: EU
     status: authorised

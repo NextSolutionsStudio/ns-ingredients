@@ -10,13 +10,13 @@ functions: [colour]
 summary:
   en: >-
     A synthetic cherry-pink colour, chemically an iodinated fluorescein. In the EU it is allowed only in
-    cocktail and candied cherries. In January 2025 the US FDA revoked its use in food and ingested drugs
+    cocktail, candied and Bigarreaux cherries. In January 2025 the US FDA revoked its use in food and ingested drugs
     (food deadline 15 January 2027) under the Delaney Clause, because high doses caused cancer in male rats;
     the FDA says that mechanism does not occur in humans, but the law bars any additive shown to cause
     cancer in animals.
   pl: >-
     Syntetyczny wiśniowo-różowy barwnik, chemicznie jodowana fluoresceina. W UE dozwolony wyłącznie w
-    wiśniach koktajlowych i kandyzowanych. W styczniu 2025 r. amerykańska FDA cofnęła jego dopuszczenie w
+    wiśniach i czereśniach (koktajlowych, kandyzowanych i Bigarreaux). W styczniu 2025 r. amerykańska FDA cofnęła jego dopuszczenie w
     żywności i lekach doustnych (termin dla żywności: 15 stycznia 2027 r.) na podstawie klauzuli Delaneya,
     ponieważ duże dawki wywoływały nowotwory u samców szczurów; FDA zaznacza, że ten mechanizm nie występuje
     u ludzi, ale prawo zakazuje każdego dodatku, który wywołuje raka u zwierząt.
@@ -33,24 +33,24 @@ assertions:
   - code: regulatory.eu_restricted
     certainty: yes
     kind: fact
-    grade: B
+    grade: A
     note:
-      en: "In the EU authorised only in cocktail cherries, candied cherries and Bigarreaux cherries."
-      pl: "W UE dopuszczony wyłącznie w wiśniach koktajlowych, kandyzowanych i typu Bigarreaux."
-    sources: [{ id: csh-wikipedia-erythrosine }]
+      en: "In the EU authorised only in cherries: up to 200 mg/kg in cocktail and candied cherries, and 150 mg/kg in Bigarreaux cherries in syrup and in cocktails."
+      pl: "W UE dopuszczony wyłącznie w wiśniach i czereśniach: do 200 mg/kg w koktajlowych i kandyzowanych oraz do 150 mg/kg w wiśniach Bigarreaux w syropie i koktajlach."
+    sources: [{ id: reg-1333-2008, locator: "Annex II, Part E, category 04.2.3 (consolidated text of 8 November 2026)" }]
   - code: origin.petrochemical_synthetic
     certainty: yes
     kind: fact
-    grade: B
+    grade: A
     note:
       en: "Made from resorcinol and phthalic anhydride, which give fluorescein, which is then iodinated; the JECFA specification limits leftover fluorescein and tri-iodoresorcinol. The FDA counts it among the petroleum-based certified colour additives. How it is made says nothing about safety by itself."
       pl: "Otrzymywany z rezorcynolu i bezwodnika ftalowego, z których powstaje fluoresceina, następnie jodowana; specyfikacja JECFA ogranicza pozostałości fluoresceiny i trijodorezorcynolu. FDA zalicza go do certyfikowanych barwników pochodzenia petrochemicznego. Sposób produkcji sam w sobie nie mówi nic o bezpieczeństwie."
-    sources: [{ id: csh-wikipedia-erythrosine }, { id: csh-jecfa-erythrosine-1993, locator: "Definition; Purity" }, { id: csh-fda-petroleum-dye-pledges }]
+    sources: [{ id: reg-231-2012, locator: "Annex, E 127, Definition" }, { id: csh-jecfa-erythrosine-1993, locator: "Definition; Purity" }, { id: csh-fda-petroleum-dye-pledges }]
 regulatory:
   - jurisdiction: EU
     status: restricted
-    conditions: { en: "Only in cocktail, candied and Bigarreaux cherries.", pl: "Wyłącznie w wiśniach koktajlowych, kandyzowanych i typu Bigarreaux." }
-    source: csh-wikipedia-erythrosine
+    conditions: { en: "Only in cherries: up to 200 mg/kg in cocktail and candied cherries, 150 mg/kg in Bigarreaux cherries in syrup and in cocktails.", pl: "Wyłącznie w wiśniach i czereśniach: do 200 mg/kg w koktajlowych i kandyzowanych, do 150 mg/kg w wiśniach Bigarreaux w syropie i koktajlach." }
+    source: reg-1333-2008
   - jurisdiction: US
     status: banned
     conditions: { en: "Food authorisation revoked on 15 January 2025 (Delaney Clause); food must comply by 15 January 2027, ingested drugs by 18 January 2028.", pl: "Dopuszczenie w żywności cofnięte 15 stycznia 2025 r. (klauzula Delaneya); żywność musi spełnić wymóg do 15 stycznia 2027 r., leki doustne do 18 stycznia 2028 r." }
@@ -66,5 +66,5 @@ reference_values:
 review_status: draft
 provenance: ai-drafted
 review_notes:
-  - "EU restriction to cherries rests on Wikipedia (citing EFSA 2011); Reg 1333/2008 Annex II was not opened. EFSA's 2011 re-evaluation (ADI 0.1 mg/kg bw) was not opened."
+  - "EU use read on 2026-12-23 in Reg 1333/2008 Annex II Part E, consolidated text of 8 November 2026; E 127 appears in no other food category. EFSA's 2011 re-evaluation (ADI 0.1 mg/kg bw) was not opened."
   - "Not a Southampton colour: no EU activity-and-attention warning."

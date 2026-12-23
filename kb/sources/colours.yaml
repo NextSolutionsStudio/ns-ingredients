@@ -80,6 +80,15 @@ sources:
     licence: "Cited, not reproduced"
     accessed: 2026-09-27
     note: "Reports HHS/FDA's 22 April 2025 announcement naming the six remaining US-approved synthetic dyes — including FD&C Yellow No. 5 (tartrazine, E102), Yellow No. 6 (Sunset Yellow FCF, E110) and Red No. 40 (Allura Red AC, E129) — collectively as 'petroleum-based synthetic dyes' targeted for voluntary phase-out by end of 2026. A US policy document, not an EU/EFSA source; cited only for the production-route fact, not for safety."
+  - id: col-reg-2018-1472
+    type: regulation
+    title: "Commission Regulation (EU) 2018/1472 amending Annex II to Regulation (EC) No 1333/2008 and the Annex to Regulation (EU) No 231/2012 as regards Cochineal, Carminic acid, Carmines (E 120)"
+    publisher: European Union
+    year: 2018
+    url: https://eur-lex.europa.eu/eli/reg/2018/1472/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Replaces the name 'E 120 Cochineal, Carminic acid, Carmines' with 'E 120 Carminic acid, Carmine' throughout Annex II, after EFSA's 2015 advice that the title should better reflect the material used, and rewrites the specification. Applies from 23 October 2019."
   - id: col-wikipedia-sunset-yellow
     type: reference
     title: "Sunset Yellow FCF"

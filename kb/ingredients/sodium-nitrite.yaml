@@ -9,17 +9,19 @@ names:
 functions: [preservative]
 summary:
   en: >-
-    A curing salt used in cured meats (ham, bacon, sausages) and some cheeses, mainly to stop
+    A curing salt used in cured meats (ham, bacon, sausages), mainly to stop
     Clostridium botulinum from growing and to fix the pink cured colour. Its drawback is the same
     reaction that makes it work: under heat and in the presence of amines/amides from meat proteins,
     nitrite can form nitrosamines, some of which are carcinogenic. EFSA weighed this in its 2017
-    re-evaluation and kept a restricted authorisation with maximum use levels rather than a ban.
+    re-evaluation. The EU keeps nitrite authorised in meat only, and since 9 October 2025 with lower
+    maximum levels.
   pl: >-
-    Sól peklująca stosowana w wędlinach (szynka, bekon, kiełbasy) i niektórych serach, głównie w celu
+    Sól peklująca stosowana w wędlinach (szynka, bekon, kiełbasy), głównie w celu
     zahamowania wzrostu Clostridium botulinum i utrwalenia różowej barwy peklowania. Jego wadą jest ta
     sama reakcja, która sprawia, że działa: pod wpływem ciepła i w obecności amin/amidów z białek mięsa
-    azotyn może tworzyć nitrozoaminy, z których część jest rakotwórcza. EFSA rozważyła to w reoocenie z
-    2017 r. i pozostawiła ograniczone dopuszczenie z maksymalnymi poziomami stosowania, a nie zakaz.
+    azotyn może tworzyć nitrozoaminy, z których część jest rakotwórcza. EFSA rozważyła to w reocenie z
+    2017 r. UE nadal dopuszcza azotyn wyłącznie w mięsie, a od 9 października 2025 r. obowiązują niższe
+    poziomy maksymalne.
 assertions:
   - code: origin.chemical_synthesis
     certainty: yes
@@ -43,9 +45,9 @@ assertions:
     kind: fact
     grade: A
     note:
-      en: "Authorised only in specific categories (mainly cured/processed meat and some cheeses), each with its own maximum ingoing/residual level (Reg 1333/2008 Annex II) — not a general-purpose preservative."
-      pl: "Dopuszczony jedynie w określonych kategoriach (głównie mięso peklowane/przetworzone oraz niektóre sery), każda z własnym maksymalnym poziomem dodawanym/resztkowym (Rozp. 1333/2008 Załącznik II) — nie jest konserwantem ogólnego zastosowania."
-    sources: [{ id: reg-1333-2008, locator: "Annex II" }]
+      en: "Authorised only in meat products and certain raw meat preparations, not as a general-purpose preservative. Since 9 October 2025 at most 80 mg/kg may be added to most of them (55 mg/kg if sterilised), and at most 45 mg/kg (25 mg/kg) may remain in the product on sale. Traditionally cured products have their own limits. All are counted as nitrite ion; the earlier limits, such as 150 mg/kg added, were counted as sodium nitrite, so the figures do not compare directly."
+      pl: "Dopuszczony wyłącznie w produktach mięsnych i niektórych surowych wyrobach mięsnych, a nie jako konserwant ogólnego zastosowania. Od 9 października 2025 r. do większości z nich wolno dodać najwyżej 80 mg/kg (55 mg/kg do sterylizowanych), a w produkcie w sprzedaży może pozostać najwyżej 45 mg/kg (25 mg/kg). Produkty peklowane tradycyjnie mają własne limity. Wszystkie wyraża się jako jon azotynowy; wcześniejsze limity, np. 150 mg/kg dodatku, wyrażano jako azotyn sodu, więc liczb nie można porównywać wprost."
+    sources: [{ id: reg-1333-2008, locator: "Annex II, Part E, categories 08.2 and 08.3.1 to 08.3.4.3 (consolidated text of 8 November 2026)" }]
 reference_values:
   - type: ADI
     value: 0.07
@@ -56,9 +58,21 @@ reference_values:
 regulatory:
   - jurisdiction: EU
     status: restricted
-    conditions: { en: "Authorised only in specific meat, fish and cheese categories with maximum ingoing/residual levels (Annex II); always used with sodium chloride, never alone.", pl: "Dopuszczony jedynie w określonych kategoriach mięsa, ryb i sera z maksymalnymi poziomami dodawanymi/resztkowymi (Załącznik II); stosowany zawsze z chlorkiem sodu, nigdy samodzielnie." }
+    conditions:
+      en: >-
+        Meat products and certain raw meat preparations only (Annex II). Since 9 October 2025, as nitrite ion: up to
+        80 mg/kg added and 45 mg/kg left in the product on sale; sterilised products 55 and 25 mg/kg; traditional
+        cured products either 30-105 mg/kg left, or 100-105 mg/kg added and 50 mg/kg left. For food use it may be
+        sold only mixed with salt or a salt substitute.
+      pl: >-
+        Wyłącznie produkty mięsne i niektóre surowe wyroby mięsne (Załącznik II). Od 9 października 2025 r., w
+        przeliczeniu na jon azotynowy: do 80 mg/kg dodatku i 45 mg/kg pozostałości w produkcie w sprzedaży; produkty
+        sterylizowane 55 i 25 mg/kg; produkty peklowane tradycyjnie albo 30-105 mg/kg pozostałości, albo 100-105
+        mg/kg dodatku i 50 mg/kg pozostałości. Do stosowania w żywności może być sprzedawany tylko w mieszance z solą
+        lub substytutem soli.
     source: reg-1333-2008
 review_status: draft
 provenance: ai-drafted
 review_notes:
-  - "Exact per-category Annex II maximum/residual levels not transcribed here (avoid a wrong number)."
+  - "Limits read on 2026-12-23 in Reg 1333/2008 Annex II Part E, consolidated text of 8 November 2026; the lower levels come from Reg (EU) 2023/2108. The product-by-product rows of 08.3.4 are summarised as ranges, not transcribed."
+  - "An earlier draft also named cheese and fish. Annex II Part E lists nitrites (E 249-250) in no cheese or fish category; those rows are for nitrates (E 251-252). Annex III separately allows E 250 in food enzyme preparations, with at most 0.01 mg/kg in the final food."
