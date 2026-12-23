@@ -86,23 +86,6 @@ rules:
         i z ostrzeżeniem „Chronić przed dziećmi”.
     since: "2015-06-01"
     source: exp-reg-1297-2014
-actions:
-  - text:
-      en: >-
-        Keep capsules in their original closed box, out of a child's reach and sight. About 60% of children get hold of one
-        that was taken out of its box.
-      pl: >-
-        Trzymaj kapsułki w oryginalnym, zamkniętym opakowaniu, poza zasięgiem i wzrokiem dziecka. Około 60% dzieci trafia na
-        kapsułkę wyjętą z opakowania.
-    source: exp-day-2019-capsules-review
-  - text:
-      en: >-
-        With a small child at home, consider powder or ordinary liquid: in an Italian study accidents with them were
-        much milder.
-      pl: >-
-        Przy małym dziecku w domu rozważ proszek lub zwykły płyn: we włoskim badaniu wypadki z nimi były znacznie
-        łagodniejsze.
-    source: exp-settimi-2018-pods
 priority:
   severity: 3
   exposure: 2

@@ -107,19 +107,6 @@ rules:
         Dozwolony w żywności, ale etykieta musi podawać nazwę „carmine” lub „cochineal extract”; ogólne „color added”
         nie wystarcza.
     source: exp-colours-cfr-73-100
-actions:
-  - text:
-      en: >-
-        If red foods or drinks have given you a reaction, look for E120, carmine, carminic acid or cochineal in the
-        ingredients. In the EU the colour must be listed by name or E number.
-      pl: >-
-        Jeśli po czerwonej żywności lub napoju wystąpiła u Ciebie reakcja, szukaj w składzie E120, karminu, kwasu
-        karminowego lub koszenili. W UE barwnik musi być podany z nazwy lub numeru E.
-    source: exp-colours-efsa-topic
-  - text:
-      en: In lipstick, eyeshadow and other cosmetics, the same dye is listed as CI 75470.
-      pl: W składzie szminek, cieni do powiek i innych kosmetyków ten sam barwnik to CI 75470.
-    source: exp-colours-reg-1223-2009
 ingredients: [carmine]
 priority:
   severity: 2

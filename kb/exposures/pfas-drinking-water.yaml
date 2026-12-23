@@ -112,30 +112,6 @@ rules:
         Limit 0,10 µg/l dla sumy 20 PFAS, zapisany w rozporządzeniu Ministra Zdrowia w sprawie jakości wody.
     since: "2026-06-24"
     source: exp-body-water-dzu-2026-748
-actions:
-  - text:
-      en: >-
-        Look up your water supplier's latest test results. In Poland it must make them available on its website or app
-        at least once a year.
-      pl: >-
-        Sprawdź najnowsze wyniki badań swojego dostawcy wody. W Polsce musi je udostępniać na stronie lub w aplikacji
-        co najmniej raz w roku.
-    source: exp-body-water-dzu-2026-605
-  - text:
-      en: >-
-        If local levels are high, an under-sink reverse osmosis filter is the most dependable option: it removed 94%
-        or more in a US test of home filters. Carbon filters averaged 73%, from none to all.
-      pl: >-
-        Jeśli lokalne poziomy są wysokie, najpewniejszy jest podzlewowy filtr z odwróconą osmozą: w amerykańskim
-        teście filtrów domowych usuwał co najmniej 94%. Filtry węglowe usuwały średnio 73%, od zera do całości.
-    source: exp-body-water-duke-pfas-filters
-  - text:
-      en: >-
-        Do not count on every filter jug. In a test of 12 jugs and 5 bottle filters, removal ranged from 31 to 99%.
-      pl: >-
-        Nie zakładaj, że każdy dzbanek z filtrem wystarczy. W teście 12 dzbanków i 5 butelek z filtrem skuteczność
-        wynosiła od 31 do 99%.
-    source: exp-body-water-zarebska-2025
 priority:
   severity: 3
   exposure: 2

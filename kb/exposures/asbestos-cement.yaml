@@ -121,23 +121,6 @@ rules:
         Właściciele muszą oceniać stan wyrobów z azbestem i co roku do 31 stycznia przesyłać aktualne informacje:
         osoby fizyczne do gminy, firmy, instytucje i samorządy do urzędu marszałkowskiego.
     source: exp-baza-azbestowa-howto
-actions:
-  - text:
-      en: Leave undamaged sheets alone. Do not saw, sand, scrape or drill them, and do not sweep up debris.
-      pl: Nieuszkodzone płyty zostaw w spokoju. Nie tnij ich, nie szlifuj, nie skrob ani nie wierć i nie zamiataj odłamków.
-    source: exp-epa-asbestos-home
-  - text:
-      en: Before renovating an older building, have suspect materials checked by a specialist.
-      pl: Przed remontem starszego budynku zleć specjaliście sprawdzenie podejrzanych materiałów.
-    source: exp-epa-asbestos-home
-  - text:
-      en: >-
-        For removal, ask the municipality about its programme and refunds, choose an experienced firm and check that the waste
-        goes to an authorised landfill.
-      pl: >-
-        Przy usuwaniu zapytaj w gminie o program i zwrot kosztów, wybierz doświadczoną firmę i sprawdź, czy odpady trafią na
-        uprawnione składowisko.
-    source: exp-baza-azbestowa-howto
 priority:
   severity: 4
   exposure: 1

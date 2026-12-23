@@ -101,22 +101,12 @@ rules:
   - jurisdiction: UK
     status: advice
     detail:
-      en: Anyone eating more than 90 g of red and processed meat a day (cooked weight) is advised to cut down to 70 g.
-      pl: Osobom jedzącym ponad 90 g mięsa czerwonego i przetworów dziennie (po obróbce) zaleca się zejść do 70 g.
+      en: >-
+        The NHS advises anyone eating more than 90 g of red and processed meat a day (cooked weight) to cut down to 70
+        g.
+      pl: >-
+        NHS zaleca osobom jedzącym ponad 90 g mięsa czerwonego i przetworów dziennie (po obróbce) zejść do 70 g.
     source: exp-food-nhs-meat
-actions:
-  - text:
-      en: Replace part of the red meat with poultry, fish, pulses or eggs.
-      pl: Część czerwonego mięsa zastąp drobiem, rybami, roślinami strączkowymi lub jajami.
-    source: exp-food-pacjent-diet
-  - text:
-      en: Boil, steam, stew or bake more often than you fry or grill.
-      pl: Częściej gotuj, duś i piecz, a rzadziej smaż i grilluj.
-    source: exp-food-pacjent-diet
-  - text:
-      en: On high heat, keep meat away from open flame, turn it often and cut off the charred parts.
-      pl: W wysokiej temperaturze trzymaj mięso z dala od płomienia, często je obracaj i odcinaj zwęglone części.
-    source: exp-food-nci-cooked-meat
 priority:
   severity: 3
   exposure: 4

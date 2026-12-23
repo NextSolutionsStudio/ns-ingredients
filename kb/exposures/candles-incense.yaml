@@ -85,11 +85,6 @@ claims:
         Nie ustalono, czy kadzidełka palone w domu powodują raka płuca. Przegląd objął siedem badań: w trzech ryzyko było wyższe,
         w trzech nie było związku, a w jednym było niższe.
     sources: [{ id: exp-seow-2016-incense, locator: "abstract" }]
-actions:
-  - text:
-      en: Air the room regularly when you burn candles or scented lamps.
-      pl: Gdy palisz świece lub lampki zapachowe, regularnie wietrz pokój.
-    source: exp-wki-scented-candles
 priority:
   severity: 2
   exposure: 2

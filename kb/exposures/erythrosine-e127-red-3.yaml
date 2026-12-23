@@ -117,14 +117,6 @@ rules:
       pl: Jeden z siedmiu barwników zakazanych w posiłkach szkolnych.
     since: "2025-08-01"
     source: exp-colours-wv-hb2354-2025
-actions:
-  - text:
-      en: >-
-        If you want to avoid it, look for E127 or erythrosine in the ingredients of cherries in syrup and candied
-        cherries.
-      pl: >-
-        Jeśli chcesz go unikać, szukaj E127 lub erytrozyny w składzie wiśni koktajlowych i kandyzowanych.
-    source: exp-colours-efsa-topic
 ingredients: [erythrosine]
 priority:
   severity: 1

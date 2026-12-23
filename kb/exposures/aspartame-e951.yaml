@@ -96,15 +96,6 @@ rules:
       pl: Dopuszczony od 1974 r., z limitem dziennym 50 mg na kg masy ciała. FDA nie zgadza się z klasyfikacją IARC.
     since: "1974"
     source: swm-fda-sweeteners
-actions:
-  - text:
-      en: >-
-        With phenylketonuria in the family, look for the words "source of phenylalanine", which EU labels must carry
-        when aspartame is present.
-      pl: >-
-        Jeśli ktoś w rodzinie ma fenyloketonurię, szukaj na etykiecie słów „źródło fenyloalaniny”. W UE muszą się one
-        znaleźć na produktach z aspartamem.
-    source: reg-1169-2011
 priority:
   severity: 1
   exposure: 3

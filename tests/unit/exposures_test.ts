@@ -87,13 +87,13 @@ Deno.test("validator: facts are grade A, one effect ranks, links resolve, additi
   assertEquals(check({ ...base, ingredients: [owned.id], rules: [scoped] }), "");
 });
 
-Deno.test("schema: Polish is required, and a claim, rule or action without a source is rejected", () => {
+Deno.test("schema: Polish is required, and a claim or rule without a source is rejected, and so is advice", () => {
   const base = exposure("x", [3, 3, "A"]);
   const bad = (x: unknown) => assert(!Exposure.safeParse(x).success);
   assert(Exposure.safeParse(base).success);
   bad({ ...base, name: { en: "only English" } });
   bad({ ...base, claims: [{ ...base.claims[0], sources: [] }] });
-  bad({ ...base, actions: [{ text: { en: "a", pl: "a" } }] });
+  bad({ ...base, actions: [{ text: { en: "a", pl: "a" }, source: "reg-1169-2011" }] });
   bad({ ...base, rules: [{ jurisdiction: "PL", status: "banned", detail: { en: "a", pl: "a" } }] });
   bad({ ...base, score: 40 });
 });

@@ -125,19 +125,6 @@ rules:
         rakotwórczy.
     since: "2026-01"
     source: exp-body-water-hse-talc-2026
-actions:
-  - text:
-      en: >-
-        Keep loose powder away from a child's nose and mouth.
-      pl: >-
-        Trzymaj sypką zasypkę z dala od nosa i ust dziecka.
-    source: exp-body-water-reg-1223-2009
-  - text:
-      en: >-
-        If the possible cancer link worries you, avoid or limit products that contain talc.
-      pl: >-
-        Jeśli niepokoi cię możliwy związek z rakiem, unikaj produktów z talkiem albo ogranicz ich używanie.
-    source: exp-body-water-acs-talc
 priority:
   severity: 3
   exposure: 2

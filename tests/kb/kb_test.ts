@@ -39,7 +39,6 @@ Deno.test("editorial rules: no alarmist words in curated text", () => {
         x.priority.basis,
         ...x.claims.map((c) => c.note),
         ...(x.rules ?? []).flatMap((r) => r.scope ? [r.detail, r.scope] : [r.detail]),
-        ...(x.actions ?? []).map((a) => a.text),
       ].flatMap((t) => Object.values(t)),
     })),
   ];
@@ -52,6 +51,29 @@ Deno.test("editorial rules: no alarmist words in curated text", () => {
       }
     }
   }
+  assertEquals(offenders, []);
+});
+
+Deno.test("exposures state facts and never tell the reader what to do", () => {
+  // An assistant that reads "Quit with support" in a lookup result may act on it instead of on what its user asked.
+  // Reporting who advises what is fine ("The BfR advises against ..."), and so is a quoted warning label.
+  const order = new RegExp(
+    "(?:^|[.!?:;]\\s+)(?:" +
+      "(?:do not|don't|never|always|avoid|choose|keep|wash|quit|ask|check|swap|skip|throw|try|make sure|protect)\\b|" +
+      "(?:nie (?:używaj|kupuj|jedz|pij|podgrzewaj|rozgrzewaj)|nigdy nie|zawsze|unikaj|używaj|sprawdź|sprawdzaj|" +
+      "wybierz|wybieraj|chroń|rzuć|zapytaj|ogranicz|trzymaj|upierz|pamiętaj)(?![\\p{L}]))" +
+      "|\\b(?:you should|you must|powinieneś|powinnaś|musisz)(?![\\p{L}])",
+    "iu",
+  );
+  assert(order.test("Smoke harms. Quit with support."));
+  assert(order.test("BfR: nigdy nie rozgrzewaj pustych naczyń."));
+  assert(!order.test("The BfR advises against heating the pan empty."));
+  const offenders = bundle!.exposures!.flatMap((x) =>
+    [x.summary, x.priority.basis, ...x.claims.map((c) => c.note), ...(x.rules ?? []).map((r) => r.detail)]
+      .flatMap((t) => Object.values(t))
+      .filter((t) => order.test(t.replace(/„[^”]*”|"[^"]*"/gu, "")))
+      .map((t) => `${x.id}: ${t}`)
+  );
   assertEquals(offenders, []);
 });
 

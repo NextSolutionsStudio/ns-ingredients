@@ -78,19 +78,6 @@ claims:
     sources:
       - { id: col-sweis-2018-citric-acid, locator: "Case reports 1-4; Discussion" }
       - { id: reg-231-2012, locator: "Annex, E 330" }
-actions:
-  - text:
-      en: Have acidic drinks less often, use a straw, and do not hold them or swish them in your mouth.
-      pl: Pij kwaśne napoje rzadziej, używaj słomki i nie trzymaj ich ani nie płucz nimi ust.
-    source: exp-drinks-ada-dietary-acids
-  - text:
-      en: Afterwards rinse your mouth with water, drink milk or eat a piece of cheese.
-      pl: Potem przepłucz usta wodą, wypij mleko albo zjedz kawałek sera.
-    source: exp-drinks-ada-dietary-acids
-  - text:
-      en: Wait an hour before brushing your teeth, so that saliva can wash away the acid.
-      pl: Odczekaj godzinę, zanim umyjesz zęby, żeby ślina zdążyła usunąć kwas.
-    source: exp-drinks-ada-dietary-acids
 priority:
   severity: 2
   exposure: 4

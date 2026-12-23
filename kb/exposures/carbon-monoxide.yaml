@@ -91,23 +91,6 @@ rules:
       pl: Ten sam obowiązek dla mieszkań użytkowanych już 23 grudnia 2024 r.
     since: "2030-01-01"
     source: exp-dzu-2024-1716
-actions:
-  - text:
-      en: Fit a carbon monoxide detector in every room where fuel is burned, and test it regularly.
-      pl: Zamontuj czujkę tlenku węgla w każdym pomieszczeniu, w którym spala się paliwo, i regularnie ją testuj.
-    source: exp-rcb-czad
-  - text:
-      en: Have the flue and the gas installation inspected at least once a year.
-      pl: Co najmniej raz w roku zleć przegląd komina i instalacji gazowej.
-    source: exp-rcb-czad
-  - text:
-      en: Never cover ventilation grilles, and never heat a room with a gas cooker or oven.
-      pl: Nie zasłaniaj kratek wentylacyjnych i nie ogrzewaj mieszkania kuchenką ani piekarnikiem gazowym.
-    source: exp-rcb-czad
-  - text:
-      en: If you suspect it, get into fresh air at once, warn the others and call 112. Do not go back in.
-      pl: Przy podejrzeniu zatrucia natychmiast wyjdź na świeże powietrze, ostrzeż innych i zadzwoń pod 112. Nie wracaj.
-    source: exp-rcb-czad
 priority:
   severity: 5
   exposure: 2

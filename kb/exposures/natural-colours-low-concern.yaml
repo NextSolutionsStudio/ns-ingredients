@@ -134,15 +134,6 @@ rules:
         Kurkuma, beta-karoten, papryka, proszek z buraka i barwniki z winogron są dozwolone w żywności bez badania
         każdej partii, wymaganego dla barwników syntetycznych.
     source: exp-colours-fda-color-summary
-actions:
-  - text:
-      en: >-
-        To see what colours a product, read the ingredient list. In the EU every added colour must appear there by name
-        or E number.
-      pl: >-
-        Aby sprawdzić, co barwi produkt, przeczytaj skład. W UE każdy dodany barwnik musi być podany z nazwy lub numeru
-        E.
-    source: exp-colours-efsa-topic
 ingredients: [carotenes, beetroot-red, paprika-extract]
 priority:
   severity: 1

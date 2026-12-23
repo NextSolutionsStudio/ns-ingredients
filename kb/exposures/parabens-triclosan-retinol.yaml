@@ -158,25 +158,6 @@ rules:
         Nie wolno wytwarzać ani sprzedawać kosmetyków z celowo dodanymi tymi dwoma parabenami.
     since: "2025-01-01"
     source: exp-body-water-ca-hsc-108980
-actions:
-  - text:
-      en: >-
-        Do not put leave-on creams with butyl- or propylparaben on a baby's nappy area.
-      pl: >-
-        Nie nakładaj niespłukiwanych kremów z butylo- lub propyloparabenem na okolicę pieluszkową niemowlęcia.
-    source: exp-body-water-reg-1004-2014
-  - text:
-      en: >-
-        If you take vitamin A supplements, count creams with retinol towards your daily intake.
-      pl: >-
-        Jeśli bierzesz suplementy z witaminą A, wliczaj kremy z retinolem do dziennego spożycia.
-    source: exp-body-water-reg-2024-996
-  - text:
-      en: >-
-        Wash your hands with plain soap. Antibacterial soap has not been shown to protect better.
-      pl: >-
-        Myj ręce zwykłym mydłem. Nie wykazano, by mydło antybakteryjne chroniło lepiej.
-    source: exp-body-water-fda-soap
 priority:
   severity: 1
   exposure: 2

@@ -102,15 +102,6 @@ rules:
         znakiem weterynaryjnym: PL, numer zakładu, IW.
     since: "2014-12-20"
     source: exp-food-dzu-2018-1102
-actions:
-  - text:
-      en: On traditionally smoked meat, look for a square veterinary mark with the letters IW. It means that the higher limit applies.
-      pl: Na mięsie wędzonym tradycyjnie szukaj kwadratowego znaku weterynaryjnego z literami IW. Oznacza on, że wyrób korzysta z wyższego limitu.
-    source: exp-food-dzu-2018-1102
-  - text:
-      en: Take the casing off smoked sausage before eating it.
-      pl: Przed jedzeniem zdejmij osłonkę z wędzonej kiełbasy.
-    source: exp-food-kowalska-2025
 priority:
   severity: 3
   exposure: 3

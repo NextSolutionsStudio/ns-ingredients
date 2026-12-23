@@ -86,15 +86,6 @@ rules:
         FDA dopuszcza go jako zamiennik cukru. W 2023 r. przeanalizowała doniesienia o sercu i uznała, że badania
         obserwacyjne nie dowodzą związku przyczynowego.
     source: swm-fda-sweeteners
-actions:
-  - text:
-      en: >-
-        Count erythritol from all foods: EFSA's acceptable daily intake is 0.5 g per kg of body weight, so 35 g at 70
-        kg.
-      pl: >-
-        Licz erytrytol ze wszystkich produktów: dopuszczalne dzienne spożycie według EFSA to 0,5 g na kg masy ciała,
-        czyli 35 g przy 70 kg.
-    source: swt-efsa-erythritol-2023
 priority:
   severity: 3
   exposure: 2

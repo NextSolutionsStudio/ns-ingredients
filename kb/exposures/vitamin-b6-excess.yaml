@@ -108,19 +108,6 @@ rules:
       pl: Suplement nie może dostarczać więcej niż 21 mg dziennie. Ministerstwo zamierza obniżyć ten poziom zgodnie z opinią EFSA.
     since: "2018-10-01"
     source: exp-kitchen-lareb-b6-2024
-actions:
-  - text:
-      en: Add up the vitamin B6 from every supplement you take. The 12 mg limit covers all sources together.
-      pl: Zsumuj witaminę B6 ze wszystkich suplementów. Limit 12 mg obejmuje łącznie wszystkie źródła.
-    source: exp-kitchen-gis-2-2024
-  - text:
-      en: >-
-        Check the daily portion on the label: Poland's advisory panel on supplements sets 6 mg as the maximum for
-        adults.
-      pl: >-
-        Sprawdź na etykiecie porcję dzienną: polski Zespół do spraw Suplementów Diety przyjął dla dorosłych maksimum 6
-        mg.
-    source: exp-kitchen-gis-2-2024
 priority:
   severity: 3
   exposure: 2

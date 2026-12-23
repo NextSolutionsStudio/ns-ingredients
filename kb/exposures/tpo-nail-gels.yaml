@@ -91,21 +91,6 @@ rules:
         Niedozwolony w żadnym kosmetyku, bez okresu na wyprzedaż. Salony nie mogą używać starych zapasów u klientów.
     since: "2025-09-01"
     source: exp-body-water-ec-tpo-qa
-actions:
-  - text:
-      en: >-
-        Ask your salon whether its gels are free of trimethylbenzoyl diphenylphosphine oxide (TPO). Salons should
-        check the ingredient lists and stop using gels that contain it.
-      pl: >-
-        Zapytaj w salonie, czy żele nie zawierają trimethylbenzoyl diphenylphosphine oxide (TPO). Salony powinny
-        sprawdzić składy i przestać używać żeli z tą substancją.
-    source: exp-body-water-hpra-tpo
-  - text:
-      en: >-
-        Keep uncured product off the skin around the nail. This lowers the chance of an allergy.
-      pl: >-
-        Nie dopuszczaj, by nieutwardzony produkt dotykał skóry wokół paznokcia. To zmniejsza ryzyko alergii.
-    source: exp-body-water-fda-nails
 priority:
   severity: 2
   exposure: 2

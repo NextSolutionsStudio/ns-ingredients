@@ -194,10 +194,8 @@ function exposureHead({ entry: x, rank }: RankedExposure, lang: Lang) {
     priority: {
       severity: x.priority.severity,
       exposure: x.priority.exposure,
-      ease: x.priority.ease,
       grade: claim.grade,
       ...(claim.population ? { population: claim.population } : {}),
-      basis: t(x.priority.basis, lang)!,
       kind: "estimate" as const,
     },
     review_status: x.review_status,
@@ -250,7 +248,6 @@ export function presentExposure(
       ...(r.since ? { since: r.since } : {}),
       source: cite(r.source),
     })),
-    actions: (x.actions ?? []).map((a) => ({ text: t(a.text, lang)!, source: cite(a.source) })),
     ingredients,
     review_notes: x.review_notes ?? [],
     sources: sourceSummaries(index, cited),
@@ -777,8 +774,7 @@ export function createApp(deps: AppDeps) {
       method: "get",
       path: "/v1/exposures/{id}",
       tags: ["everyday exposures"],
-      summary:
-        "One everyday exposure: cited claims, rules by jurisdiction, what to do, and why it ranks where it does",
+      summary: "One everyday exposure: cited claims, rules by jurisdiction, and why it ranks where it does",
       security,
       request: {
         params: z.object({

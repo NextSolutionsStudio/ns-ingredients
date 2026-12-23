@@ -397,10 +397,8 @@ export const ExposuresQuery = z.object({
 const ExposurePriority = z.object({
   severity: z.number().int().min(1).max(5),
   exposure: z.number().int().min(1).max(5),
-  ease: z.number().int().min(1).max(5),
   grade: Grade,
   population: z.array(z.string()).optional(),
-  basis: z.string(),
   kind: z.literal("estimate"),
 }).openapi({
   description:
@@ -453,7 +451,6 @@ export const Exposure = z.object({
     since: z.string().optional(),
     source: z.string(),
   })),
-  actions: z.array(z.object({ text: z.string(), source: z.string() })),
   ingredients: z.array(z.object({
     id: z.string(),
     name: z.string(),

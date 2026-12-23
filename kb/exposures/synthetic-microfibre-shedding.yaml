@@ -88,19 +88,6 @@ rules:
         Ustawa wymaga od 1 stycznia 2025 r. filtra na plastikowe mikrowłókna lub innego rozwiązania. W październiku
         2026 r. nadal jej nie stosowano, bo nie wydano rozporządzenia wykonawczego.
     source: exp-fr-microfibre-filter-2026
-actions:
-  - text:
-      en: >-
-        Wash synthetics in a microfibre bag or fit an external filter. In one test the best bag cut fibres in the
-        wastewater by about 54% and the best filter by about 78%.
-      pl: >-
-        Syntetyki pierz w worku na mikrowłókna albo zamontuj zewnętrzny filtr. W jednym teście najlepszy worek
-        zmniejszył ilość włókien w ściekach o około 54%, a najlepszy filtr o około 78%.
-    source: exp-napper-microfibre-devices-2020
-  - text:
-      en: "Prefer dense, smooth woven synthetics to loose, fluffy knits."
-      pl: "Zamiast luźnych, puszystych dzianin wybieraj gęste, gładkie tkaniny syntetyczne."
-    source: exp-de-falco-air-2020
 priority:
   severity: 1
   exposure: 5

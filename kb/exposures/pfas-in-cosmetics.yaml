@@ -102,13 +102,6 @@ rules:
         Nie wolno wytwarzać ani sprzedawać kosmetyków z jakimikolwiek celowo dodanymi PFAS.
     since: "2025-01-01"
     source: exp-body-water-ca-hsc-108981-5
-actions:
-  - text:
-      en: >-
-        To avoid added PFAS, read the ingredient list: look for PTFE and for names containing "perfluoro".
-      pl: >-
-        Aby unikać dodawanych PFAS, czytaj skład: szukaj PTFE i nazw zawierających „perfluoro”.
-    source: exp-body-water-fda-pfas-cosmetics
 priority:
   severity: 2
   exposure: 2

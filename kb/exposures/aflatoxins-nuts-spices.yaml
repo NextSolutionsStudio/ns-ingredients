@@ -96,19 +96,6 @@ rules:
         większość orzechów 2 / 4, orzechy laskowe i brazylijskie 5 / 10, migdały i pistacje 8 / 10, suszone figi 6 / 10,
         chili, papryka, pieprz, gałka muszkatołowa, kurkuma i imbir 5 / 10.
     source: exp-food-reg-2023-915
-actions:
-  - text:
-      en: Look through nuts and dried figs and throw away any that are mouldy, discoloured or shrivelled.
-      pl: Przeglądaj orzechy i suszone figi, a spleśniałe, przebarwione i pomarszczone wyrzucaj.
-    source: exp-food-who-mycotoxins
-  - text:
-      en: Store them dry and cool, and do not keep them for long.
-      pl: Przechowuj je w suchym i chłodnym miejscu i nie trzymaj długo.
-    source: exp-food-who-mycotoxins
-  - text:
-      en: Buy fresh, in small amounts, and do not store spices for years.
-      pl: Kupuj świeże i w małych ilościach, a przypraw nie trzymaj latami.
-    source: exp-food-bfr-mould
 priority:
   severity: 3
   exposure: 2

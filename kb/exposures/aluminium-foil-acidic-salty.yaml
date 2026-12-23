@@ -88,25 +88,14 @@ rules:
   - jurisdiction: DE
     status: advice
     detail:
-      en: "BfR: do not prepare or store food, above all acidic or salty food, in uncoated aluminium dishes or foil."
+      en: >-
+        The BfR advises against preparing or storing food, above all acidic or salty food, in uncoated aluminium
+        dishes or foil.
       pl: >-
-        BfR: nie przygotowuj ani nie przechowuj żywności, zwłaszcza kwaśnej lub słonej, w aluminiowych naczyniach bez powłoki ani
-        w folii.
+        BfR odradza przygotowywanie i przechowywanie żywności, zwłaszcza kwaśnej lub słonej, w aluminiowych naczyniach
+        bez powłoki i w folii.
     since: "2019-11"
     source: exp-kitchen-bfr-aluminium-2019
-actions:
-  - text:
-      en: Keep acidic and salty food (tomato, lemon, vinegar, pickles, salted fish) out of bare aluminium foil and trays.
-      pl: Nie trzymaj kwaśnego i słonego jedzenia (pomidory, cytryna, ocet, kiszonki, solone ryby) w folii ani na tackach z gołego aluminium.
-    source: exp-kitchen-ncez-grill
-  - text:
-      en: Grill marinated meat on a reusable steel tray instead of a disposable aluminium one.
-      pl: Marynowane mięso grilluj na stalowej tacce wielokrotnego użytku zamiast na jednorazowej aluminiowej.
-    source: exp-kitchen-ncez-grill
-  - text:
-      en: Do not keep food warm for long in uncoated trays; coated trays or other materials release less.
-      pl: Nie trzymaj długo ciepłego jedzenia w tackach bez powłoki; wybierz tacki powlekane lub z innego materiału.
-    source: exp-kitchen-bfr-trays-2017
 priority:
   severity: 2
   exposure: 3

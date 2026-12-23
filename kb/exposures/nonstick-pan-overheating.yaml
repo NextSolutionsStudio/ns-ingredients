@@ -109,38 +109,24 @@ rules:
   - jurisdiction: DE
     status: advice
     detail:
-      en: "BfR: never heat PTFE-coated cookware empty, and do not use it over the open flame of a gas or charcoal grill."
+      en: >-
+        The BfR advises against heating PTFE-coated cookware empty and against using it over the open flame of a gas
+        or charcoal grill.
       pl: >-
-        BfR: nigdy nie rozgrzewaj pustych naczyń z powłoką PTFE i nie używaj ich nad otwartym ogniem grilla gazowego lub węglowego.
+        BfR odradza rozgrzewanie pustych naczyń z powłoką PTFE i używanie ich nad otwartym ogniem grilla gazowego lub
+        węglowego.
     since: "2025-02-07"
     source: exp-kitchen-bfr-ptfe-2025
-actions:
-  - text:
-      en: Do not heat a non-stick pan empty. Put food or water in before you turn up the heat.
-      pl: Nie rozgrzewaj pustej patelni nieprzywierającej. Zanim zwiększysz moc, włóż jedzenie lub wlej wodę.
-    source: exp-kitchen-bfr-ptfe-2025
-  - text:
-      en: Use it on low to medium heat and sear in cast iron or stainless steel.
-      pl: Używaj jej na małym i średnim ogniu, a do mocnego obsmażania weź żeliwo lub stal nierdzewną.
-    source: exp-kitchen-ncpc-fume-fever
-  - text:
-      en: Keep pet birds out of the kitchen and air the room while you cook.
-      pl: Nie trzymaj ptaków w kuchni i wietrz ją podczas gotowania.
-    source: exp-kitchen-ncpc-fume-fever
-  - text:
-      en: If a pan has overheated, turn off the heat, open the windows and leave the room with your pets.
-      pl: Jeśli patelnia się przegrzała, wyłącz palnik, otwórz okna i wyjdź z pomieszczenia razem ze zwierzętami.
-    source: exp-kitchen-ncpc-fume-fever
 priority:
   severity: 1
   exposure: 2
   ease: 5
   basis:
     en: >-
-      The illness is short and rare, and it takes an overheated pan. Never heating it empty prevents nearly all of it.
+      The illness is short and rare, and it takes an overheated pan. Nearly all of it comes from pans heated empty.
     pl: >-
-      Choroba jest krótka i rzadka, a wywołuje ją dopiero przegrzana patelnia. Prawie zawsze wystarczy nie rozgrzewać jej na
-      pusto.
+      Choroba jest krótka i rzadka, a wywołuje ją dopiero przegrzana patelnia. Prawie zawsze chodzi o naczynie
+      rozgrzane na pusto.
 review_status: draft
 provenance: ai-drafted
 review_notes:

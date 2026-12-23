@@ -88,15 +88,6 @@ rules:
         zdaniem pomóc ograniczyć tycie w krótkim i średnim okresie, ale nie jest ani niezbędna, ani jedyna.
     since: "2025-04-02"
     source: exp-drinks-sacn-nss-2025
-actions:
-  - text:
-      en: Make the whole diet less sweet. Choose unsweetened drinks and food, or food that is naturally sweet, such as fruit.
-      pl: Ogranicz słodki smak w całej diecie. Wybieraj niesłodzone napoje i jedzenie albo produkty naturalnie słodkie, np. owoce.
-    source: who-nss-guideline-2023
-  - text:
-      en: If zero drinks help you give up sugary ones, treat them as an option for a while, not as a must.
-      pl: Jeśli napoje zero pomagają Ci odstawić słodzone cukrem, traktuj je jako rozwiązanie na jakiś czas, a nie konieczność.
-    source: exp-drinks-sacn-nss-2025
 priority:
   severity: 3
   exposure: 3

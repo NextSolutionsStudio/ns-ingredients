@@ -170,23 +170,23 @@ layer is separate from label analysis: `POST /v1/analyze` never reads it, and no
 
 **Claims.** Each entry has cited claims with the same certainty, kind and grade as an ingredient's, on four topics:
 where the exposure comes from, what it does, the dose, and what is commonly believed but not shown (there, `certainty`
-answers the belief: `no` means the evidence speaks against it). Rules and advice cite their source too. Facts are always
-grade A.
+answers the belief: `no` means the evidence speaks against it). Rules cite their source too. Facts are always grade A.
+Entries describe; they do not tell the reader what to do. An authority's advice is reported as that body's.
 
-**What the order rests on.** Three estimates and one grade, all returned with the entry:
+**What the order rests on.** Two estimates and one grade, all returned with the entry:
 
 | Part | Meaning | Weight |
 |---|---|---|
 | `severity` | 1: no harm shown at real doses, or minor · 2: mild but lasting, or an allergy in a minority · 3: a plausible modest rise in chronic disease · 4: established serious harm, such as cancer or organ damage, at realistic doses · 5: can kill or cause severe acute harm | 0.5 · 2 · 4 · 8 · 16 |
 | `exposure` | How often a typical adult in Poland meets it at a dose that matters: 1 rare, 3 weekly, 5 daily for nearly everyone | 1 to 5 |
 | `grade` | The evidence grade of the one effect claim the severity is about (`ranks: true` in the YAML) | A 1 · B 0.85 · C 0.65 · D 0.35 |
-| `ease` | How much one habit removes: 1 little, 5 most of it. Returned for filtering; it does not affect the order | none |
 
 Entries are sorted by severity weight × exposure × grade weight. Ties share a rank.
 
 **How to read it.**
 
-- **Severity, exposure and ease are our editorial estimates** (`kind: "estimate"`), with a written `basis`. The
+- **Severity and exposure are our editorial estimates** (`kind: "estimate"`). The reason for each is written in the
+  entry's YAML (`basis`), with a 1 to 5 note of how much one habit removes (`ease`); the API returns neither. The
   weights are a choice too: each severity step counts about twice the one below. A reader with other weights can
   re-sort from the parts.
 - **It is not a personal risk.** It describes a typical adult in Poland. When the effect concerns only some people, such

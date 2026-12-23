@@ -110,15 +110,6 @@ rules:
         Sklejka liściasta, MDF i płyta wiórowa oraz wyroby z nich muszą mieć certyfikat zgodności z federalnymi normami emisji.
     since: "2018-06-01"
     source: exp-epa-composite-wood
-actions:
-  - text:
-      en: Air the home more than usual after bringing in new furniture or panels.
-      pl: Po wniesieniu nowych mebli lub płyt wietrz mieszkanie częściej niż zwykle.
-    source: exp-epa-formaldehyde-protect
-  - text:
-      en: Keep the room cool and not too humid. Heat speeds up the release.
-      pl: Utrzymuj umiarkowaną temperaturę i niezbyt wysoką wilgotność. Ciepło przyspiesza uwalnianie gazu.
-    source: exp-epa-formaldehyde-protect
 priority:
   severity: 2
   exposure: 4

@@ -112,23 +112,6 @@ rules:
         listę alergenów zapachowych.
     since: "2029-09-23"
     source: exp-reg-2026-405
-actions:
-  - text:
-      en: >-
-        Clean with liquid on a cloth rather than a spray. In a large European study weekly spray use was linked with
-        new asthma symptoms, and products that are not sprayed were not.
-      pl: >-
-        Do sprzątania używaj płynu na ściereczce zamiast sprayu. W dużym europejskim badaniu z nowymi objawami astmy
-        wiązało się cotygodniowe używanie sprayów, a produktów nierozpylanych nie.
-    source: exp-zock-2007-sprays
-  - text:
-      en: Use cleaners diluted where possible, air the room during and after cleaning, and take used cloths out of it.
-      pl: W miarę możliwości rozcieńczaj środki, wietrz w trakcie sprzątania i po nim oraz wynoś z pokoju użyte ściereczki.
-    source: exp-singer-2006-fresheners
-  - text:
-      en: Do not run an ozone generator in a room people are using.
-      pl: Nie włączaj generatora ozonu w pomieszczeniu, w którym przebywają ludzie.
-    source: exp-epa-ozone-generators
 priority:
   severity: 3
   exposure: 3

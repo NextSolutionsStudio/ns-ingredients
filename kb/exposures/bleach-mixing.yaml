@@ -85,15 +85,6 @@ rules:
         Produkty dla konsumentów zawierające ponad 1% aktywnego chloru muszą mieć napis „Uwaga! Nie stosować razem z innymi
         produktami. Może wydzielać niebezpieczne gazy (chlor)”.
     source: exp-air-home-clp-annex-ii
-actions:
-  - text:
-      en: 'Do not use a product with this warning (EUH206: "Do not use together with other products") with any other cleaner.'
-      pl: 'Środka z ostrzeżeniem EUH206 („Nie stosować razem z innymi produktami”) nie łącz z żadnym innym preparatem.'
-    source: exp-ec-hazard-statements-pl
-  - text:
-      en: Open the windows while cleaning, and stop for a break as soon as you feel unwell.
-      pl: Podczas sprzątania otwórz okna, a gdy tylko poczujesz się źle, przerwij i odpocznij.
-    source: exp-chop-household-cleaners
 priority:
   severity: 3
   exposure: 2

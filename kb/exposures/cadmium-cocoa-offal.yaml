@@ -113,23 +113,6 @@ rules:
         Federalny Instytut Oceny Ryzyka zaleca podroby z dziczyzny nie częściej niż co dwa–trzy tygodnie, wątroby z
         dzika wcale, a grzyby leśne przy regularnym jedzeniu najwyżej 200–250 g tygodniowo.
     source: exp-food-bfr-cadmium
-actions:
-  - text:
-      en: Vary what you eat, so that no single source dominates.
-      pl: Jedz różnorodnie, żeby żadne pojedyncze źródło nie dominowało.
-    source: exp-food-bfr-cadmium
-  - text:
-      en: >-
-        Have offal from game and wild mushrooms only now and then, and skip wild boar liver.
-      pl: >-
-        Podroby z dziczyzny i grzyby leśne jedz tylko od czasu do czasu, a wątroby z dzika unikaj.
-    source: exp-food-bfr-cadmium
-  - text:
-      en: >-
-        Not smoking matters here too: smoking can add as much cadmium to the body as the whole diet.
-      pl: >-
-        Niepalenie też ma tu znaczenie: palenie może dostarczyć organizmowi tyle kadmu, co cała dieta.
-    source: exp-food-efsa-cadmium-2009
 priority:
   severity: 3
   exposure: 4

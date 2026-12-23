@@ -123,21 +123,6 @@ rules:
         Na liście dozwolonych barwników spożywczych, z wyjątkiem Irlandii Północnej, gdzie producenci żywności nie
         mogą go używać od 7 sierpnia 2022 r.
     source: exp-colours-uk-approved-additives
-actions:
-  - text:
-      en: >-
-        Check imported sweets and food supplements for "titanium dioxide" or E171: EU reports still list it there, in
-        supplements made in the EU as well.
-      pl: >-
-        Sprawdzaj importowane słodycze i suplementy diety pod kątem „titanium dioxide”, dwutlenku tytanu lub E171:
-        unijne raporty nadal je tam wykazują, także w suplementach wyprodukowanych w UE.
-    source: exp-colours-acn-2026-04
-  - text:
-      en: >-
-        Toothpaste may contain it too, listed as CI 77891. If you prefer to swallow less, choose one without it.
-      pl: >-
-        Może być też w paście do zębów, jako CI 77891. Jeśli wolisz połykać go mniej, wybierz pastę bez niego.
-    source: exp-colours-reg-1223-2009
 ingredients: [titanium-dioxide]
 priority:
   severity: 3

@@ -115,22 +115,6 @@ rules:
       pl: "Najwyżej 30 mg/kg każdej z soli w odzieży, obuwiu i tekstyliach o podobnym kontakcie ze skórą."
     since: "2020-11-01"
     source: exp-reg-2018-1513
-actions:
-  - text:
-      en: Buy from shops based in the EU and look for an independent label such as the EU Ecolabel.
-      pl: "Kupuj w sklepach z siedzibą w UE i szukaj niezależnych oznaczeń, na przykład Ecolabel UE."
-    source: exp-textiles-chemtrust-2025
-  - text:
-      en: "The OEKO-TEX STANDARD 100 label is stricter than the law here: 20 mg/kg for each amine."
-      pl: "Znak OEKO-TEX STANDARD 100 jest tu ostrzejszy niż prawo: 20 mg/kg dla każdej aminy."
-    source: exp-oeko-tex-100-2026
-  - text:
-      en: >-
-        Wash new clothes before wearing them. That can considerably reduce residues that are not bound to the fibre.
-      pl: >-
-        Upierz nowe ubrania przed założeniem. To może wyraźnie zmniejszyć ilość pozostałości, które nie są związane z
-        włóknem.
-    source: exp-textiles-bfr-faq-2026
 priority:
   severity: 3
   exposure: 1

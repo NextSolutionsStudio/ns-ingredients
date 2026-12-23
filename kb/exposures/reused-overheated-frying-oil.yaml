@@ -98,19 +98,6 @@ rules:
         laboratoryjnym.
     since: "2012-10-19"
     source: exp-kitchen-dzu-2012-1096
-actions:
-  - text:
-      en: Keep the oil below 175 °C and skim out the crumbs, as EU rules require of restaurants.
-      pl: Nie przekraczaj 175 °C i zbieraj okruchy z oleju, tak jak przepisy UE nakazują restauracjom.
-    source: exp-food-reg-2017-2158
-  - text:
-      en: Change frying oil often. Fresh oil slows the breakdown.
-      pl: Często wymieniaj olej do smażenia. Świeży olej spowalnia rozkład.
-    source: exp-food-bazina-2025
-  - text:
-      en: Do not fry in linseed oil; it starts to break down at around 100 °C.
-      pl: Nie smaż na oleju lnianym; rozkłada się już w około 100 °C.
-    source: exp-kitchen-ncez-linseed
 priority:
   severity: 2
   exposure: 3

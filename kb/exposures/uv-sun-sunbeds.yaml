@@ -64,11 +64,11 @@ claims:
     grade: A
     note:
       en: >-
-        Protect skin and eyes when the UV index is 3 or higher. At 8 and above, stay out of the midday sun if you can.
-        A little sun has a benefit: it lets skin make vitamin D.
+        Protection for skin and eyes is advised from a UV index of 3, and staying out of the midday sun from 8. A
+        little sun has a benefit: it lets skin make vitamin D.
       pl: >-
-        Chroń skórę i oczy, gdy indeks UV wynosi 3 lub więcej. Przy wartości 8 i wyższej w miarę możliwości unikaj
-        słońca w południe. Niewielka ilość słońca ma też zaletę: umożliwia wytwarzanie witaminy D w skórze.
+        Ochronę skóry i oczu zaleca się od indeksu UV 3, a unikanie słońca w południe od 8. Niewielka ilość słońca ma
+        też zaletę: umożliwia wytwarzanie witaminy D w skórze.
     sources:
       - { id: exp-body-water-who-uv, locator: "Key facts; Vitamin D production" }
       - { id: exp-body-water-ecac-sun, locator: "Rysunek 1" }
@@ -79,10 +79,10 @@ claims:
     note:
       en: >-
         A sunbed tan does not prepare skin for the sun, and sunbeds are not a sensible way to get vitamin D. Sunscreen
-        is for skin you cannot cover, not for staying out longer.
+        is advised for skin that clothing cannot cover, not as a way to stay out longer.
       pl: >-
         Opalenizna z solarium nie przygotowuje skóry na słońce, a solarium nie jest rozsądnym sposobem na witaminę D.
-        Krem z filtrem służy do ochrony skóry, której nie da się zakryć, a nie do wydłużania pobytu na słońcu.
+        Krem z filtrem zaleca się na skórę, której nie da się zakryć, a nie po to, by dłużej przebywać na słońcu.
     sources:
       - { id: exp-body-water-ecac-sun, locator: "Nigdy nie korzystaj z solarium" }
       - { id: exp-body-water-who-uv, locator: "Protective measures" }
@@ -91,11 +91,11 @@ rules:
     status: advice
     detail:
       en: >-
-        European Code Against Cancer, 5th edition: avoid too much sun, especially for children, use sun protection and
-        never use sunbeds.
+        The European Code Against Cancer, 5th edition, advises against too much sun, especially for children, and
+        against any use of sunbeds. It recommends sun protection.
       pl: >-
-        Europejski kodeks walki z rakiem, wydanie piąte: unikaj nadmiaru słońca, szczególnie u dzieci, stosuj ochronę
-        i nigdy nie korzystaj z solarium.
+        Europejski kodeks walki z rakiem, wydanie piąte, odradza nadmiar słońca, szczególnie u dzieci, i jakiekolwiek
+        korzystanie z solarium. Zaleca ochronę przed słońcem.
     since: "2025"
     source: exp-body-water-ecac-sun
   - jurisdiction: PL
@@ -124,34 +124,6 @@ rules:
         zakazane.
     since: "2018-02-16"
     source: exp-body-water-dzu-2017-2111
-actions:
-  - text:
-      en: >-
-        Do not use sunbeds at any age.
-      pl: >-
-        Nie korzystaj z solarium w żadnym wieku.
-    source: exp-body-water-ecac-sun
-  - text:
-      en: >-
-        When the UV index is 3 or more, seek shade and wear loose clothing, a wide-brimmed hat and UV-filter
-        sunglasses.
-      pl: >-
-        Przy indeksie UV 3 lub wyższym szukaj cienia, noś luźne ubranie, kapelusz z szerokim rondem i okulary z
-        filtrem UV.
-    source: exp-body-water-ecac-sun
-  - text:
-      en: >-
-        On skin you cannot cover, use sunscreen: at least SPF 15 day to day and at least SPF 30 on sunny holidays.
-      pl: >-
-        Na skórę, której nie da się zakryć, stosuj krem z filtrem: na co dzień co najmniej SPF 15, a na słonecznych
-        wakacjach co najmniej SPF 30.
-    source: exp-body-water-ecac-sun
-  - text:
-      en: >-
-        Keep children in the shade and covered, above all around midday.
-      pl: >-
-        Dzieci trzymaj w cieniu i pod ubraniem, zwłaszcza w okolicach południa.
-    source: exp-body-water-ecac-sun
 priority:
   severity: 4
   exposure: 4

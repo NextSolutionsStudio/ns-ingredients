@@ -6,12 +6,10 @@ name:
 summary:
   en: >-
     Mould grows into food further than the eye can see, and some moulds make mycotoxins that survive cooking. In animals they
-    damage the kidneys and liver, and aflatoxins can cause liver cancer in people. Cutting off the visible part is
-    not enough: with few exceptions the whole item belongs in the bin.
+    damage the kidneys and liver, and aflatoxins can cause liver cancer in people. Cutting off the visible part usually does not remove all of it.
   pl: >-
     Pleśń wrasta w żywność głębiej, niż widać, a niektóre pleśnie wytwarzają mykotoksyny, które przetrwają gotowanie.
-    U zwierząt uszkadzają one nerki i wątrobę, a aflatoksyny mogą powodować raka wątroby u ludzi. Odcięcie widocznej
-    części nie wystarcza: poza nielicznymi wyjątkami do kosza powinien trafić cały produkt.
+    U zwierząt uszkadzają one nerki i wątrobę, a aflatoksyny mogą powodować raka wątroby u ludzi. Odcięcie widocznej części zwykle nie usuwa jej w całości.
 claims:
   - topic: origin
     certainty: yes
@@ -115,29 +113,13 @@ rules:
     status: advice
     detail:
       en: >-
-        BfR: throw mouldy food away. Only air-dried salami and whole ham may be eaten once the mouldy part is generously cut off.
+        The BfR says mouldy food should be thrown away. Its only exceptions are air-dried salami and whole ham, once
+        the mouldy part is generously cut off.
       pl: >-
-        BfR: spleśniałą żywność należy wyrzucić. Tylko salami suszone na powietrzu i całą szynkę dojrzewającą można zjeść po
-        odkrojeniu spleśniałej części z dużym zapasem.
+        Według BfR spleśniałą żywność należy wyrzucić. Jedyne wyjątki to salami suszone na powietrzu i cała szynka
+        dojrzewająca, po odkrojeniu spleśniałej części z dużym zapasem.
     since: "2026-03-24"
     source: exp-food-bfr-mould
-actions:
-  - text:
-      en: Throw away the whole loaf, jar or pack as soon as you see mould.
-      pl: Gdy zobaczysz pleśń, wyrzuć cały bochenek, słoik lub opakowanie.
-    source: exp-kitchen-psse-lobez
-  - text:
-      en: Clean the shelf or container where the mouldy food stood.
-      pl: Umyj półkę lub pojemnik, w którym stała spleśniała żywność.
-    source: exp-kitchen-psse-lobez
-  - text:
-      en: Buy food that spoils fast in small amounts, keep it dry and cool, and take jam out with a clean spoon.
-      pl: Produkty, które szybko pleśnieją, kupuj w małych ilościach, trzymaj w suchym i chłodnym miejscu, a dżem nabieraj czystą łyżką.
-    source: exp-kitchen-psse-lobez
-  - text:
-      en: Discard nuts that look mouldy, discoloured or shrivelled.
-      pl: Wyrzucaj orzechy spleśniałe, przebarwione i pomarszczone.
-    source: exp-food-who-mycotoxins
 priority:
   severity: 3
   exposure: 3

@@ -76,23 +76,6 @@ claims:
         montaż okapu nie zmienił istotnie stężenia dwutlenku azotu, a wymiana kuchenki na elektryczną obniżyła je o 51%
         w kuchni i o 42% w sypialni.
     sources: [{ id: exp-paulin-2014-no2, locator: "abstract" }]
-actions:
-  - text:
-      en: Cook with a hood that vents outdoors switched on. The US EPA says this greatly lowers exposure.
-      pl: Gotuj przy włączonym okapie, który odprowadza powietrze na zewnątrz. Według EPA wyraźnie zmniejsza to narażenie.
-    source: exp-epa-combustion-products
-  - text:
-      en: Air the kitchen often, and leave the window slightly open where gas is burned.
-      pl: Często wietrz kuchnię, a tam, gdzie spala się gaz, zostawiaj lekko rozszczelnione okno.
-    source: exp-rcb-czad
-  - text:
-      en: Never heat the home with a gas hob or oven.
-      pl: Nie ogrzewaj mieszkania kuchenką ani piekarnikiem gazowym.
-    source: exp-rcb-czad
-  - text:
-      en: When the cooker needs replacing, an electric one lowers nitrogen dioxide the most.
-      pl: Przy wymianie kuchenki najbardziej obniży stężenie dwutlenku azotu przejście na elektryczną.
-    source: exp-paulin-2014-no2
 priority:
   severity: 3
   exposure: 3

@@ -80,15 +80,6 @@ rules:
       pl: Dozwolone w żywności jako ekstrakt z annato, bez badania każdej partii, wymaganego dla barwników syntetycznych.
     since: "1963"
     source: exp-colours-fda-color-summary
-actions:
-  - text:
-      en: >-
-        If you react to it, look for E160b, annatto, bixin or norbixin in the ingredients. In the EU the colour must
-        be listed by name or E number.
-      pl: >-
-        Jeśli na niego reagujesz, szukaj w składzie E160b, annato, biksyny lub norbiksyny. W UE barwnik musi być
-        podany z nazwy lub numeru E.
-    source: exp-colours-efsa-topic
 priority:
   severity: 2
   exposure: 2

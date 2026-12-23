@@ -124,26 +124,6 @@ rules:
         Grozi mandat do 500 zł, a przed sądem grzywna do 5000 zł.
     since: "2024-07-01"
     source: exp-wroclaw-boilers-2024
-actions:
-  - text:
-      en: >-
-        Check the Polish air quality index before going out. When it reads "zły" (bad) or worse, keep physical effort
-        outdoors to a minimum.
-      pl: >-
-        Przed wyjściem sprawdź Polski indeks jakości powietrza. Gdy wskazuje „zły” lub „bardzo zły”, ogranicz do minimum
-        wysiłek fizyczny na zewnątrz.
-    source: exp-gios-index-health
-  - text:
-      en: >-
-        Indoors, use an air cleaner with a particle (HEPA) filter sized for the room. Avoid devices that produce ozone.
-      pl: >-
-        W domu używaj oczyszczacza z filtrem cząstek (HEPA) dobranym do wielkości pokoju. Unikaj urządzeń wytwarzających
-        ozon.
-    source: exp-epa-air-cleaners
-  - text:
-      en: If you burn wood, burn only dry wood (at most 20% moisture), best seasoned for at least two years.
-      pl: Jeśli palisz drewnem, używaj tylko suchego (wilgotność do 20%), najlepiej sezonowanego co najmniej dwa lata.
-    source: exp-wroclaw-antismog-2018
 priority:
   severity: 4
   exposure: 5

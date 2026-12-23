@@ -130,15 +130,6 @@ rules:
       pl: Blue No. 1 i Blue No. 2 są wśród siedmiu barwników zakazanych w posiłkach szkolnych.
     since: "2025-08-01"
     source: exp-colours-wv-hb2354-2025
-actions:
-  - text:
-      en: >-
-        If you want to limit them, look for E132, E133, E151 and E155 in the ingredients. In the EU every added colour
-        must be listed by name or E number.
-      pl: >-
-        Jeśli chcesz je ograniczyć, szukaj w składzie E132, E133, E151 i E155. W UE każdy dodany barwnik musi być podany
-        z nazwy lub numeru E.
-    source: exp-colours-efsa-topic
 ingredients: [indigotine, brilliant-blue-fcf, brilliant-black-bn, brown-ht]
 priority:
   severity: 1

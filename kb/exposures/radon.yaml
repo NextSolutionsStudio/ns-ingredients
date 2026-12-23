@@ -120,29 +120,6 @@ rules:
       pl: >-
         EPA zaleca działania naprawcze w domach od 4 pCi/L (150 Bq/m³), a ich rozważenie między 75 a 150 Bq/m³.
     source: exp-epa-radon-action-level
-actions:
-  - text:
-      en: Order passive radon detectors from an ISO 17025 accredited laboratory.
-      pl: Zamów pasywne detektory radonu w laboratorium z akredytacją ISO 17025.
-    source: exp-paa-radon-qa
-  - text:
-      en: Measure for at least 3 months, because levels change from day to day and hour to hour.
-      pl: Mierz co najmniej 3 miesiące, bo stężenie zmienia się z dnia na dzień i z godziny na godzinę.
-    source: exp-who-radon
-  - text:
-      en: >-
-        If the level is high, improve ventilation, stop air passing from the basement into living rooms and consider a radon
-        sump. Passive systems can cut the level by more than half.
-      pl: >-
-        Przy wysokim stężeniu popraw wentylację, odetnij przepływ powietrza z piwnicy do pokojów i rozważ studnię radonową.
-        Systemy pasywne potrafią obniżyć stężenie o ponad połowę.
-    source: exp-who-radon
-  - text:
-      en: >-
-        When buying a home, or renting one from a business, ask for its radon data.
-      pl: >-
-        Kupując mieszkanie lub dom albo wynajmując od firmy, poproś o dane o radonie.
-    source: exp-paa-radon-law
 priority:
   severity: 4
   exposure: 2

@@ -156,8 +156,12 @@ rules:
   - jurisdiction: UK
     status: advice
     detail:
-      en: "Men and women: no more than 14 units (112 g of alcohol) a week on a regular basis, spread over at least 3 days."
-      pl: "Kobiety i mężczyźni: regularnie nie więcej niż 14 jednostek (112 g alkoholu) tygodniowo, rozłożone na co najmniej 3 dni."
+      en: >-
+        The NHS advises men and women to drink no more than 14 units (112 g of alcohol) a week on a regular basis,
+        spread over at least 3 days.
+      pl: >-
+        NHS zaleca kobietom i mężczyznom regularnie nie więcej niż 14 jednostek (112 g alkoholu) tygodniowo, rozłożone
+        na co najmniej 3 dni.
     source: exp-food-nhs-alcohol-units
   - jurisdiction: IE
     status: warning_label
@@ -180,25 +184,6 @@ rules:
       pl: Nowelizacja z września 2025 r. przesunęła wprowadzenie etykiet z maja 2026 r. na 2028 r.
     since: "2028"
     source: exp-food-ie-si-423-2025
-actions:
-  - text:
-      en: Choose alcohol-free drinks, and plan meetings that do not revolve around drinking.
-      pl: Wybieraj napoje bezalkoholowe i planuj spotkania, które nie wymagają picia.
-    source: exp-food-ecac5-alcohol
-  - text:
-      en: >-
-        To cut down, try to have several alcohol-free days every week.
-      pl: >-
-        Jeśli chcesz pić mniej, zaplanuj w każdym tygodniu kilka dni bez alkoholu.
-    source: exp-food-nhs-alcohol-units
-  - text:
-      en: >-
-        Do not combine drinking with smoking: together they raise the risk of mouth and throat cancer far more than
-        either alone.
-      pl: >-
-        Nie łącz alkoholu z paleniem: razem zwiększają ryzyko raka jamy ustnej i gardła znacznie bardziej niż każde z
-        osobna.
-    source: exp-food-nci-alcohol
 priority:
   severity: 4
   exposure: 4

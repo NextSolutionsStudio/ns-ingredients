@@ -237,7 +237,6 @@ export async function readKb(root: string): Promise<KbReadResult> {
       for (const s of c.sources) useSource(s.id, `${where} claim[${k}]`);
     }
     for (const r of x.rules ?? []) useSource(r.source, `${where} rule ${r.jurisdiction}`);
-    for (const a of x.actions ?? []) useSource(a.source, `${where} action`);
     errors.push(...exposureErrors(x, byId));
   }
 

@@ -135,31 +135,12 @@ rules:
     status: advice
     detail:
       en: >-
-        Liver or liver pâté at most once a week, none in pregnancy, and no vitamin A supplements for people who eat liver every
-        week.
+        The NHS advises liver or liver pâté at most once a week, none in pregnancy, and no vitamin A supplements for
+        people who eat liver every week.
       pl: >-
-        Wątróbka lub pasztet z wątroby najwyżej raz w tygodniu, w ciąży wcale, a kto je wątróbkę co tydzień, nie powinien brać
-        suplementów z witaminą A.
+        NHS zaleca wątróbkę lub pasztet z wątroby najwyżej raz w tygodniu, w ciąży wcale, a osobom jedzącym wątróbkę
+        co tydzień odradza suplementy z witaminą A.
     source: exp-kitchen-nhs-vitamin-a
-actions:
-  - text:
-      en: If you are pregnant or planning a pregnancy, leave out liver and products made from it, such as liver pâté.
-      pl: W ciąży i przy jej planowaniu zrezygnuj z wątróbki i jej przetworów, na przykład pasztetu z wątroby.
-    source: exp-kitchen-efsa-vitamin-a-2024
-  - text:
-      en: >-
-        Liver and offal once a month or less: EFSA expects that this keeps other adults under the limit.
-      pl: >-
-        Wątroba i podroby najwyżej raz w miesiącu: według EFSA pozostali dorośli nie przekraczają wtedy limitu.
-    source: exp-kitchen-efsa-vitamin-a-2024
-  - text:
-      en: Count the vitamin A in multivitamins and fish liver oil together, on top of what you eat.
-      pl: Licz razem witaminę A z multiwitaminy i z tranu, a do tego tę z jedzenia.
-    source: exp-kitchen-nhs-vitamin-a
-  - text:
-      en: If you smoke, choose supplements without beta-carotene.
-      pl: Jeśli palisz, wybieraj suplementy bez beta-karotenu.
-    source: exp-kitchen-efsa-vitamin-a-2024
 priority:
   severity: 4
   exposure: 2

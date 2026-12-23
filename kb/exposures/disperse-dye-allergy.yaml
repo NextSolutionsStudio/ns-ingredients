@@ -107,33 +107,13 @@ rules:
     status: advice
     detail:
       en: >-
-        Eight disperse dyes should no longer be used in textiles: Blue 1, 35, 106 and 124, Yellow 3, Orange 3 and
-        37/76, and Red 1.
+        The BfR says eight disperse dyes should no longer be used in textiles: Blue 1, 35, 106 and 124, Yellow 3,
+        Orange 3 and 37/76, and Red 1.
       pl: >-
-        Ośmiu barwników zawiesinowych nie powinno się już stosować w tekstyliach: Blue 1, 35, 106 i 124, Yellow 3,
-        Orange 3 i 37/76 oraz Red 1.
+        Według BfR ośmiu barwników zawiesinowych nie powinno się już stosować w tekstyliach: Blue 1, 35, 106 i 124,
+        Yellow 3, Orange 3 i 37/76 oraz Red 1.
     since: "2012"
     source: exp-textiles-bfr-2012
-actions:
-  - text:
-      en: Wash new clothes before wearing them. That clearly lowers residues that are not bound to the fibre.
-      pl: >-
-        Upierz nowe ubranie przed pierwszym założeniem. To wyraźnie zmniejsza ilość pozostałości niezwiązanych z
-        włóknem.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        Treat "wash with similar colours" on a label as a sign of poor colour fastness: dye may come out.
-      pl: >-
-        Napis „prać z podobnymi kolorami” traktuj jako znak słabej trwałości barwnika: może się on wypłukiwać.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        Look for OEKO-TEX STANDARD 100, which caps each listed allergenic disperse dye at 50 mg/kg.
-      pl: >-
-        Szukaj znaku OEKO-TEX STANDARD 100, który ogranicza każdy z wymienionych uczulających barwników zawiesinowych
-        do 50 mg/kg.
-    source: exp-oeko-tex-100-2026
 priority:
   severity: 2
   exposure: 2

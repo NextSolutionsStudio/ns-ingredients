@@ -116,13 +116,6 @@ sources:
     licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
     note: "Marked by the site as an archived article (over 5 years old)."
-  - id: exp-epa-air-cleaners
-    type: reference
-    title: "Guide to Air Cleaners in the Home"
-    publisher: "US Environmental Protection Agency"
-    url: https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
   - id: exp-who-radon
     type: reference
     title: "Radon (fact sheet)"
@@ -217,14 +210,6 @@ sources:
     title: "Wood Smoke and Your Health"
     publisher: "US Environmental Protection Agency"
     url: https://www.epa.gov/burnwise/wood-smoke-and-your-health
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
-    note: "Historic record; not updated since 30 October 2025."
-  - id: exp-epa-burn-wise
-    type: reference
-    title: "Best Wood-Burning Practices"
-    publisher: "US Environmental Protection Agency"
-    url: https://www.epa.gov/burnwise/best-wood-burning-practices
     licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
     note: "Historic record; not updated since 30 October 2025."
@@ -330,13 +315,6 @@ sources:
     year: 2026
     url: https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords
     licence: "Open Government Licence v3.0"
-    accessed: 2026-12-23
-  - id: exp-epa-mold-guide
-    type: reference
-    title: "A Brief Guide to Mold, Moisture and Your Home"
-    publisher: "US Environmental Protection Agency"
-    url: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
-    licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
   - id: exp-who-asbestos
     type: reference
@@ -464,13 +442,6 @@ sources:
     pmid: "32080892"
     licence: "Journal copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
-  - id: exp-epa-formaldehyde-protect
-    type: reference
-    title: "Protect Against Exposures to Formaldehyde"
-    publisher: "US Environmental Protection Agency"
-    url: https://www.epa.gov/formaldehyde/protect-against-exposures-formaldehyde
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
   - id: exp-epa-composite-wood
     type: reference
     title: "Formaldehyde Emission Standards for Composite Wood Products"
@@ -591,14 +562,6 @@ sources:
     url: https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/juni-2026/bisfenoler--planer-om-ny-restriksjon/
     licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
-  - id: exp-wa-ecology-receipts-2025
-    type: reference
-    title: "Protect Yourself From Toxic Thermal Receipts (Publication 25-04-026)"
-    publisher: "Washington State Department of Ecology"
-    year: 2025
-    url: https://apps.ecology.wa.gov/publications/documents/2504026.pdf
-    licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
   - id: exp-air-home-clp-annex-ii
     type: regulation
     title: "Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures, Annex II (copy of the EU text on legislation.gov.uk)"
@@ -608,13 +571,6 @@ sources:
     licence: "Open Government Licence v3.0"
     accessed: 2026-12-23
     note: "EUR-Lex (ELI reg/2008/1272/oj) did not serve the full text on the access date, so the UK copy of the EU text was read."
-  - id: exp-ec-hazard-statements-pl
-    type: reference
-    title: "Bezpieczeństwo i higiena pracy: Zwroty H/P (SAMANCTA)"
-    publisher: "European Commission"
-    url: https://ec.europa.eu/taxation_customs/dds2/SAMANCTA/PL/Safety/HP_PL.htm
-    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
-    accessed: 2026-12-23
   - id: exp-ukhsa-chlorine
     type: reference
     title: "Chlorine: toxicological overview"
@@ -678,13 +634,6 @@ sources:
     doi: 10.1186/s12989-023-00537-7
     pmid: "37430267"
     licence: "CC BY"
-    accessed: 2026-12-23
-  - id: exp-wki-scented-candles
-    type: reference
-    title: "(Scented) candles and scented lamps"
-    publisher: "Fraunhofer Institute for Wood Research WKI"
-    url: https://www.iaqip.wki.fraunhofer.de/en/all_topics/combustion/scented_candle_lamp.html
-    licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
   - id: exp-singer-2006-fresheners
     type: observational

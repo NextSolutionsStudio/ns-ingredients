@@ -105,23 +105,6 @@ rules:
         kominek rekreacyjny musi spełniać limity pyłu z ekoprojektu. Grozi grzywna do 5000 zł.
     since: "2018-07-01"
     source: exp-wroclaw-antismog-2018
-actions:
-  - text:
-      en: Burn only dry, seasoned wood (below 20% moisture), never rubbish, painted wood or chipboard.
-      pl: Pal tylko suchym, sezonowanym drewnem (wilgotność poniżej 20%), nigdy śmieciami, drewnem malowanym ani płytą wiórową.
-    source: exp-epa-burn-wise
-  - text:
-      en: Keep the stove or fireplace door closed except when adding wood.
-      pl: Trzymaj drzwiczki pieca lub kominka zamknięte, z wyjątkiem dokładania drewna.
-    source: exp-epa-burn-wise
-  - text:
-      en: Have the flue of a solid-fuel stove cleaned at least every 3 months while it is in use.
-      pl: Czyść przewód kominowy od pieca na paliwo stałe co najmniej raz na 3 miesiące w okresie używania.
-    source: exp-rcb-czad
-  - text:
-      en: Fit a carbon monoxide detector in the room with the stove.
-      pl: Zamontuj czujkę tlenku węgla w pomieszczeniu z piecem lub kominkiem.
-    source: exp-rcb-czad
 priority:
   severity: 4
   exposure: 2

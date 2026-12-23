@@ -159,14 +159,6 @@ sources:
     url: https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application
     licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
-  - id: exp-kitchen-niehs-bpa
-    type: reference
-    title: "Bisphenol A (BPA)"
-    publisher: US National Institute of Environmental Health Sciences
-    year: 2026
-    url: https://www.niehs.nih.gov/health/topics/agents/sya-bpa
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
   - id: exp-kitchen-psse-bochnia
     type: reference
     title: "Zanieczyszczenia chemiczne w żywności - BPA i ftalany oraz zanieczyszczenia procesowe w żywności - WWA (PAH) i HCA"
@@ -220,14 +212,6 @@ sources:
     doi: 10.2903/j.efsa.2019.5838
     pmid: "32626195"
     licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
-    accessed: 2026-12-23
-  - id: exp-kitchen-aap-additives
-    type: reference
-    title: "Are Food Additives Safe for Kids? What Parents Need to Know"
-    publisher: American Academy of Pediatrics (HealthyChildren.org)
-    year: 2025
-    url: https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Food-Additives.aspx
-    licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
   - id: exp-kitchen-fda-chemical-review
     type: reference
@@ -417,13 +401,6 @@ sources:
     year: 2012
     url: https://api.sejm.gov.pl/eli/acts/DU/2012/1096/text.pdf
     licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
-    accessed: 2026-12-23
-  - id: exp-kitchen-ncez-linseed
-    type: reference
-    title: "Czy olej lniany jest zdrowy dla serca?"
-    publisher: Narodowe Centrum Edukacji Żywieniowej, NIZP PZH – PIB
-    url: https://ncez.pzh.gov.pl/choroba-a-dieta/czy-olej-lniany-jest-zdrowy-dla-serca-2/
-    licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
   - id: exp-kitchen-ncpc-fume-fever
     type: reference

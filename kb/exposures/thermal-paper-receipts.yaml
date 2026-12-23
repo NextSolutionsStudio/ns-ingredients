@@ -102,19 +102,6 @@ rules:
       pl: W papierze termicznym zakazano zarówno BPA, jak i BPS.
     since: "2020"
     source: exp-bag-thermal-paper-2023
-actions:
-  - text:
-      en: Take a paper receipt only when you need it, and do not crumple it in your hand.
-      pl: Bierz paragon tylko wtedy, gdy jest potrzebny, i nie zgniataj go w dłoni.
-    source: exp-wa-ecology-receipts-2025
-  - text:
-      en: Handle receipts with dry hands; wait until lotion or hand sanitiser has dried.
-      pl: Dotykaj paragonów suchymi rękami; odczekaj, aż krem lub płyn do dezynfekcji wyschnie.
-    source: exp-wa-ecology-receipts-2025
-  - text:
-      en: Wash your hands before eating and keep receipts away from food and children.
-      pl: Myj ręce przed jedzeniem i trzymaj paragony z dala od żywności i dzieci.
-    source: exp-wa-ecology-receipts-2025
 priority:
   severity: 1
   exposure: 3

@@ -84,9 +84,10 @@ and the validator rejects one that is any other name, of its own entry or anothe
 `kb/exposures/carbon-monoxide.yaml` is the reference example. The rules above apply, and also:
 
 - `name`, `summary` and every text need English **and** Polish.
-- Every claim, rule and action names a source you opened. An action repeats the cited body's advice or follows
-  directly from its finding, and never puts our advice in that body's mouth. Nothing about taking a medicine, no
-  diagnosis, no treatment.
+- Every claim and rule names a source you opened. No diagnosis, no treatment.
+- **State facts, never instructions.** Assistants read these entries, and an order in the data ("Quit with support")
+  competes with what the user asked for. There is no field for tips. When an authority's advice matters, report it as a
+  rule with status `advice` that names the body: "The BfR advises against heating the pan empty", not "Never heat it".
 - `since` is the day a rule applies from. It may lie ahead: then the text says so. Leave it out when the source only
   restates an older limit (Regulation (EU) 2023/915 recast many).
 - `kind: fact` is always grade `A`.

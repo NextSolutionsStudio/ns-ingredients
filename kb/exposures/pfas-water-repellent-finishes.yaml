@@ -143,23 +143,6 @@ rules:
         także prywatnych zamówień z zagranicy. Sklepy mogą wyprzedawać zapasy do 1 stycznia 2027 r.
     since: "2026-07-01"
     source: exp-dk-bek-464-2025
-actions:
-  - text:
-      en: "Ask whether you need \"water-repellent\" at all: such labels usually mean more chemicals in the fabric."
-      pl: >-
-        Zastanów się, czy „wodoodporne” jest ci w ogóle potrzebne: takie określenia zwykle oznaczają więcej
-        chemikaliów w tkaninie.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        If you do, look for a PFAS-free one: alternatives exist for everyday and sports clothing.
-      pl: >-
-        Jeśli jej potrzebujesz, szukaj wersji bez PFAS: dla odzieży codziennej i sportowej istnieją zamienniki.
-    source: exp-textiles-eea-pfas-2024
-  - text:
-      en: "OEKO-TEX STANDARD 100 caps total fluorine at 50 mg/kg, the same level as the Danish ban."
-      pl: "OEKO-TEX STANDARD 100 ogranicza fluor całkowity do 50 mg/kg, czyli tyle, ile duński zakaz."
-    source: exp-oeko-tex-100-2026
 priority:
   severity: 1
   exposure: 2

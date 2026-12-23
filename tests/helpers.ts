@@ -65,7 +65,6 @@ export const FIXTURE_EXPOSURES: ExposureT[] = [
   exposure("low-concern", [1, 5, "A"]),
   exposure("gas", [5, 2, "A"], {
     rules: [{ jurisdiction: "PL", status: "restricted", detail: both("rule"), source: "reg-1333-2008" }],
-    actions: [{ text: both("act"), source: "reg-1333-2008" }],
   }),
   exposure("acid-drinks", [2, 4, "B"], { category: "drinks", ingredients: ["malic-acid"] }),
 ];

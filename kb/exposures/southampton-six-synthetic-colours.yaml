@@ -153,19 +153,6 @@ rules:
         Na żywności i napojach wymagane jest takie samo ostrzeżenie. Agencja Food Standards Agency zachęca producentów
         do szukania zamienników.
     source: exp-colours-uk-food-additives
-actions:
-  - text:
-      en: >-
-        When buying sweets or drinks for a child, look for the words "may have an adverse effect on activity and
-        attention in children". They mean at least one of the six is inside.
-      pl: >-
-        Kupując dziecku słodycze lub napoje, szukaj na etykiecie słów „może mieć szkodliwy wpływ na aktywność
-        i skupienie uwagi u dzieci”. Oznaczają, że w środku jest co najmniej jeden z sześciu barwników.
-    source: reg-1333-2008
-  - text:
-      en: Choose versions without them. Some makers and shops have already removed these colours.
-      pl: Wybieraj wersje bez nich. Część producentów i sklepów już wycofała te barwniki.
-    source: exp-colours-uk-food-additives
 ingredients: [tartrazine, quinoline-yellow, sunset-yellow, azorubine, ponceau-4r, allura-red]
 priority:
   severity: 2

@@ -132,23 +132,6 @@ rules:
         Anglia: projekt przepisów zakazuje sprzedaży osobom poniżej 16 lat napojów zawierających ponad 150 mg kofeiny na
         litr, z wyjątkiem kawy i herbaty. Planowany początek: 6 kwietnia 2027 r., jeśli zgodzi się parlament.
     source: exp-drinks-uk-energy-guidance-2026
-actions:
-  - text:
-      en: >-
-        Add up caffeine from every source. EFSA raises no concern up to 400 mg a day for healthy adults and 200 mg a day in
-        pregnancy.
-      pl: >-
-        Sumuj kofeinę ze wszystkich źródeł. EFSA nie ma zastrzeżeń do 400 mg dziennie u zdrowych dorosłych i 200 mg dziennie
-        w ciąży.
-    source: exp-drinks-efsa-caffeine-topic
-  - text:
-      en: If you sleep badly, leave out caffeine close to bedtime. Even 100 mg can be enough to disturb sleep.
-      pl: Jeśli źle śpisz, zrezygnuj z kofeiny tuż przed snem. Już 100 mg może pogorszyć sen.
-    source: exp-drinks-efsa-caffeine-topic
-  - text:
-      en: Do not make energy drinks a near-daily habit, and do not mix them with alcohol.
-      pl: Nie pij energetyków niemal codziennie i nie łącz ich z alkoholem.
-    source: exp-drinks-nadeem-2021-energy-drinks
 priority:
   severity: 2
   exposure: 3

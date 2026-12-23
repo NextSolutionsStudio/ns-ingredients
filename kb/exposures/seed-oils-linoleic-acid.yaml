@@ -109,8 +109,12 @@ rules:
   - jurisdiction: PL
     status: advice
     detail:
-      en: "The national healthy eating recommendations: use plant fats such as rapeseed oil and olive oil in place of animal fats, in small amounts."
-      pl: "Krajowe zalecenia zdrowego żywienia: zastępować tłuszcze zwierzęce roślinnymi, np. olejem rzepakowym i oliwą, w niewielkiej ilości."
+      en: >-
+        The national healthy eating recommendations prefer plant fats such as rapeseed oil and olive oil to animal
+        fats, in small amounts.
+      pl: >-
+        Krajowe zalecenia zdrowego żywienia przedkładają tłuszcze roślinne, np. olej rzepakowy i oliwę, nad zwierzęce,
+        w niewielkiej ilości.
     since: "2020-10-17"
     source: exp-food-pacjent-diet
   - jurisdiction: US
@@ -120,18 +124,6 @@ rules:
       pl: "Wytyczne na lata 2025–2030 stawiają na pierwszym miejscu oleje z niezbędnymi kwasami tłuszczowymi, np. oliwę, i dopuszczają masło lub łój wołowy; tłuszcze nasycone do 10% energii."
     since: "2026-01"
     source: exp-food-dga-2025-2030
-actions:
-  - text:
-      en: >-
-        Do not heat the same frying oil again and again: each round of heating and cooling breaks it down further.
-      pl: >-
-        Nie podgrzewaj wielokrotnie tego samego oleju do smażenia: każde kolejne grzanie i stygnięcie dalej go
-        rozkłada.
-    source: exp-food-bazina-2025
-  - text:
-      en: Boil, steam, stew or bake more often than you deep-fry.
-      pl: Częściej gotuj, duś i piecz, a rzadziej smaż.
-    source: exp-food-pacjent-diet
 priority:
   severity: 1
   exposure: 5

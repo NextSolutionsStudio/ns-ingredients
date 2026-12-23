@@ -104,23 +104,6 @@ claims:
       - { id: exp-shafik-polyester-dogs-1993, locator: "abstract" }
       - { id: exp-shafik-polyester-sling-1992, locator: "abstract" }
       - { id: exp-minguez-underwear-2018, locator: "abstract" }
-actions:
-  - text:
-      en: >-
-        Wash new polyester clothes before wearing them. In tests with artificial sweat, the first extraction released
-        the most antimony.
-      pl: >-
-        Nowe ubrania z poliestru upierz przed założeniem. W testach ze sztucznym potem najwięcej antymonu uwalniało
-        się przy pierwszej ekstrakcji.
-    source: exp-biver-antimony-sweat-2021
-  - text:
-      en: >-
-        For clothes worn next to the skin, OEKO-TEX STANDARD 100 caps the antimony that sweat can draw out at 30
-        mg/kg.
-      pl: >-
-        Przy ubraniach noszonych na skórze znak OEKO-TEX STANDARD 100 ogranicza antymon wypłukiwany przez pot do 30
-        mg/kg.
-    source: exp-oeko-tex-100-2026
 priority:
   severity: 1
   exposure: 5

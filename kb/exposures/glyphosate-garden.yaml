@@ -103,15 +103,6 @@ rules:
         Stosowanie jest zabronione, z wyjątkiem produktów, które do użytku amatorskiego lub ogrodowego dopuszczono decyzją sprzed
         8 września 2021 r.
     source: exp-de-pflschanwv-annex3
-actions:
-  - text:
-      en: Weed without chemicals where you can. The US EPA advises using fewer pesticides outdoors as well as indoors.
-      pl: Gdzie się da, usuwaj chwasty bez chemii. EPA zaleca ograniczanie pestycydów także na zewnątrz.
-    source: exp-epa-pesticides-indoor
-  - text:
-      en: If you spray, follow the label and mix only as much as you need, outdoors.
-      pl: Jeśli pryskasz, trzymaj się etykiety i przygotuj na zewnątrz tylko tyle roztworu, ile potrzebujesz.
-    source: exp-epa-pesticides-indoor
 priority:
   severity: 2
   exposure: 1

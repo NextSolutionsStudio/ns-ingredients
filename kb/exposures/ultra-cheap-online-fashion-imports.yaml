@@ -105,21 +105,6 @@ rules:
       pl: "Mniej niż 0,01% masy. Limit chroni życie w rzekach i jeziorach, a nie osobę noszącą ubranie."
     since: "2021-02-03"
     source: exp-reg-2016-26
-actions:
-  - text:
-      en: Buy clothes from shops based in the EU and look for an independent label such as the EU Ecolabel.
-      pl: "Kupuj ubrania w sklepach z siedzibą w UE i szukaj niezależnych oznaczeń, na przykład Ecolabel UE."
-    source: exp-textiles-chemtrust-2025
-  - text:
-      en: Wash everything new before wearing it.
-      pl: Upierz każdą nową rzecz przed pierwszym założeniem.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        Withdrawn and recalled products are listed in Safety Gate, the EU alert system.
-      pl: >-
-        Produkty wycofane i odwołane ze sprzedaży znajdziesz w Safety Gate, unijnym systemie ostrzegania.
-    source: exp-textiles-ec-safety-gate-2025
 priority:
   severity: 2
   exposure: 2

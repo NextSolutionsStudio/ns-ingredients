@@ -6,12 +6,11 @@ name:
 summary:
   en: >-
     Heated plastic can release particles and additives such as phthalates into food. Laboratory counts are striking but
-    disputed, and no effect on people has been measured. EFSA cannot yet say what plastic particles do to health. Moving food
-    to glass or ceramic before heating is a cheap precaution.
+    disputed, and no effect on people has been measured. EFSA cannot yet say what plastic particles do to health.
   pl: >-
     Podgrzany plastik może uwalniać do jedzenia drobiny i dodatki, na przykład ftalany. Wyniki laboratoryjne robią wrażenie,
     ale są podważane, a skutków u ludzi nie zmierzono. EFSA nie potrafi jeszcze ocenić, jak drobiny plastiku wpływają na
-    zdrowie. Przełożenie jedzenia do szkła lub ceramiki przed podgrzaniem to tani środek ostrożności.
+    zdrowie.
 claims:
   - topic: origin
     certainty: yes
@@ -110,19 +109,6 @@ rules:
         W 2022 r. FDA wycofała zezwolenia na 23 ftalany. Osiem nadal wolno stosować jako plastyfikatory; są w trakcie oceny.
     since: "2022-05-20"
     source: exp-kitchen-fda-chemical-review
-actions:
-  - text:
-      en: Avoid microwaving food and drinks in plastic, infant formula and breast milk included.
-      pl: Unikaj podgrzewania w mikrofalówce jedzenia i napojów w plastiku, także mleka modyfikowanego i mleka matki.
-    source: exp-kitchen-aap-additives
-  - text:
-      en: Keep hot food in glass, stainless steel or ceramic.
-      pl: Gorące jedzenie trzymaj w szkle, stali nierdzewnej lub ceramice.
-    source: exp-kitchen-psse-bochnia
-  - text:
-      en: Wash plastic food containers by hand instead of in the dishwasher.
-      pl: Plastikowe pojemniki na żywność myj ręcznie, a nie w zmywarce.
-    source: exp-kitchen-aap-additives
 priority:
   severity: 1
   exposure: 4

@@ -121,19 +121,6 @@ rules:
         Przepis wymienia acetat, nylon, poliester, wiskozę i polipropylen, także w mieszankach, chyba że ryzyko
         usunięto.
     source: exp-textiles-osha-1910-269
-actions:
-  - text:
-      en: >-
-        Near open flames, avoid polyester and nylon, even under another layer. US rules bar them for power workers
-        exposed to flames, unless specially treated.
-      pl: >-
-        Przy otwartym ogniu unikaj poliestru i nylonu, także pod inną warstwą. Przepisy w USA zakazują ich, jeśli nie
-        są specjalnie zabezpieczone, pracownikom energetyki narażonym na płomienie.
-    source: exp-textiles-osha-1910-269
-  - text:
-      en: Keep loose clothing away from open flames and do not pour an accelerant on a fire.
-      pl: Trzymaj luźne ubrania z dala od otwartego ognia i nie dolewaj do niego podpałki.
-    source: exp-textiles-burns-nsw-2015
 priority:
   severity: 5
   exposure: 1

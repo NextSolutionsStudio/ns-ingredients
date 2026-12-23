@@ -103,21 +103,12 @@ rules:
   - jurisdiction: UK
     status: advice
     detail:
-      en: "Children under 5 should not be given rice drinks in place of breast milk, infant formula or cow's milk."
-      pl: "Dzieciom poniżej 5 lat nie należy podawać napojów ryżowych zamiast mleka matki, mleka modyfikowanego ani krowiego."
-    source: exp-food-uk-arsenic-rice
-actions:
-  - text:
-      en: Boil rice in 6–10 parts of water, like pasta, and pour the water off.
-      pl: Gotuj ryż jak makaron, w 6–10 częściach wody, i odcedzaj.
-    source: exp-food-fda-arsenic-rice
-  - text:
-      en: Vary the grains, for small children too. Oats and barley can take turns with rice.
-      pl: Zmieniaj zboża, także u małych dzieci. Owies i jęczmień mogą zastępować ryż.
-    source: exp-food-fda-arsenic-rice
-  - text:
-      en: Do not replace milk with a rice drink for a child under 5.
-      pl: Nie zastępuj mleka napojem ryżowym u dziecka poniżej 5 lat.
+      en: >-
+        The Food Standards Agency says children under 5 should not be given rice drinks in place of breast milk,
+        infant formula or cow's milk.
+      pl: >-
+        Według Food Standards Agency dzieciom poniżej 5 lat nie należy podawać napojów ryżowych zamiast mleka matki,
+        mleka modyfikowanego ani krowiego.
     source: exp-food-uk-arsenic-rice
 priority:
   severity: 3

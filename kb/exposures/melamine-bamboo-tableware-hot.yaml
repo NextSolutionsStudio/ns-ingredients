@@ -115,22 +115,12 @@ rules:
   - jurisdiction: DE
     status: advice
     detail:
-      en: "BfR: do not use melamine or bamboo ware for hot food or drinks, and never put it in the microwave."
-      pl: "BfR: nie używaj naczyń melaminowych ani bambusowych do gorących potraw i napojów i nie wkładaj ich do mikrofalówki."
+      en: >-
+        The BfR advises against melamine or bamboo ware for hot food and drinks, and against using it in the
+        microwave.
+      pl: >-
+        BfR odradza naczynia melaminowe i bambusowe do gorących potraw i napojów oraz wkładanie ich do mikrofalówki.
     since: "2019-11-25"
-    source: exp-kitchen-bfr-bambooware-2019
-actions:
-  - text:
-      en: Do not pour hot coffee, tea, soup or milk into melamine or bamboo ware.
-      pl: Nie wlewaj gorącej kawy, herbaty, zupy ani mleka do naczyń z melaminy lub „bambusowych”.
-    source: exp-kitchen-bfr-bambooware-2019
-  - text:
-      en: Never heat food in it in the microwave.
-      pl: Nie podgrzewaj w nich jedzenia w mikrofalówce.
-    source: exp-kitchen-bfr-bambooware-2019
-  - text:
-      en: Keep it for cold or lukewarm food.
-      pl: Używaj ich tylko do zimnego lub letniego jedzenia.
     source: exp-kitchen-bfr-bambooware-2019
 priority:
   severity: 3

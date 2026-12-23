@@ -100,15 +100,6 @@ rules:
       pl: "FDA prowadzi publiczną listę produktów z mielonym cynamonem o podwyższonej zawartości ołowiu, od około 2 mg/kg, i zaleca je wyrzucić."
     since: "2024-03-06"
     source: exp-food-fda-cinnamon
-actions:
-  - text:
-      en: >-
-        Be careful with spices brought home from trips: in New York tests, some bought in Georgia, Bangladesh,
-        Pakistan, Nepal and Morocco had very high lead.
-      pl: >-
-        Uważaj na przyprawy przywożone z podróży: w testach z Nowego Jorku część kupionych w Gruzji, Bangladeszu,
-        Pakistanie, Nepalu i Maroku miała bardzo dużo ołowiu.
-    source: exp-food-hore-2019
 priority:
   severity: 4
   exposure: 1
@@ -124,4 +115,4 @@ review_status: draft
 provenance: ai-drafted
 review_notes:
   - "The full JRC report on herbs and spices did not open (service unavailable); figures come from the Commission's page on the same survey."
-  - "Whether whole spices contain less lead than ground ones was not checked, so no such tip is given."
+  - "Whether whole spices contain less lead than ground ones was not checked."

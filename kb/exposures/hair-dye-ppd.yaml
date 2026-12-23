@@ -110,32 +110,6 @@ rules:
       pl: >-
         PPD jest niedozwolona w kosmetykach przeznaczonych na skórę.
     source: exp-body-water-fda-black-henna
-actions:
-  - text:
-      en: >-
-        Do the skin test from the instructions before every dyeing, even with a brand you know, and wear gloves.
-      pl: >-
-        Przed każdym farbowaniem wykonaj próbę na skórze opisaną w instrukcji, nawet przy znanej marce, i załóż
-        rękawice.
-    source: exp-body-water-fda-hair-dyes
-  - text:
-      en: >-
-        Skip "black henna" temporary tattoos, for children above all.
-      pl: >-
-        Zrezygnuj z tymczasowych tatuaży z „czarnej henny”, zwłaszcza u dzieci.
-    source: exp-body-water-panfili-2017
-  - text:
-      en: >-
-        Do not dye your hair if you have ever reacted to hair dye or a black henna tattoo.
-      pl: >-
-        Nie farbuj włosów, jeśli kiedykolwiek wystąpiła u ciebie reakcja na farbę lub tatuaż z czarnej henny.
-    source: exp-body-water-reg-1223-2009
-  - text:
-      en: >-
-        Never use hair dye on eyebrows or eyelashes at home. It can injure the eyes.
-      pl: >-
-        Nie używaj farby do włosów na brwi ani rzęsy w domu. Może uszkodzić oczy.
-    source: exp-body-water-fda-hair-dyes
 priority:
   severity: 2
   exposure: 2

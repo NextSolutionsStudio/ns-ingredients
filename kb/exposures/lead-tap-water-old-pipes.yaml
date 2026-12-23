@@ -135,34 +135,6 @@ rules:
       pl: >-
         Cel zdrowotny EPA dla ołowiu w wodzie do picia wynosi zero. Nie jest to wiążący limit.
     source: exp-body-water-epa-lead-water
-actions:
-  - text:
-      en: >-
-        After water has stood in the pipes, run the tap before you drink. A shower or a load of dishes flushes them
-        too.
-      pl: >-
-        Gdy woda stała w rurach, przepuść trochę przez kran, zanim się napijesz. Prysznic lub zmywanie też przepłukują
-        instalację.
-    source: exp-body-water-epa-lead-water
-  - text:
-      en: >-
-        Use only cold tap water for drinking, cooking and baby formula, and clean the tap aerator regularly.
-      pl: >-
-        Do picia, gotowania i mleka modyfikowanego bierz tylko zimną wodę z kranu i regularnie czyść perlator.
-    source: exp-body-water-epa-lead-water
-  - text:
-      en: >-
-        In a block of flats, ask the building manager whether the plumbing contains lead parts. Polish law requires a
-        check.
-      pl: >-
-        W bloku zapytaj zarządcę, czy w instalacji są ołowiane elementy. Prawo nakazuje to sprawdzić.
-    source: exp-body-water-dzu-2026-605
-  - text:
-      en: >-
-        If you filter for lead, choose a filter certified to NSF/ANSI 53 and 42.
-      pl: >-
-        Jeśli filtrujesz wodę z powodu ołowiu, wybierz filtr z certyfikatem NSF/ANSI 53 i 42.
-    source: exp-body-water-epa-filter-tool
 priority:
   severity: 4
   exposure: 2

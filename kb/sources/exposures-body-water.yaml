@@ -40,14 +40,6 @@ sources:
     url: "https://www.gov.pl/web/psse-drawsko-pomorskie/swiatowy-dzien-rzucania-palenia---20-listopada-2025"
     licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
-  - id: exp-body-water-pacjent-quit
-    type: reference
-    title: "Dlaczego warto rzucić palenie?"
-    publisher: "pacjent.gov.pl"
-    year: 2024
-    url: "https://pacjent.gov.pl/print/pdf/node/1413"
-    licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
   - id: exp-body-water-eurostat-tobacco
     type: dataset
     title: "Tobacco consumption statistics (data for 2019, extracted May 2022)"
@@ -199,14 +191,6 @@ sources:
     url: "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
     licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
-  - id: exp-body-water-epa-filter-tool
-    type: reference
-    title: "Consumer Tool for Identifying Point-of-Use and Pitcher Filters Certified to Reduce Lead in Drinking Water"
-    publisher: "US Environmental Protection Agency"
-    year: 2024
-    url: "https://www.epa.gov/water-research/consumer-tool-identifying-point-use-and-pitcher-filters-certified-reduce-lead"
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
   - id: exp-body-water-dore-2021
     type: observational
     title: "Effectiveness of point-of-use and pitcher filters at removing lead phosphate nanoparticles from drinking water"
@@ -244,24 +228,6 @@ sources:
     year: 2023
     url: "https://www.iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos/"
     licence: "WHO — facts cited, text not reproduced"
-    accessed: 2026-12-23
-  - id: exp-body-water-duke-pfas-filters
-    type: reference
-    title: "Not All In-Home Drinking Water Filters Completely Remove Toxic PFAS (on Herkert et al., Environmental Science & Technology Letters 2020)"
-    publisher: "Duke University, Nicholas School of the Environment"
-    year: 2020
-    url: "https://nicholas.duke.edu/news/not-all-home-drinking-water-filters-completely-remove-toxic-pfas"
-    licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
-  - id: exp-body-water-zarebska-2025
-    type: observational
-    title: "Effectiveness of pitcher and bottle filters to remove poly- and perfluoroalkyl substances (PFAS) from drinking water"
-    publisher: "Science of the Total Environment"
-    year: 2025
-    url: "https://doi.org/10.1016/j.scitotenv.2025.179327"
-    doi: "10.1016/j.scitotenv.2025.179327"
-    pmid: "40199201"
-    licence: "Journal copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
   - id: exp-body-water-sikora-2025
     type: observational
@@ -405,14 +371,6 @@ sources:
     url: "https://single-market-economy.ec.europa.eu/sectors/cosmetics/tpo-nail-products-questions-answers_en"
     licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
     accessed: 2026-12-23
-  - id: exp-body-water-cms-lilial
-    type: reference
-    title: "Bans on substances under EU cosmetics law"
-    publisher: "CMS"
-    year: 2022
-    url: "https://cms.law/en/deu/legal-updates/bans-on-substances-under-eu-cosmetics-law"
-    licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
   - id: exp-body-water-ca-hsc-108980
     type: regulation
     title: "California Health and Safety Code section 108980"
@@ -444,14 +402,6 @@ sources:
     doi: "10.1111/cod.13119"
     pmid: "30370565"
     licence: "Journal copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
-  - id: exp-body-water-fda-fragrances
-    type: reference
-    title: "Fragrances in Cosmetics"
-    publisher: "US Food and Drug Administration"
-    year: 2022
-    url: "https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics"
-    licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
   - id: exp-body-water-fda-hair-dyes
     type: reference
@@ -612,14 +562,6 @@ sources:
     pmid: "30974368"
     licence: "Journal copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
-  - id: exp-body-water-fda-soap
-    type: reference
-    title: "Skip the Antibacterial Soap; Use Plain Soap and Water"
-    publisher: "US Food and Drug Administration"
-    year: 2024
-    url: "https://www.fda.gov/consumers/consumer-updates/skip-antibacterial-soap-use-plain-soap-and-water"
-    licence: "U.S. Government work — public domain"
-    accessed: 2026-12-23
   - id: exp-body-water-fda-pfas-cosmetics
     type: reference
     title: "Per and Polyfluoroalkyl Substances (PFAS) in Cosmetics"
@@ -724,13 +666,6 @@ sources:
     year: 2021
     url: "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/johnson-johnson-consumer-inc-issues-voluntary-recall-specific-neutrogenar-and-aveenor-aerosol"
     licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
-  - id: exp-body-water-fda-sunscreen
-    type: reference
-    title: "Sunscreen: How to Help Protect Your Skin from the Sun"
-    publisher: "US Food and Drug Administration"
-    url: "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun"
-    licence: "U.S. Government work — public domain"
     accessed: 2026-12-23
   - id: exp-body-water-valisure-2021
     type: reference

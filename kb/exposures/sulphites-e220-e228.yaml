@@ -113,15 +113,6 @@ rules:
       en: in dried fruit
       pl: w suszonych owocach
     source: reg-1333-2008
-actions:
-  - text:
-      en: >-
-        If you react to sulphites, look for "sulphites", "sulphur dioxide" or E 220–E 228 on wine, dried fruit and
-        juice. Above 10 mg per kg or litre they must be named.
-      pl: >-
-        Jeśli reagujesz na siarczyny, szukaj na winie, suszonych owocach i sokach słów „siarczyny”, „dwutlenek siarki”
-        lub E 220–E 228. Powyżej 10 mg na kg lub litr muszą być podane.
-    source: reg-1169-2011
 priority:
   severity: 2
   exposure: 3

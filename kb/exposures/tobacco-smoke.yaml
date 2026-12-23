@@ -134,25 +134,6 @@ rules:
         Wyrobów tytoniowych nie wolno udostępniać osobom poniżej 18 lat, sprzedawać przez internet ani w automatach,
         ani reklamować.
     source: exp-body-water-dzu-2026-1214
-actions:
-  - text:
-      en: >-
-        Quit with support. Counselling and medication can more than double the chance of success.
-      pl: >-
-        Rzucaj palenie ze wsparciem. Poradnictwo i leki mogą ponad dwukrotnie zwiększyć szansę powodzenia.
-    source: exp-body-water-who-tobacco
-  - text:
-      en: >-
-        In Poland, call the national quitline: 801 108 108 or 22 211 80 15.
-      pl: >-
-        Zadzwoń do Ogólnopolskiej Telefonicznej Poradni Pomocy Palącym: 801 108 108 lub 22 211 80 15.
-    source: exp-body-water-pacjent-quit
-  - text:
-      en: >-
-        Keep your home and car smoke-free. Ask people who smoke to do it outside.
-      pl: >-
-        Zadbaj o dom i samochód bez dymu. Poproś palących, żeby palili na zewnątrz.
-    source: exp-body-water-ecac-secondhand
 priority:
   severity: 5
   exposure: 3

@@ -415,6 +415,9 @@ Deno.test("exposures: ranked list, category filter, detail, caching and unknown 
 
     const etag = one.headers.get("etag")!;
     assertMatch(etag, /^W\/"kb-fixture\./);
+    // Facts only: neither the tips nor the notes about avoiding a thing reach a client.
+    const raw = await (await api.req("/v1/exposures/gas?lang=en")).json();
+    assertEquals([raw.actions, raw.priority.ease, raw.priority.basis], [undefined, undefined, undefined]);
     const again = await api.req("/v1/exposures/acid-drinks?lang=en", { headers: { "if-none-match": etag } });
     assertEquals(again.status, 304);
     // German text is not written for exposures yet: English is the documented fallback.

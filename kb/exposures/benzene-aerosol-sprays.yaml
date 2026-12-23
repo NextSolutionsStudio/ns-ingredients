@@ -103,19 +103,6 @@ rules:
         Wytyczne FDA: producenci nie powinni używać benzenu. Jeśli nie da się go uniknąć, górna granica to 2 ppm,
         czyli 20 µg dziennie przy zużyciu 10 g produktu; przy tym poziomie FDA występowała o wycofanie partii.
     source: exp-body-water-fda-benzene
-actions:
-  - text:
-      en: >-
-        Do not use sunscreen that has been recalled.
-      pl: >-
-        Nie używaj wycofanych kosmetyków przeciwsłonecznych.
-    source: exp-body-water-fda-sunscreen
-  - text:
-      en: >-
-        Never spray sunscreen straight onto your face.
-      pl: >-
-        Nie rozpylaj kosmetyku przeciwsłonecznego bezpośrednio na twarz.
-    source: exp-body-water-fda-sunscreen
 priority:
   severity: 2
   exposure: 2

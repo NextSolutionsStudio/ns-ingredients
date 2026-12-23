@@ -99,27 +99,6 @@ rules:
         zabezpieczające wykonać w ciągu 5 kolejnych. W sytuacjach nagłych ma na to 24 godziny.
     since: "2025-10-27"
     source: exp-uk-awaabs-law-2026
-actions:
-  - text:
-      en: Keep indoor humidity below 60%, ideally 30-50%. A cheap humidity meter shows it.
-      pl: Utrzymuj wilgotność w mieszkaniu poniżej 60%, najlepiej 30–50%. Pokaże ją tani wilgotnościomierz.
-    source: exp-epa-mold-guide
-  - text:
-      en: Fix leaks quickly and dry wet materials within 24-48 hours.
-      pl: Szybko usuwaj przecieki, a zamoczone materiały wysusz w ciągu 24–48 godzin.
-    source: exp-epa-mold-guide
-  - text:
-      en: >-
-        Use the extractor and air the room when cooking and after bathing, cover pans, and dry laundry outdoors if you can.
-        Leave a gap between furniture and outside walls.
-      pl: >-
-        Przy gotowaniu i po kąpieli włączaj wentylator i wietrz, przykrywaj garnki, a pranie w miarę możliwości susz na
-        zewnątrz. Zostaw odstęp między meblami a ścianami zewnętrznymi.
-    source: exp-uk-damp-guidance
-  - text:
-      en: Scrub mould off hard surfaces with detergent and water and dry them. Do not paint over it.
-      pl: Zmyj pleśń z twardych powierzchni wodą z detergentem i wysusz je. Nie zamalowuj jej.
-    source: exp-epa-mold-guide
 priority:
   severity: 3
   exposure: 3

@@ -113,27 +113,6 @@ rules:
         Od 1 stycznia 2027 r. nie wolno produkować ani sprzedawać kosmetyków z celowo dodanym lilialem.
     since: "2027-01-01"
     source: exp-body-water-ca-hsc-108980
-actions:
-  - text:
-      en: >-
-        If scented products bother your skin, choose fragrance-free ones and read the ingredient list.
-      pl: >-
-        Jeśli produkty zapachowe podrażniają ci skórę, wybieraj bezzapachowe i czytaj skład.
-    source: exp-body-water-fda-fragrances
-  - text:
-      en: >-
-        If you know which fragrance you are allergic to, look for its name in the ingredient list.
-      pl: >-
-        Jeśli wiesz, na który składnik zapachowy masz alergię, szukaj jego nazwy w składzie.
-    source: exp-body-water-ec-fragrance-allergens
-  - text:
-      en: >-
-        Old cosmetics may still contain lilial, banned in the EU since March 2022: it is listed as butylphenyl
-        methylpropional.
-      pl: >-
-        Stare kosmetyki mogą jeszcze zawierać lilial, zakazany w UE od marca 2022 r. W składzie figuruje jako
-        butylphenyl methylpropional.
-    source: exp-body-water-cms-lilial
 priority:
   severity: 2
   exposure: 5

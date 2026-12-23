@@ -184,14 +184,6 @@ sources:
     licence: "Website copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
     note: "A list of single results without totals; the totals in the knowledge base are our own count of its rows."
-  - id: exp-oeko-tex-100-2026
-    type: standard
-    title: "OEKO-TEX limit values, version 03.2026 (valid from 01.09.2026): STANDARD 100, Annexes 4 and 6"
-    publisher: OEKO-TEX Association; workbook hosted by Hohenstein
-    year: 2026
-    url: https://www.hohenstein.de/fileadmin/user_upload/Downloads/Test_Standards/OEKO-TEX/OEKO-TEX_RSL.xlsx
-    licence: "Website copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
   - id: exp-textiles-osha-1910-269
     type: regulation
     title: "29 CFR 1910.269 — Electric power generation, transmission, and distribution (paragraph (l)(8) and Appendix E)"
@@ -512,16 +504,6 @@ sources:
     url: https://doi.org/10.1021/acs.est.9b06892
     doi: "10.1021/acs.est.9b06892"
     pmid: "32101431"
-    licence: "Journal copyright; facts cited, text not reproduced"
-    accessed: 2026-12-23
-  - id: exp-napper-microfibre-devices-2020
-    type: observational
-    title: "The efficiency of devices intended to reduce microfibre release during clothes washing"
-    publisher: Science of the Total Environment
-    year: 2020
-    url: https://doi.org/10.1016/j.scitotenv.2020.140412
-    doi: "10.1016/j.scitotenv.2020.140412"
-    pmid: "32682545"
     licence: "Journal copyright; facts cited, text not reproduced"
     accessed: 2026-12-23
   - id: exp-fr-microfibre-filter-2026

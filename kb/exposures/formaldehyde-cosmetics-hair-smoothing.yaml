@@ -155,29 +155,6 @@ rules:
         metylenowym lub quaternium-15.
     since: "2025-01-01"
     source: exp-body-water-ca-hsc-108980
-actions:
-  - text:
-      en: >-
-        Before a smoothing treatment, ask for the ingredient list. If the salon cannot say whether it contains
-        formaldehyde, formalin or methylene glycol, consider not having it.
-      pl: >-
-        Przed zabiegiem prostowania poproś o skład. Jeśli salon nie wie, czy preparat zawiera formaldehyde, formalin
-        lub methylene glycol, rozważ rezygnację.
-    source: exp-body-water-fda-hair-smoothing
-  - text:
-      en: >-
-        Avoid hair-smoothing products with glyoxylic acid.
-      pl: >-
-        Unikaj preparatów do prostowania włosów z kwasem glioksylowym.
-    source: exp-body-water-service-public-glyoxylic-2024
-  - text:
-      en: >-
-        If you are allergic to formaldehyde, look for the label warning "releases formaldehyde": it is there to inform
-        people like you.
-      pl: >-
-        Przy alergii na formaldehyd szukaj na etykiecie ostrzeżenia „uwalnia formaldehyd”: ma ono informować właśnie
-        osoby uczulone.
-    source: exp-body-water-reg-2022-1181
 priority:
   severity: 2
   exposure: 2

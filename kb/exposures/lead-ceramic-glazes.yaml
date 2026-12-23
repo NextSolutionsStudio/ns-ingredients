@@ -94,23 +94,6 @@ rules:
         FDA odradza używanie ceramiki do żywności, jeśli test wykrywa uwalniający się ołów albo jeśli naczynie ma ostrzeżenie, że
         nie służy do żywności.
     source: exp-kitchen-fda-pottery
-actions:
-  - text:
-      en: >-
-        Do not cook, serve or store food in pottery from a flea market, a street stall or an unknown maker unless it has been
-        tested.
-      pl: >-
-        Nie gotuj, nie podawaj i nie przechowuj jedzenia w ceramice z pchlego targu, ulicznego straganu lub od nieznanego
-        producenta, jeśli nie została zbadana.
-    source: exp-kitchen-fda-pottery
-  - text:
-      en: Use a home lead test kit on the surface that touches food if you want to keep using such a piece.
-      pl: Jeśli chcesz używać takiego naczynia, sprawdź domowym testem na ołów powierzchnię, która dotyka jedzenia.
-    source: exp-kitchen-fda-pottery
-  - text:
-      en: Check the bottom for a mark such as "Not for Food Use" and keep those pieces for decoration.
-      pl: Poszukaj na spodzie napisu w rodzaju „Not for Food Use” (nie do żywności) i takie naczynia zostaw jako ozdobę.
-    source: exp-kitchen-fda-pottery
 priority:
   severity: 4
   exposure: 1

@@ -112,25 +112,6 @@ rules:
         drewnopochodnych limit wynosi 0,062 mg.
     since: "2026-08-06"
     source: exp-reg-2023-1464
-actions:
-  - text:
-      en: Wash new shirts and bedding before first use.
-      pl: Nowe koszule i pościel upierz przed pierwszym użyciem.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: "Ask yourself whether you need \"non-iron\". Such properties usually mean more chemicals in the fabric."
-      pl: >-
-        Zastanów się, czy potrzebujesz tkaniny „bez prasowania”. Takie właściwości zwykle oznaczają więcej chemikaliów
-        w materiale.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        For baby clothes, look for OEKO-TEX STANDARD 100, product class I, where formaldehyde must not be detectable
-        (under 16 mg/kg).
-      pl: >-
-        Przy ubrankach dla niemowląt szukaj znaku OEKO-TEX STANDARD 100, klasa I, w której formaldehyd musi być
-        niewykrywalny (poniżej 16 mg/kg).
-    source: exp-oeko-tex-100-2026
 priority:
   severity: 2
   exposure: 1

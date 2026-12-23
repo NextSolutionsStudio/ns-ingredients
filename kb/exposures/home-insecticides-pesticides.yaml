@@ -80,19 +80,6 @@ rules:
         ani zaklasyfikowanych jako rakotwórcze, mutagenne lub działające na rozrodczość (1A lub 1B).
     since: "2013-09-01"
     source: exp-reg-528-2012
-actions:
-  - text:
-      en: Try non-chemical methods first, and keep rooms clean, dry and aired so that pests do not settle.
-      pl: Zacznij od metod niechemicznych oraz utrzymuj czystość, suchość i wentylację, żeby szkodniki się nie zadomowiły.
-    source: exp-epa-pesticides-indoor
-  - text:
-      en: If you do use a product, follow its label exactly and ventilate well. A larger amount does not protect better.
-      pl: Jeśli używasz preparatu, ściśle trzymaj się etykiety i dobrze wietrz. Większa ilość nie chroni lepiej.
-    source: exp-epa-pesticides-indoor
-  - text:
-      en: Limit pesticides at home before and during pregnancy and while children are growing up.
-      pl: Ogranicz pestycydy w domu przed ciążą, w jej trakcie i w okresie dzieciństwa.
-    source: exp-bailey-2015-pesticides
 priority:
   severity: 3
   exposure: 2

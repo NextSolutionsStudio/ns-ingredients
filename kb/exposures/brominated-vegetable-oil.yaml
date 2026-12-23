@@ -100,15 +100,6 @@ rules:
       pl: Skreślony z kanadyjskiego wykazu dozwolonych dodatków, z okresem przejściowym do 30 sierpnia 2025 r.
     since: "2024-08-30"
     source: exp-drinks-hc-bvo-removal-2024
-actions:
-  - text:
-      en: >-
-        Where BVO was used, US labels had to name it: look for "brominated vegetable oil" or "brominated soybean oil"
-        on old stock of citrus drinks.
-      pl: >-
-        Jeśli użyto BVO, musiało być wymienione na amerykańskiej etykiecie: na starych zapasach napojów cytrusowych
-        szukaj „brominated vegetable oil” lub „brominated soybean oil”.
-    source: exp-drinks-fda-bvo
 priority:
   severity: 3
   exposure: 1

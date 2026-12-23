@@ -89,14 +89,6 @@ claims:
         nanogramów na litr, bo większość jest mniejsza niż mikrometr.
     sources:
       - { id: exp-body-water-qian-2024, locator: "section 5" }
-actions:
-  - text:
-      en: >-
-        If the particles worry you, one of the researchers suggests a reusable bottle instead of single-use plastic
-        ones.
-      pl: >-
-        Jeśli niepokoją cię te cząstki, jeden z badaczy radzi butelkę wielorazową zamiast jednorazowych z plastiku.
-    source: exp-body-water-pbs-nanoplastics-2024
 priority:
   severity: 1
   exposure: 4

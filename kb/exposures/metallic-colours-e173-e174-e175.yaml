@@ -106,15 +106,6 @@ rules:
         limitem glinu.
     since: "2014-08-01"
     source: reg-1333-2008
-actions:
-  - text:
-      en: >-
-        Food colours must be listed by name or E number. On edible leaf or dust, look for E175 (gold) or E174
-        (silver).
-      pl: >-
-        Barwniki muszą być podane w składzie z nazwy lub numeru E. Na jadalnych płatkach i pyłkach szukaj E175 (złoto)
-        lub E174 (srebro).
-    source: exp-colours-efsa-topic
 priority:
   severity: 1
   exposure: 1

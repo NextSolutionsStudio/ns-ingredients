@@ -134,21 +134,6 @@ rules:
         ostrzeżenia, jeśli naraża na najwyżej 29 mikrogramów dziennie.
     since: "2011-01-07"
     source: exp-colours-oehha-4mei-2011
-actions:
-  - text:
-      en: >-
-        Check the letter after E150. Only c and d are made with ammonia; a and b are not.
-      pl: >-
-        Sprawdź literę przy E150. Z użyciem amoniaku powstają tylko c i d, a a i b bez niego.
-    source: reg-231-2012
-  - text:
-      en: >-
-        To take in less, cut back on cola and other dark drinks: caramel colours with 4-MEI are added to some of them,
-        and to some sauces.
-      pl: >-
-        Aby spożywać go mniej, ogranicz colę i inne ciemne napoje: do części z nich, a także do niektórych sosów,
-        dodaje się karmel zawierający 4-MEI.
-    source: exp-colours-oehha-4mei-2011
 priority:
   severity: 2
   exposure: 3

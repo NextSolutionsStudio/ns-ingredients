@@ -141,26 +141,6 @@ rules:
         FDA uważa BPA za bezpieczny w ilościach występujących dziś w żywności. Zezwolenie nie obejmuje już butelek dla niemowląt,
         kubków niekapków i opakowań mleka początkowego, bo producenci przestali tam stosować BPA.
     source: exp-kitchen-fda-bpa
-actions:
-  - text:
-      en: Do not microwave food in polycarbonate (hard, clear plastic) containers.
-      pl: Nie podgrzewaj jedzenia w mikrofalówce w pojemnikach z poliwęglanu (twardego, przezroczystego plastiku).
-    source: exp-kitchen-niehs-bpa
-  - text:
-      en: For hot food and drinks, choose glass, porcelain or stainless steel.
-      pl: Na gorące jedzenie i napoje wybieraj szkło, porcelanę lub stal nierdzewną.
-    source: exp-kitchen-niehs-bpa
-  - text:
-      en: Eat food from cans less often.
-      pl: Rzadziej jedz żywność z puszek.
-    source: exp-kitchen-niehs-bpa
-  - text:
-      en: >-
-        Replace old and scratched plastic containers: damaged plastic lets more bisphenol A and phthalates into food.
-      pl: >-
-        Wymień stare i porysowane pojemniki z plastiku: z uszkodzonego do żywności przechodzi więcej bisfenolu A i
-        ftalanów.
-    source: exp-kitchen-psse-bochnia
 priority:
   severity: 3
   exposure: 3

@@ -158,26 +158,6 @@ rules:
         Sprzedaż i dostarczanie jednorazowych e-papierosów jest nielegalne, niezależnie od zawartości nikotyny.
     since: "2025-06-01"
     source: exp-body-water-uk-single-use-vapes
-actions:
-  - text:
-      en: >-
-        If you do not smoke, do not start vaping.
-      pl: >-
-        Jeśli nie palisz, nie zaczynaj wapować.
-    source: exp-body-water-ecac-smoking
-  - text:
-      en: >-
-        If you smoke and want to stop, start with proven help: advice from a health professional or a quitline.
-      pl: >-
-        Jeśli palisz i chcesz przestać, zacznij od sprawdzonej pomocy: porady pracownika ochrony zdrowia lub poradni
-        telefonicznej.
-    source: exp-body-water-who-ecig-qa
-  - text:
-      en: >-
-        Keep e-liquid where children cannot reach it. Swallowing it is a serious risk for them.
-      pl: >-
-        Przechowuj płyn do e-papierosów poza zasięgiem dzieci. Połknięcie jest dla nich poważnym zagrożeniem.
-    source: exp-body-water-who-ecig-qa
 priority:
   severity: 3
   exposure: 2

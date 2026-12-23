@@ -62,15 +62,6 @@ claims:
         nieznacznie nasiliły nadpobudliwość. Barwniki i benzoesan podawano razem, więc nie wiadomo, co za to
         odpowiadało.
     sources: [{ id: mccann-2007, locator: "Abstract" }]
-actions:
-  - text:
-      en: >-
-        If a child has flavoured drinks every day, look for E 210–E 213 on the label and swap some of them: EFSA's
-        estimates went over the limit only for regular drinkers.
-      pl: >-
-        Jeśli dziecko codziennie pije napoje smakowe, szukaj na etykiecie E 210–E 213 i część z nich zamień: w
-        szacunkach EFSA limit przekraczały tylko dzieci pijące je regularnie.
-    source: exp-drinks-efsa-benzoates-2016
 priority:
   severity: 1
   exposure: 3

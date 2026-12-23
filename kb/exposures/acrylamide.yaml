@@ -116,30 +116,13 @@ rules:
   - jurisdiction: UK
     status: advice
     detail:
-      en: "Golden yellow or lighter when frying, baking, toasting or roasting starchy food."
-      pl: "Smażenie, pieczenie i opiekanie produktów skrobiowych najwyżej do złotożółtego koloru."
-    since: "2018"
-    source: exp-food-uk-acrylamide
-actions:
-  - text:
-      en: Fry, bake and toast to a golden colour, not brown.
-      pl: Smaż, piecz i opiekaj na złoto, a nie na brązowo.
-    source: exp-food-psse-acrylamide
-  - text:
       en: >-
-        Keep the frying temperature moderate. Studies summarised by EFSA suggest that acrylamide rises steeply above
-        175 °C.
+        The Food Standards Agency advises a golden yellow colour or lighter for starchy food that is fried, baked,
+        toasted or roasted.
       pl: >-
-        Smaż w umiarkowanej temperaturze. Badania streszczone przez EFSA sugerują, że powyżej 175 °C akrylamidu szybko
-        przybywa.
-    source: exp-food-efsa-acrylamide-topic
-  - text:
-      en: Boil or steam starchy food more often instead of frying or roasting it.
-      pl: Częściej gotuj produkty skrobiowe w wodzie lub na parze zamiast je smażyć i piec.
-    source: exp-food-efsa-acrylamide-topic
-  - text:
-      en: Follow the pack instructions for oven chips and roast potatoes.
-      pl: Mrożone frytki i ziemniaki do pieczenia przygotowuj zgodnie z instrukcją na opakowaniu.
+        Food Standards Agency zaleca, by smażone, pieczone i opiekane produkty skrobiowe miały najwyżej złotożółty
+        kolor.
+    since: "2018"
     source: exp-food-uk-acrylamide
 priority:
   severity: 3

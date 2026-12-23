@@ -111,11 +111,6 @@ rules:
         powyżej 50°C, sprawdzić, czy środek piorący jest odpowiedni).
     since: "1987-03-01"
     source: exp-textiles-uk-nightwear-1985
-actions:
-  - text:
-      en: "At home, choose textiles with a flame-retardant finish only when there is a real need for it."
-      pl: "W domu wybieraj tekstylia z wykończeniem zmniejszającym palność tylko wtedy, gdy naprawdę jest potrzebne."
-    source: exp-textiles-bfr-faq-2026
 priority:
   severity: 1
   exposure: 1

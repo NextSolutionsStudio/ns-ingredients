@@ -103,30 +103,21 @@ rules:
     status: advice
     detail:
       en: >-
-        Because of pollutants, girls and women who may still have children: at most 2 portions of oily fish a week (140
-        g each).
+        Because of pollutants, the NHS advises girls and women who may still have children to eat at most 2 portions
+        of oily fish a week (140 g each).
       pl: >-
-        Ze względu na zanieczyszczenia dziewczęta i kobiety, które mogą jeszcze mieć dzieci: najwyżej 2 porcje tłustych
-        ryb tygodniowo (po 140 g).
+        Ze względu na zanieczyszczenia NHS zaleca dziewczętom i kobietom, które mogą jeszcze mieć dzieci, najwyżej 2
+        porcje tłustych ryb tygodniowo (po 140 g).
     source: exp-food-nhs-fish
   - jurisdiction: SE
     status: advice
     detail:
       en: >-
-        Wild Baltic herring, salmon and trout: no more than 2–3 times a year for children, adolescents and women of
-        childbearing age, and no more than once a week for others.
+        For wild Baltic herring, salmon and trout the Swedish Food Agency advises no more than 2–3 times a year for
+        children, adolescents and women of childbearing age, and no more than once a week for others.
       pl: >-
-        Dziki śledź, łosoś i troć z Bałtyku: dzieci, młodzież i kobiety w wieku rozrodczym najwyżej 2–3 razy w roku,
-        pozostali najwyżej raz w tygodniu.
-    source: exp-food-slv-dioxins
-actions:
-  - text:
-      en: In pregnancy, while breastfeeding and for small children, leave out Baltic herring and Baltic salmon.
-      pl: W ciąży, podczas karmienia piersią i u małych dzieci zrezygnuj ze śledzia i łososia bałtyckiego.
-    source: exp-food-pacjent-fish
-  - text:
-      en: Check on the packaging or ask the seller where the fish was caught.
-      pl: Sprawdź na opakowaniu lub zapytaj sprzedawcę, skąd pochodzi ryba.
+        W przypadku dzikiego śledzia, łososia i troci z Bałtyku szwedzki urząd ds. żywności zaleca dzieciom, młodzieży
+        i kobietom w wieku rozrodczym najwyżej 2–3 razy w roku, a pozostałym najwyżej raz w tygodniu.
     source: exp-food-slv-dioxins
 priority:
   severity: 3

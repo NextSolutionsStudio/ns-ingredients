@@ -238,6 +238,7 @@ export const ExposureRule = z.object({
   source: slug,
 }).strict();
 
+/** Facts only. Assistants read these entries, so nothing in them tells the reader what to do; tests/kb checks it. */
 export const Exposure = z.object({
   id: slug,
   category: z.enum(EXPOSURE_CATEGORIES),
@@ -245,9 +246,8 @@ export const Exposure = z.object({
   summary: BiText,
   claims: z.array(ExposureClaim).min(1),
   rules: z.array(ExposureRule).optional(),
-  /** What the cited body advises doing about it. */
-  actions: z.array(z.object({ text: BiText, source: slug }).strict()).optional(),
-  /** Our editorial estimates behind the order; docs/METHODOLOGY.md, "Everyday exposures", defines the steps. */
+  /** Our editorial estimates behind the order; docs/METHODOLOGY.md, "Everyday exposures", defines the steps. `ease` and `basis`
+   *  are working notes about avoiding the thing, so the API does not return them. */
   priority: z.object({ severity: Step, exposure: Step, ease: Step, basis: BiText }).strict(),
   /** Entries of kb/ingredients about the same substance. They own its food-additive status; `rules` never repeats it. */
   ingredients: z.array(slug).optional(),

@@ -99,13 +99,6 @@ rules:
       en: in flavoured drinks
       pl: w napojach aromatyzowanych
     source: reg-1333-2008
-actions:
-  - text:
-      en: >-
-        Keep cola and other sweetened soft drinks, diet versions included, to seven servings a week at most.
-      pl: >-
-        Colę i inne słodzone napoje gazowane, także w wersji light, ogranicz do najwyżej siedmiu porcji tygodniowo.
-    source: exp-drinks-lo-2021-sweetened-drinks-ckd
 priority:
   severity: 2
   exposure: 3

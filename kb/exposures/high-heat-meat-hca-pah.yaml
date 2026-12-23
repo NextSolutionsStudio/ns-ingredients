@@ -96,26 +96,6 @@ rules:
         Narodowe Centrum Edukacji Żywieniowej zaleca grillować na żarze bez płomieni i na stalowej tacce oraz wybierać świeże mięso
         zamiast peklowanego i kiełbas.
     source: exp-kitchen-ncez-grill
-actions:
-  - text:
-      en: >-
-        Marinate meat in herbs and spices before grilling. In one study of grilled beef this cut the amount of HCAs.
-      pl: >-
-        Przed grillowaniem marynuj mięso w ziołach i przyprawach. W jednym badaniu grillowanej wołowiny zmniejszyło to
-        ilość HCA.
-    source: exp-kitchen-smith-2008
-  - text:
-      en: Turn the meat often and keep it away from open flame.
-      pl: Często obracaj mięso i trzymaj je z dala od otwartego ognia.
-    source: exp-food-nci-cooked-meat
-  - text:
-      en: Part-cook it in the microwave first, so that it needs less time over high heat.
-      pl: Najpierw podgrzej je w mikrofalówce, żeby krócej smażyło się w wysokiej temperaturze.
-    source: exp-food-nci-cooked-meat
-  - text:
-      en: Cut off charred parts and do not make gravy from the drippings.
-      pl: Odkrawaj przypalone części i nie rób sosu z tłuszczu, który wyciekł przy smażeniu.
-    source: exp-food-nci-cooked-meat
 priority:
   severity: 3
   exposure: 3

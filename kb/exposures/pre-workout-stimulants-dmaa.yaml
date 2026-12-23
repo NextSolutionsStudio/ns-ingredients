@@ -120,27 +120,6 @@ rules:
       pl: Holenderska inspekcja zdrowia klasyfikuje DMAA jako substancję czynną farmakologicznie.
     since: "2012-07-30"
     source: exp-kitchen-rivm-dmaa-2018
-actions:
-  - text:
-      en: Do not buy or use a supplement that contains DMAA.
-      pl: Nie kupuj i nie stosuj suplementów z DMAA.
-    source: exp-kitchen-fda-dmaa
-  - text:
-      en: >-
-        Look for its other names on the label: methylhexanamine, 1,3-dimethylamylamine, geranamine, geranium or Pelargonium
-        graveolens extract.
-      pl: >-
-        Szukaj na etykiecie innych nazw: metyloheksanamina, 1,3-dimetyloamyloamina, geranamina, ekstrakt z geranium lub
-        Pelargonium graveolens.
-    source: exp-kitchen-fda-dmaa
-  - text:
-      en: Treat DMBA and DMHA (octodrine) the same way. RIVM expects similar effects from them.
-      pl: Tak samo traktuj DMBA i DMHA (oktodrynę). RIVM spodziewa się po nich podobnych skutków.
-    source: exp-kitchen-rivm-dmaa-2018
-  - text:
-      en: If you compete in sport, remember that DMAA is on the WADA list of substances banned in competition.
-      pl: Jeśli startujesz w zawodach, pamiętaj, że DMAA jest na liście WADA substancji zabronionych podczas zawodów.
-    source: exp-kitchen-mhra-dmaa-2017
 priority:
   severity: 5
   exposure: 1

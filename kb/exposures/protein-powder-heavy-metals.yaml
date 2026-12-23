@@ -100,19 +100,6 @@ rules:
         Kalifornia przyjęła 0,5 µg ołowiu dziennie jako poziom dla skutków w rozrodczości. Większe narażenie wymaga ostrzeżenia;
         nie jest to zakaz sprzedaży.
     source: exp-kitchen-ccr-25805
-actions:
-  - text:
-      en: Do not make protein powder a daily habit; most people can meet their protein needs without it.
-      pl: Nie sięgaj po odżywkę białkową codziennie; większość osób pokryje zapotrzebowanie na białko bez niej.
-    source: exp-kitchen-cr-protein-2025
-  - text:
-      en: >-
-        If you use one often, limit the servings per week. Dairy powders such as whey generally had the least lead,
-        but half of those tested were still too high for daily use.
-      pl: >-
-        Przy częstym stosowaniu ogranicz liczbę porcji w tygodniu. Odżywki mleczne, np. serwatkowe, miały zwykle
-        najmniej ołowiu, ale połowa zbadanych i tak nie nadawała się do codziennego użytku.
-    source: exp-kitchen-cr-protein-2025
 priority:
   severity: 2
   exposure: 2

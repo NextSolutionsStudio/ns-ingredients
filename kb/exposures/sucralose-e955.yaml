@@ -113,11 +113,6 @@ rules:
       pl: Dopuszczona w 1998 r., a od 1999 r. do ogólnego użytku. Inaczej niż BfR, FDA uznaje ją za odporną na ciepło i odpowiednią do wypieków.
     since: "1998"
     source: swm-fda-sweeteners
-actions:
-  - text:
-      en: Do not bake, fry or roast with sucralose. Add it once the food has been cooked.
-      pl: Nie piecz ani nie smaż z sukralozą. Dodawaj ją dopiero po obróbce cieplnej.
-    source: swt-bfr-sucralose-2019
 priority:
   severity: 2
   exposure: 2

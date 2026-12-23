@@ -91,23 +91,6 @@ rules:
         środowisku. Obejmuje środki wykończalnicze do tkanin i wyroby tekstylne; dokumentacja ma być gotowa 12 marca
         2027 r.
     source: exp-textiles-ec-roadmap-2026
-actions:
-  - text:
-      en: >-
-        Wash new socks and sportswear before wearing them. That clearly lowers residues that are not bound to the
-        fibre.
-      pl: >-
-        Nowe skarpetki i odzież sportową upierz przed założeniem. To wyraźnie zmniejsza ilość pozostałości
-        niezwiązanych z włóknem.
-    source: exp-textiles-bfr-faq-2026
-  - text:
-      en: >-
-        OEKO-TEX STANDARD 100 caps BPA at 10 mg/kg. That removes only the worst items: most samples in the studies
-        were far below it.
-      pl: >-
-        OEKO-TEX STANDARD 100 ogranicza BPA do 10 mg/kg. To eliminuje tylko najgorsze wyroby, bo większość próbek w
-        badaniach miała znacznie mniej.
-    source: exp-oeko-tex-100-2026
 priority:
   severity: 2
   exposure: 2

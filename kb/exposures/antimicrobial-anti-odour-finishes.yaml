@@ -96,22 +96,6 @@ rules:
         BfR odradza triklosan w tekstyliach, a srebro wszędzie tam, gdzie ten sam efekt daje zwykła domowa higiena.
     since: "2012"
     source: exp-textiles-bfr-2012
-actions:
-  - text:
-      en: >-
-        For everyday clothes, skip "antibacterial", "anti-odour" and silver versions if ordinary washing gives the
-        same result.
-      pl: >-
-        Na co dzień nie wybieraj wersji „antybakteryjnych”, „antyzapachowych” ani ze srebrem, jeśli ten sam efekt daje
-        zwykłe pranie.
-    source: exp-textiles-bfr-2012
-  - text:
-      en: >-
-        Ask the seller which biocide the item was treated with. EU law gives them 45 days to answer, free of charge.
-      pl: >-
-        Zapytaj sprzedawcę, jakim środkiem biobójczym potraktowano produkt. Zgodnie z prawem UE ma 45 dni na bezpłatną
-        odpowiedź.
-    source: exp-reg-528-2012
 priority:
   severity: 2
   exposure: 2
