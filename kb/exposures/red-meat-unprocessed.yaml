@@ -1,0 +1,126 @@
+id: red-meat-unprocessed
+category: food
+name:
+  en: Unprocessed red meat (beef, pork, lamb)
+  pl: Nieprzetworzone czerwone mięso (wołowina, wieprzowina, jagnięcina)
+summary:
+  en: >-
+    Fresh meat of mammals. IARC calls it "probably carcinogenic", mainly because of bowel cancer, and stresses that the
+    human evidence is limited. Several authorities advise eating less of it; some reviewers judge the evidence too weak
+    for that. High-heat cooking adds compounds of its own.
+  pl: >-
+    Świeże mięso ssaków. IARC uznaje je za „prawdopodobnie rakotwórcze”, głównie ze względu na raka jelita grubego, i
+    zaznacza, że dowody u ludzi są ograniczone. Wiele instytucji zaleca jeść go mniej; część badaczy uważa dowody za
+    zbyt słabe. Smażenie i grillowanie dodają własne związki.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Red meat means the muscle meat of mammals: beef, veal, pork, lamb, mutton, horse and goat. Pan-frying or
+        grilling at high heat forms heterocyclic amines and polycyclic aromatic hydrocarbons, which change DNA in
+        laboratory tests.
+      pl: >-
+        Czerwone mięso to mięso mięśniowe ssaków: wołowina, cielęcina, wieprzowina, jagnięcina, baranina, konina i
+        kozina. Smażenie i grillowanie w wysokiej temperaturze tworzą aminy heterocykliczne i wielopierścieniowe
+        węglowodory aromatyczne, które w badaniach laboratoryjnych zmieniają DNA.
+    sources:
+      - { id: exp-food-who-meat-qa, locator: "definition of red meat" }
+      - { id: exp-food-nci-cooked-meat, locator: "1st question" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        IARC put red meat in Group 2A in 2015: limited evidence in people, mostly for bowel cancer, plus strong evidence
+        on how it could act. A pooled analysis by the World Cancer Research Fund found 12% higher bowel cancer risk per
+        100 g a day, with a confidence interval that reaches down to no increase.
+      pl: >-
+        W 2015 r. IARC zaliczyła czerwone mięso do grupy 2A: ograniczone dowody u ludzi, głównie dla raka jelita
+        grubego, i mocne dowody co do mechanizmu. W analizie zbiorczej World Cancer Research Fund ryzyko raka jelita
+        grubego było o 12% wyższe na każde 100 g dziennie, przy przedziale ufności sięgającym w dół do braku wzrostu.
+    sources:
+      - { id: exp-food-iarc-pr240, locator: "p. 1" }
+      - { id: exp-food-bell-2026, locator: "section on colorectal cancer (WCRF 2018 dose–response)" }
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        For red and processed meat together, a UK review puts an extra 70 g a day at roughly 16–19 more bowel cancers
+        per 1,000 people over a lifetime, on a base of 5–6 in 100, if the link is causal. It gives no such figure for
+        fresh red meat alone. Poland consumed 82 kg of meat of all kinds per resident in 2025.
+      pl: >-
+        Dla mięsa czerwonego i przetworów łącznie brytyjski przegląd podaje na każde 70 g dziennie więcej około 16–19
+        dodatkowych przypadków raka jelita grubego na 1000 osób w ciągu życia, przy ryzyku wyjściowym 5–6 na 100 i jeśli
+        związek jest przyczynowy. Dla samego świeżego mięsa takiej liczby nie ma. W Polsce w 2025 r. spożycie mięsa
+        ogółem wyniosło 82 kg na mieszkańca.
+    sources:
+      - { id: exp-food-bell-2026, locator: "paragraph applying the UK Biobank result to lifetime risk" }
+      - { id: exp-food-gus-consumption-2025, locator: "Table 2 (PDF news release)" }
+  - topic: misconception
+    certainty: maybe
+    kind: opinion
+    grade: C
+    note:
+      en: >-
+        The evidence is not settled either way. A 2022 review in Nature Medicine rated the links with bowel cancer, type
+        2 diabetes and heart disease as weak, and the NutriRECS panel (2019) suggested adults keep their usual intake.
+        WHO notes that higher intake is tied to these diseases and that no intake free of risk could be set.
+      pl: >-
+        Dowody nie przesądzają sprawy w żadną stronę. Przegląd w Nature Medicine z 2022 r. ocenił związki z rakiem
+        jelita grubego, cukrzycą typu 2 i chorobą serca jako słabe, a panel NutriRECS (2019) zasugerował pozostanie przy
+        dotychczasowym spożyciu. WHO podaje, że większe spożycie wiąże się z tymi chorobami, a ilości wolnej od ryzyka
+        nie udało się ustalić.
+    sources:
+      - { id: exp-food-lescinsky-2022, locator: "Abstract" }
+      - { id: exp-food-nutrirecs-2019, locator: "Abstract" }
+      - { id: exp-food-who-meat-qa, locator: "last four answers" }
+rules:
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: "The national healthy eating recommendations: no more than 500 g of red meat and meat products a week, together."
+      pl: "Krajowe zalecenia zdrowego żywienia: łącznie nie więcej niż 500 g mięsa czerwonego i przetworów mięsnych tygodniowo."
+    since: "2020-10-17"
+    source: exp-food-pacjent-diet
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: "The 2025–2030 dietary guidelines name red meat among recommended protein foods, next to poultry, fish, eggs and pulses."
+      pl: "Wytyczne żywieniowe na lata 2025–2030 wymieniają czerwone mięso wśród zalecanych źródeł białka, obok drobiu, ryb, jaj i strączków."
+    since: "2026-01"
+    source: exp-food-dga-2025-2030
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The NHS advises anyone eating more than 90 g of red and processed meat a day (cooked weight) to cut down to 70
+        g.
+      pl: >-
+        NHS zaleca osobom jedzącym ponad 90 g mięsa czerwonego i przetworów dziennie (po obróbce) zejść do 70 g.
+    source: exp-food-nhs-meat
+priority:
+  severity: 3
+  exposure: 4
+  ease: 2
+  basis:
+    en: >-
+      A plausible modest rise in bowel cancer, backed by observational studies that reviewers rate differently. Meat
+      consumption in Poland is high, so eating less of it takes a change of habits, not a single swap.
+    pl: >-
+      Możliwy, umiarkowany wzrost ryzyka raka jelita grubego, oparty na badaniach obserwacyjnych, które różnie się
+      ocenia. Spożycie mięsa w Polsce jest duże, więc ograniczenie wymaga zmiany nawyków, a nie jednej zamiany.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No lifetime risk figure for unprocessed red meat alone was found in a source that was opened."
+  - "The often-quoted 17% per 100 g a day from IARC's 2015 Lancet Oncology paper was not verified: the paper has no abstract and did not open. The WCRF figure is used instead."
+  - "In UK Biobank red meat was associated with colon cancer (PMID 32814947); only the abstract was seen, and it is not cited."

@@ -12,6 +12,7 @@ import type {
   SourceT,
   VariantT,
 } from "../kb/schema.ts";
+import { type RankedExposure, rankExposures } from "./exposures.ts";
 import { baseENumber, canonicalENumber, normName, trigrams, trigramSimilarity } from "./normalize.ts";
 
 export interface NameEntry {
@@ -246,6 +247,8 @@ export class KbIndex {
   readonly implications = new Map<string, ImplicationT>();
   readonly sources = new Map<string, SourceT>();
   readonly classes = new Map<string, FunctionClassT>();
+  /** Everyday exposures in rank order, low-concern entries last. Label analysis never reads them. */
+  readonly exposures: RankedExposure[];
   readonly names: NameEntry[] = [];
   private readonly byNorm = new Map<string, NameEntry>();
   /** Normalised `exact_names`: whole-item matches only (exact or fuzzy), never a sub-phrase or a search hit. */
@@ -285,6 +288,7 @@ export class KbIndex {
     this.counts = bundle.counts;
     for (const i of bundle.implications) this.implications.set(i.code, i);
     for (const s of bundle.sources) this.sources.set(s.id, s);
+    this.exposures = rankExposures(bundle.exposures ?? []);
     for (const c of bundle.classes) {
       this.classes.set(c.id, c);
       for (const n of allNames(c.names)) this.classByNorm.set(normName(n.name), c.id);

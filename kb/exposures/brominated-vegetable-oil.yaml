@@ -1,0 +1,118 @@
+id: brominated-vegetable-oil
+category: drinks
+name:
+  en: Brominated vegetable oil (BVO) in imported citrus drinks
+  pl: Bromowany olej roślinny (BVO) w importowanych napojach cytrusowych
+summary:
+  en: >-
+    Vegetable oil treated with bromine, once used in some US citrus drinks to keep the flavouring from floating to the top. In
+    rats it changed the thyroid and left bromine in the body. It is not allowed in the EU, and the US and Canada withdrew
+    permission in 2024, so it matters only for old imported stock.
+  pl: >-
+    Olej roślinny z dodanym bromem, dawniej używany w niektórych amerykańskich napojach cytrusowych, żeby aromat nie wypływał
+    na wierzch. U szczurów zmieniał tarczycę i odkładał brom w organizmie. W UE jest niedozwolony, a USA i Kanada wycofały
+    zgodę w 2024 r., więc dotyczy tylko starych zapasów z importu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Bromine is added to a vegetable oil such as soybean oil. In the US it was allowed only as a stabiliser for fruit
+        flavourings in drinks. Many makers had already replaced it before the ban, and few US drinks still contained it.
+      pl: >-
+        Do oleju roślinnego, np. sojowego, przyłącza się brom. W USA wolno go było używać tylko jako stabilizatora aromatów
+        owocowych w napojach. Wielu producentów zrezygnowało z niego jeszcze przed zakazem i zawierało go już niewiele
+        amerykańskich napojów.
+    sources: [{ id: exp-drinks-fda-bvo }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        In rats BVO altered thyroid tissue and thyroid hormone signals, and brominated fats built up in the body. FDA says these
+        doses were closer to human intake than in older studies. Effects on the heart and liver in earlier animal studies came at
+        far higher doses.
+      pl: >-
+        U szczurów BVO zmieniał tkankę tarczycy i sygnały hormonalne, a bromowane tłuszcze gromadziły się w organizmie. Według
+        FDA dawki były bliższe spożyciu przez ludzi niż w starszych badaniach. Zmiany w sercu i wątrobie we wcześniejszych badaniach
+        na zwierzętach występowały przy dużo wyższych dawkach.
+    sources:
+      - { id: exp-drinks-fr-bvo-2024, locator: "Background; rodent studies published in 2022" }
+      - { id: exp-drinks-hc-bvo-assessment-2024 }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The US limit was 15 mg per kg of drink. FDA's cautious estimate of intake was 5 mg a day on average and 9 mg for heavy
+        consumers. Health Canada could not set an acceptable daily intake, but saw no immediate health concern.
+      pl: >-
+        W USA limit wynosił 15 mg na kg napoju. FDA ostrożnie szacowała spożycie na 5 mg dziennie średnio i 9 mg u osób pijących
+        dużo takich napojów. Kanadyjskie ministerstwo zdrowia nie zdołało ustalić dopuszczalnego dziennego spożycia, ale nie
+        stwierdziło bezpośredniego zagrożenia.
+    sources:
+      - { id: exp-drinks-fr-bvo-2024, locator: "Dietary exposure estimate" }
+      - { id: exp-drinks-hc-bvo-assessment-2024 }
+rules:
+  - jurisdiction: EU
+    status: not_authorised
+    detail:
+      en: Not on the EU list of permitted food additives, so food containing it may not be sold.
+      pl: Nie ma go w unijnym wykazie dozwolonych dodatków, więc żywności z BVO nie wolno sprzedawać.
+    source: reg-1333-2008
+  - jurisdiction: US
+    status: banned
+    detail:
+      en: >-
+        FDA withdrew the permission for use in food. Makers had until 2 August 2025 to change recipes and sell off stock.
+      pl: >-
+        FDA cofnęła zgodę na stosowanie w żywności. Producenci mieli czas do 2 sierpnia 2025 r. na zmianę receptur i wyprzedaż
+        zapasów.
+    since: "2024-08-02"
+    source: exp-drinks-fda-bvo
+  - jurisdiction: US-CA
+    status: banned
+    detail:
+      en: >-
+        From 1 January 2027 California separately bans the making and sale of food with BVO, potassium bromate,
+        propylparaben or Red 3, with a civil penalty of up to $5,000 for a first violation and $10,000 for later ones.
+      pl: >-
+        Od 1 stycznia 2027 r. Kalifornia osobno zakazuje produkcji i sprzedaży żywności z BVO, bromianem potasu,
+        propyloparabenem lub czerwienią Red 3. Kara cywilna to do 5000 dolarów za pierwsze naruszenie i 10 000 za
+        kolejne.
+    since: "2027-01-01"
+    source: exp-drinks-ca-hsc-109025
+  - jurisdiction: UK
+    status: not_authorised
+    detail:
+      en: Trading-standards guidance names BVO among additives that are not authorised but have turned up in imported food.
+      pl: Wytyczne inspekcji handlowej wymieniają BVO wśród niedozwolonych dodatków spotykanych w żywności z importu.
+    source: exp-drinks-uk-business-companion-additives
+  - jurisdiction: CA
+    status: banned
+    detail:
+      en: Removed from Canada's list of permitted additives, with a transition period until 30 August 2025.
+      pl: Skreślony z kanadyjskiego wykazu dozwolonych dodatków, z okresem przejściowym do 30 sierpnia 2025 r.
+    since: "2024-08-30"
+    source: exp-drinks-hc-bvo-removal-2024
+priority:
+  severity: 3
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      Lasting thyroid effects are plausible but shown only in animals. EU drinks may not contain it and North America has
+      withdrawn it, so contact in Poland is rare and reading the label of an import settles it.
+    pl: >-
+      Trwały wpływ na tarczycę jest możliwy, ale wykazano go tylko u zwierząt. W napojach z UE jest niedozwolony, a Ameryka
+      Północna go wycofała, więc w Polsce trafia się rzadko i wystarczy sprawdzić etykietę importowanego napoju.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "California's own site refused the fetch tool; the section was read at FindLaw."
+  - "The date on which EU law first excluded BVO was not established."

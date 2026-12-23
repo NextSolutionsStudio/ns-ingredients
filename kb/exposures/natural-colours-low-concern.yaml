@@ -1,0 +1,154 @@
+id: natural-colours-low-concern
+category: food_colours
+name:
+  en: Plant-based colours (curcumin, carotenes, paprika extract, beetroot red, anthocyanins)
+  pl: Barwniki roślinne (kurkumina, karoteny, ekstrakt z papryki, czerwień buraczana, antocyjany)
+summary:
+  en: >-
+    Pigments from turmeric, carrots, paprika, beetroot and berries, widely used instead of synthetic dyes. EFSA sees no
+    safety concern at the amounts used in food, with a few conditions. One large French cohort linked several of them to
+    more type 2 diabetes. That is not proof of a cause and has yet to be repeated.
+  pl: >-
+    Pigmenty z kurkumy, marchwi, papryki, buraków i owoców jagodowych, często stosowane zamiast barwników syntetycznych.
+    EFSA nie widzi zagrożenia przy ilościach używanych w żywności, z kilkoma zastrzeżeniami. Jedna duża francuska
+    kohorta powiązała kilka z nich z częstszą cukrzycą typu 2. To nie dowodzi przyczyny i wymaga powtórzenia.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Curcumin (E100) is extracted from turmeric with solvents, beetroot red (E162) is pressed or extracted with water
+        from beets, and anthocyanins (E163) come from vegetables and fruit. Carotenes (E160a) can come from plants or
+        algae, but also from chemical synthesis or a fungus.
+      pl: >-
+        Kurkuminę (E100) ekstrahuje się z kurkumy rozpuszczalnikami, czerwień buraczaną (E162) wyciska się z buraków lub
+        ekstrahuje wodą, a antocyjany (E163) pochodzą z warzyw i owoców. Karoteny (E160a) mogą pochodzić z roślin lub
+        alg, ale też z syntezy chemicznej albo z grzyba.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 100, E 162 and E 163, Definition (text of 23 April 2024)" }
+      - { id: efsa-carotenes-2012, locator: "abstract" }
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        EFSA found no safety concern for beta-carotene as a colour if colours and supplements together add no more than
+        ordinary food does (5 to 10 mg a day). Paprika extract was not carcinogenic and intakes were below its limit.
+        For water extracts of grape skin and blackcurrant (anthocyanins), a concern was judged unlikely.
+      pl: >-
+        EFSA nie stwierdziła zagrożenia ze strony beta-karotenu jako barwnika, jeśli barwniki i suplementy razem
+        dostarczają go nie więcej niż zwykła żywność (5–10 mg dziennie). Ekstrakt z papryki nie był rakotwórczy,
+        a spożycie mieściło się w limicie. W przypadku wodnych ekstraktów ze skórek winogron i czarnej porzeczki
+        (antocyjany) uznała zagrożenie za mało prawdopodobne.
+    sources:
+      - { id: efsa-carotenes-2012, locator: "abstract" }
+      - { id: exp-colours-efsa-paprika-2015, locator: "abstract" }
+      - { id: exp-colours-efsa-anthocyanins-2013, locator: "abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        In a French cohort of about 108,700 adults (2026), the highest intakes went with more type 2 diabetes: 49% for
+        curcumin, 44% for beta-carotene, 40% for anthocyanins. A sister paper linked beta-carotene to 16% more cancer.
+        Such studies cannot prove a cause, and the authors ask for more research.
+      pl: >-
+        We francuskiej kohorcie około 108 700 dorosłych (2026) najwyższe spożycie wiązało się z częstszą cukrzycą typu
+        2: o 49% dla kurkuminy, 44% dla beta-karotenu i 40% dla antocyjanów. Druga praca powiązała beta-karoten z rakiem
+        częstszym o 16%. Takie badania nie dowodzą przyczyny, a autorzy proszą o dalsze.
+    sources:
+      - { id: exp-colours-shah-diabetes-2026, locator: "abstract; Discussion, limitations" }
+      - { id: exp-colours-shah-cancer-2026, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Acceptable daily intakes per kg of body weight: curcumin 3 mg, paprika extract 24 mg. For curcumin, toddlers and
+        children with the highest intakes were at the limit in 2014, and above it in one survey each. For carotenes and
+        anthocyanins EFSA had too little data to set a number.
+      pl: >-
+        Dopuszczalne dzienne spożycie na kg masy ciała: kurkumina 3 mg, ekstrakt z papryki 24 mg. W 2014 r. małe dzieci
+        i dzieci o najwyższym spożyciu kurkuminy były na granicy limitu, a w jednym badaniu dla każdej z tych grup
+        powyżej niego. Dla karotenów i antocyjanów EFSA miała za mało danych, by podać liczbę.
+    sources:
+      - { id: exp-colours-efsa-curcumin-2014, locator: "abstract" }
+      - { id: exp-colours-efsa-paprika-2015, locator: "abstract" }
+      - { id: efsa-carotenes-2012, locator: "abstract" }
+      - { id: exp-colours-efsa-anthocyanins-2013, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        An E number does not mean synthetic. It means that the additive has been assessed and approved in the EU, and
+        beetroot red has one too. An extract in which the pigment was not selectively concentrated can count as a food
+        with colouring properties instead of an additive.
+      pl: >-
+        Numer E nie oznacza, że barwnik jest syntetyczny. Oznacza, że dodatek oceniono i dopuszczono w UE; ma go także
+        czerwień buraczana. Ekstrakt, w którym nie zagęszczono wybiórczo samego barwnika, może być uznany za żywność
+        o właściwościach barwiących, a nie za dodatek.
+    sources:
+      - { id: exp-colours-efsa-topic, locator: "introduction and table of colours" }
+      - { id: exp-colours-colouring-foods-guidance, locator: "document page" }
+rules:
+  - jurisdiction: EU
+    status: authorised
+    scope: { en: curcumin (E100), pl: kurkumina (E100) }
+    detail:
+      en: >-
+        Shares one maximum level with a group of other colours: 300 mg/kg in most sweets, 100 mg/l in flavoured drinks.
+      pl: >-
+        Ma wspólny limit z grupą innych barwników: 300 mg/kg w większości słodyczy, 100 mg/l w napojach aromatyzowanych.
+    source: reg-1333-2008
+  - jurisdiction: EU
+    status: authorised
+    scope: { en: anthocyanins (E163), pl: antocyjany (E163) }
+    detail:
+      en: No numerical limit where colours are allowed; makers may use only as much as they need.
+      pl: Bez limitu liczbowego tam, gdzie barwniki są dozwolone; producent może użyć tylko tyle, ile potrzebuje.
+    source: reg-1333-2008
+  - jurisdiction: EU
+    status: not_authorised
+    scope: { en: in foods for infants and young children, pl: w żywności dla niemowląt i małych dzieci }
+    detail:
+      en: Colours may not be added to these foods.
+      pl: Do takiej żywności nie wolno dodawać barwników.
+    source: exp-colours-efsa-beetroot-2016
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        Turmeric, beta-carotene, paprika, beet powder and grape colours are allowed in food without the batch testing
+        that synthetic dyes need.
+      pl: >-
+        Kurkuma, beta-karoten, papryka, proszek z buraka i barwniki z winogron są dozwolone w żywności bez badania
+        każdej partii, wymaganego dla barwników syntetycznych.
+    source: exp-colours-fda-color-summary
+ingredients: [carotenes, beetroot-red, paprika-extract]
+priority:
+  severity: 1
+  exposure: 5
+  ease: 2
+  basis:
+    en: >-
+      EFSA found no safety concern at the amounts used in food. The links with diabetes and cancer come from one cohort
+      and are not proven, so they do not raise the severity. These colours are in many everyday foods.
+    pl: >-
+      EFSA nie stwierdziła zagrożenia przy ilościach używanych w żywności. Związki z cukrzycą i rakiem pochodzą z jednej
+      kohorty i nie są dowiedzione, więc nie podnoszą oceny. Barwniki te są w wielu codziennych produktach.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "If the French cohort's findings are repeated elsewhere, severity should be raised."
+  - "Spirulina is not covered: no EU source on its status as a colour or colouring food was opened."
+  - "EFSA could not conclude on the use of mixed plant carotenes as such (2012), only on beta-carotene and on carotenes from palm fruit oil, carrots and algae."

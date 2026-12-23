@@ -1,0 +1,148 @@
+id: other-synthetic-colours-blue-black-brown
+category: food_colours
+name:
+  en: Blue, black and brown synthetic colours (E132, E133, E151, E155)
+  pl: Syntetyczne barwniki niebieskie, czarne i brązowe (E132, E133, E151, E155)
+summary:
+  en: >-
+    Four synthetic dyes for blue, green, black and brown foods. EFSA has not found a safety concern at the amounts
+    makers report using; its worst-case estimates for children come out above some limits. The two blues are being
+    dropped from US food by agreement, not because of a new finding.
+  pl: >-
+    Cztery syntetyczne barwniki do żywności niebieskiej, zielonej, czarnej i brązowej. EFSA nie stwierdziła zagrożenia
+    przy ilościach, które zgłaszają producenci; najostrożniejsze szacunki dla dzieci przekraczają niektóre limity. Dwa
+    niebieskie znikają z żywności w USA na mocy uzgodnień z branżą, a nie z powodu nowych odkryć.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        All four are synthetic. Brilliant black (E151) and brown HT (E155) are azo dyes. Brilliant blue (E133) and
+        indigotine (E132) are sold in the US as FD&C Blue No. 1 and Blue No. 2, and the US counts them among
+        petroleum-based dyes.
+      pl: >-
+        Wszystkie cztery są syntetyczne. Czerń brylantowa (E151) i brąz HT (E155) to barwniki azowe. Błękit brylantowy
+        (E133) i indygotyna (E132) to w USA FD&C Blue No. 1 i Blue No. 2, zaliczane tam do barwników z ropy naftowej.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 132, E 133, E 151 and E 155 (text of 23 April 2024)" }
+      - { id: exp-colours-fda-color-summary, locator: "Part 74, Subpart A" }
+      - { id: csh-fda-petroleum-dye-pledges }
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        EFSA saw no safety concern for indigotine at reported use (2023). For brilliant blue (2010) and brown HT (2014),
+        estimates based on reported use were below the limits. For brilliant black (2010) intakes were generally below
+        the limit, but children with the highest intakes could go over it.
+      pl: >-
+        EFSA nie widziała zagrożenia ze strony indygotyny przy zgłaszanym stosowaniu (2023). Dla błękitu brylantowego
+        (2010) i brązu HT (2014) szacunki oparte na zgłaszanym stosowaniu były poniżej limitów. W przypadku czerni
+        brylantowej (2010) spożycie było na ogół poniżej limitu, ale dzieci o najwyższym spożyciu mogły go przekroczyć.
+    sources:
+      - { id: exp-colours-efsa-e132-2023, locator: "abstract" }
+      - { id: exp-colours-efsa-e133-2010, locator: "abstract" }
+      - { id: exp-colours-efsa-e155-2014, locator: "abstract" }
+      - { id: exp-colours-efsa-e151-2010, locator: "abstract" }
+  - topic: effect
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Two warning signs did not hold up. One rat study reported testicle damage from indigotine; a new 56-day study
+        did not confirm it. Brilliant black damaged DNA in two cell tests, but long-term animal studies found no cancer.
+      pl: >-
+        Dwa niepokojące sygnały się nie potwierdziły. W jednym badaniu indygotyna uszkadzała jądra szczurów; nowe,
+        56-dniowe badanie tego nie potwierdziło. Czerń brylantowa uszkadzała DNA w dwóch testach na komórkach, ale
+        długotrwałe badania na zwierzętach nie wykazały raka.
+    sources:
+      - { id: exp-colours-efsa-e132-2023, locator: "abstract" }
+      - { id: exp-colours-efsa-e151-2010, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Acceptable daily intakes per kg of body weight: brilliant blue 6 mg, indigotine 5 mg, brilliant black 5 mg,
+        brown HT 1.5 mg. In the EU they share one maximum with other colours of their group: 300 mg/kg in most sweets
+        and 100 mg/l in flavoured drinks, of which brown HT at most 50.
+      pl: >-
+        Dopuszczalne dzienne spożycie na kg masy ciała: błękit brylantowy 6 mg, indygotyna 5 mg, czerń brylantowa 5 mg,
+        brąz HT 1,5 mg. W UE mają wspólny limit z innymi barwnikami swojej grupy: 300 mg/kg w większości słodyczy i 100
+        mg/l w napojach aromatyzowanych, w tym brąz HT najwyżej 50.
+    sources:
+      - { id: exp-colours-efsa-e133-2010, locator: "abstract" }
+      - { id: exp-colours-efsa-e132-2023, locator: "abstract" }
+      - { id: exp-colours-efsa-e151-2010, locator: "abstract" }
+      - { id: exp-colours-efsa-e155-2014, locator: "abstract" }
+      - { id: reg-1333-2008, locator: "Annex II, Part C (Group III) and Part E, 05.2 and 14.1.4 (consolidated text of 8 November 2026)" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        They do not carry the EU warning about activity and attention in children. That does not mean they were cleared:
+        the 2007 trial behind the warning tested six other colours and not these.
+      pl: >-
+        Nie dotyczy ich unijne ostrzeżenie o wpływie na aktywność i uwagę dzieci. To nie znaczy, że wykluczono taki
+        wpływ: badanie z 2007 r., na którym oparto ostrzeżenie, obejmowało sześć innych barwników.
+    sources:
+      - { id: reg-1333-2008, locator: "Annex V" }
+      - { id: exp-colours-efsa-southampton-2008, locator: "note 2" }
+rules:
+  - jurisdiction: US
+    status: phase_out
+    scope: { en: Blue No. 1 (E133) and Blue No. 2 (E132), pl: Blue No. 1 (E133) i Blue No. 2 (E132) }
+    detail:
+      en: >-
+        Allowed in food. The FDA is working with makers to end their use by the end of 2027; this is voluntary, not
+        a ban.
+      pl: >-
+        Dozwolone w żywności. FDA uzgadnia z producentami rezygnację z nich do końca 2027 r.; to dobrowolne, a nie
+        zakaz.
+    source: csh-fda-petroleum-dye-pledges
+  - jurisdiction: US-CA
+    status: banned
+    scope: { en: in middle and high schools, pl: w szkołach średnich (middle i high school) }
+    detail:
+      en: >-
+        From 31 December 2027 Blue No. 1 and Blue No. 2 may not be in food sold to pupils of middle and high schools,
+        or in their school-meal main courses. Food supplied by the federal government is exempt.
+      pl: >-
+        Od 31 grudnia 2027 r. barwników Blue No. 1 i Blue No. 2 nie może być w żywności sprzedawanej uczniom szkół
+        średnich (middle i high school) ani w daniach głównych szkolnych posiłków. Wyjątkiem jest żywność dostarczana
+        przez rząd federalny.
+    since: "2027-12-31"
+    source: exp-colours-ca-edc-49431-2
+  - jurisdiction: US-WV
+    status: banned
+    scope: { en: in school meals, pl: w posiłkach szkolnych }
+    detail:
+      en: Blue No. 1 and Blue No. 2 are among seven dyes barred from school meals.
+      pl: Blue No. 1 i Blue No. 2 są wśród siedmiu barwników zakazanych w posiłkach szkolnych.
+    since: "2025-08-01"
+    source: exp-colours-wv-hb2354-2025
+ingredients: [indigotine, brilliant-blue-fcf, brilliant-black-bn, brown-ht]
+priority:
+  severity: 1
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      EFSA has not found a safety concern at reported use, and earlier warning signs in rats and cells were not
+      confirmed. They are mostly in brightly coloured sweets, desserts and drinks.
+    pl: >-
+      EFSA nie stwierdziła zagrożenia przy zgłaszanym stosowaniu, a wcześniejsze niepokojące wyniki u szczurów i na
+      komórkach się nie potwierdziły. Barwniki te są głównie w intensywnie kolorowych słodyczach, deserach i napojach.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA refined its intake estimate for brilliant black (E151) in 2015; that statement was not opened, so the 2010 figures are used."

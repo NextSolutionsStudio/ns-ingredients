@@ -1,0 +1,96 @@
+id: gas-stoves-cooking-fumes
+category: air
+name:
+  en: "Gas cooking: nitrogen dioxide and benzene in the kitchen"
+  pl: "Gotowanie na gazie: dwutlenek azotu i benzen w kuchni"
+summary:
+  en: >-
+    Gas burners and ovens release nitrogen dioxide, carbon monoxide and a little benzene into the kitchen. Reviews link gas
+    cooking to somewhat more asthma, pneumonia and chronic lung disease than electric cooking, but the results conflict and
+    the increases are small. Small, poorly aired kitchens get the highest levels.
+  pl: >-
+    Palniki i piekarniki gazowe uwalniają w kuchni dwutlenek azotu, tlenek węgla i niewielkie ilości benzenu. Przeglądy badań
+    łączą gotowanie na gazie z nieco częstszą astmą, zapaleniem płuc i POChP niż przy kuchni elektrycznej, ale wyniki są
+    sprzeczne, a różnice małe. Najwyższe stężenia są w małych, słabo wietrzonych kuchniach.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Burning gas forms these compounds, whatever is being cooked. In 87 US homes, burners and ovens gave off 2.8-6.5 µg of
+        benzene a minute, 10 to 25 times more than electric coil or radiant hobs. Induction hobs gave off none that could be
+        detected.
+      pl: >-
+        Związki te powstają przy spalaniu gazu, niezależnie od potrawy. W 87 domach w USA palniki i piekarniki wydzielały
+        2,8–6,5 µg benzenu na minutę, 10–25 razy więcej niż zwykłe płyty elektryczne. Przy płytach indukcyjnych benzenu nie
+        wykryto.
+    sources: [{ id: exp-kashtan-2023-benzene, locator: "abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        A 2013 meta-analysis tied gas cooking to childhood asthma (OR 1.32, 95% CI 1.18–1.48). A 2024 review found a
+        weaker, non-significant link (1.09, 0.99–1.19), and more pneumonia (1.26) and COPD (1.15) than with
+        electricity, though not in the higher-quality studies. A study of 512,707 children in 47 countries found no
+        link with asthma.
+      pl: >-
+        Metaanaliza z 2013 r. powiązała gotowanie na gazie z astmą u dzieci (OR 1,32, 95% CI 1,18–1,48). Przegląd z
+        2024 r. wykazał związek słabszy i nieistotny statystycznie (1,09; 0,99–1,19) oraz więcej zapaleń płuc (1,26) i
+        POChP (1,15) niż przy kuchniach elektrycznych, ale nie w badaniach lepszej jakości. Badanie 512 707 dzieci z
+        47 krajów nie wykazało związku z astmą.
+    sources:
+      - { id: exp-lin-2013-gas-cooking, locator: "abstract" }
+      - { id: exp-puzzolo-2024-gas, locator: "abstract, Findings" }
+      - { id: exp-wong-2013-isaac-fuels, locator: "abstract" }
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A US model based on measurements in over 100 homes puts the extra long-term nitrogen dioxide from gas and propane
+        stoves at 4 ppb on average, 75% of the WHO guideline. People in homes under about 75 m² got four times more than
+        those in homes over about 280 m².
+      pl: >-
+        Amerykański model oparty na pomiarach w ponad 100 domach szacuje, że kuchenka na gaz lub propan dodaje średnio
+        4 ppb dwutlenku azotu w długim okresie, czyli 75% zalecanej przez WHO granicy. W mieszkaniach poniżej około 75 m²
+        narażenie było czterokrotnie większe niż w domach powyżej około 280 m².
+    sources: [{ id: exp-kashtan-2024-no2, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        A hood alone is no guarantee. In a randomised trial in homes with unvented gas stoves, fitting a hood did not change
+        nitrogen dioxide significantly, while switching to an electric stove cut it by 51% in the kitchen and 42% in the
+        bedroom.
+      pl: >-
+        Sam okap niczego nie gwarantuje. W badaniu z randomizacją w domach z kuchenkami gazowymi bez odprowadzania spalin
+        montaż okapu nie zmienił istotnie stężenia dwutlenku azotu, a wymiana kuchenki na elektryczną obniżyła je o 51%
+        w kuchni i o 42% w sypialni.
+    sources: [{ id: exp-paulin-2014-no2, locator: "abstract" }]
+priority:
+  severity: 3
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      The link with asthma, pneumonia and COPD is plausible but small and disputed. It concerns homes that cook on gas.
+      Venting outdoors and airing the kitchen are quick steps.
+    pl: >-
+      Związek z astmą, zapaleniem płuc i POChP jest prawdopodobny, ale słaby i sporny. Dotyczy mieszkań z kuchnią gazową.
+      Okap z wyprowadzeniem na zewnątrz i wietrzenie to szybkie kroki.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The emission and nitrogen dioxide figures come from US homes; no comparable measurements from Polish kitchens were found."
+  - "In the 2024 review the pneumonia and COPD effects were smaller and not significant in the higher-quality studies."
+  - "Particles and fumes from frying, which arise with any cooker, are not covered: no source for their effect was opened."
+  - "The share of Polish homes that cook on gas was not found on an opened page, so the exposure step is an estimate."

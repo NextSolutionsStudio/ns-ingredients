@@ -1,0 +1,84 @@
+id: dimethyl-dicarbonate-e242
+category: drinks
+name:
+  en: Dimethyl dicarbonate (E 242) in bottled drinks
+  pl: Diwęglan dimetylu (E 242) w napojach butelkowanych
+summary:
+  en: >-
+    A liquid added to drinks at bottling to kill yeasts and other microbes without heating. It breaks down in the drink, so none
+    of it is left when you open the bottle. EFSA looked at the breakdown products, methanol included, and found no indication
+    of a safety concern at the levels used.
+  pl: >-
+    Płyn dodawany przy butelkowaniu, żeby bez podgrzewania zabić drożdże i inne drobnoustroje. W napoju się rozkłada, więc po
+    otwarciu butelki już go nie ma. EFSA oceniła produkty rozpadu, w tym metanol, i nie znalazła powodów do obaw przy
+    stosowanych ilościach.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        In the drink it quickly turns into carbon dioxide and methanol. A little also reacts with other ingredients to form
+        dimethyl carbonate, methyl ethyl carbonate and methyl carbamate.
+      pl: >-
+        W napoju szybko zamienia się w dwutlenek węgla i metanol. Część reaguje też z innymi składnikami i tworzy węglan dimetylu,
+        węglan etylowo-metylowy oraz karbaminian metylu.
+    sources: [{ id: exp-drinks-efsa-dmdc-2015, locator: "Abstract" }]
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        EFSA (2015) lacked the data to set an acceptable daily intake, but found no indication of a safety concern at the reported
+        uses. Its assessment covered methanol and the other products formed in the drink. It asked for a new assessment if the
+        use changes.
+      pl: >-
+        EFSA (2015) nie miała danych, by ustalić dopuszczalne dzienne spożycie, ale przy zgłoszonych zastosowaniach nie znalazła
+        powodów do obaw. Ocena objęła metanol i inne związki powstające w napoju. Gdyby warunki stosowania się zmieniły, potrzebna
+        będzie nowa ocena.
+    sources: [{ id: exp-drinks-efsa-dmdc-2015, locator: "Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The WHO/FAO expert committee accepted up to 250 mg per litre in 1990, and the EU uses the same ceiling. It applies to the
+        amount added; in the finished drink the substance must not be detectable.
+      pl: >-
+        Komitet ekspertów WHO/FAO zaakceptował w 1990 r. do 250 mg na litr i taki sam pułap obowiązuje w UE. Dotyczy on ilości
+        dodanej; w gotowym napoju substancja nie może być wykrywalna.
+    sources:
+      - { id: exp-drinks-jecfa-dmdc-1990 }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4, footnote 24 (consolidated text of 8 November 2026)" }
+rules:
+  - jurisdiction: EU
+    status: authorised
+    detail:
+      en: >-
+        Permitted in flavoured drinks, alcohol-free wine, cider and perry, up to 250 mg added per litre and with no detectable
+        residue.
+      pl: >-
+        Dozwolony w napojach aromatyzowanych, winie bezalkoholowym, cydrze i perry, do 250 mg dodanych na litr i bez wykrywalnych
+        pozostałości.
+    source: reg-1333-2008
+priority:
+  severity: 1
+  exposure: 3
+  ease: 2
+  basis:
+    en: >-
+      No harm was found at the levels used, and none of it is left in the drink. It may be used in many kinds of bottled drinks,
+      and since it breaks down there is little a buyer can do about it.
+    pl: >-
+      Przy stosowanych ilościach nie stwierdzono szkód, a w napoju nic z niego nie zostaje. Wolno go używać w wielu napojach
+      butelkowanych, a ponieważ się rozkłada, kupujący ma na to niewielki wpływ.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Only the abstract of the EFSA 2015 opinion could be read (through OpenAlex)."
+  - "kb/ingredients has no curated entry for E 242 (only generated identity data), so the EU status is stated here."
+  - "Not checked whether E 242 has to appear in the ingredient list of a treated drink."

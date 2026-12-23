@@ -1,0 +1,95 @@
+id: acesulfame-k-e950
+category: drinks
+name:
+  en: Acesulfame K (E 950)
+  pl: Acesulfam K (E 950)
+summary:
+  en: >-
+    A synthetic sweetener, about 200 times sweeter than sugar, usually combined with others in zero drinks and chewing
+    gum. EFSA re-assessed it in 2025, found no harm at the amounts people take in and raised the daily limit. It asked
+    for a cap on one possible impurity.
+  pl: >-
+    Syntetyczny słodzik, około 200 razy słodszy od cukru, zwykle łączony z innymi w napojach zero i gumach do żucia.
+    EFSA oceniła go ponownie w 2025 r., nie stwierdziła szkód przy spożywanych ilościach i podniosła limit dzienny.
+    Zaleciła wprowadzenie limitu dla jednego możliwego zanieczyszczenia.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Made by chemical synthesis in several steps with dichloromethane as the solvent, then purified by repeated
+        crystallisation. The solvent was below the detection limit of 1 mg per kg in the samples EFSA saw.
+      pl: >-
+        Powstaje w kilkuetapowej syntezie chemicznej z dichlorometanem jako rozpuszczalnikiem, a potem jest oczyszczany
+        przez wielokrotną krystalizację. W próbkach przedstawionych EFSA rozpuszczalnika było mniej, niż wynosi granica
+        wykrywalności (1 mg na kg).
+    sources: [{ id: swt-efsa-acesulfame-2025, locator: "Section 3.1.2; Discussion" }]
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        EFSA (2025) found no concern about gene damage from acesulfame K or its breakdown products, and no new study on
+        which a limit could be based. The limit rests on the highest dose tested in a long-term rat study, which caused
+        no adverse effects.
+      pl: >-
+        EFSA (2025) nie stwierdziła obaw o uszkadzanie genów przez acesulfam K i produkty jego rozpadu ani nie znalazła
+        nowych badań, na których można by oprzeć limit. Obecny limit opiera się na najwyższej dawce z długotrwałego
+        badania na szczurach, która nie wywołała niekorzystnych skutków.
+    sources: [{ id: swt-efsa-acesulfame-2025, locator: "Abstract" }]
+  - topic: effect
+    certainty: unknown
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        One possible impurity, 5-chloro-acesulfame, raised a concern about gene damage in computer models. EFSA proposed
+        a maximum of 0.1 mg per kg of the sweetener, or tests that would settle the question.
+      pl: >-
+        Jedno z możliwych zanieczyszczeń, 5-chloroacesulfam, wzbudziło w modelach komputerowych obawy o uszkadzanie
+        genów. EFSA zaproponowała limit 0,1 mg na kg słodzika albo badania, które rozstrzygną tę kwestię.
+    sources: [{ id: swt-efsa-acesulfame-2025, locator: "Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU limit rose in 2025 from 9 to 15 mg per kg a day, or 1,050 mg at 70 kg. Drinks may contain at most 350 mg
+        per litre, so that is 3 litres a day. EFSA's highest intake estimates were generally below the limit in every
+        age group.
+      pl: >-
+        Limit w UE wzrósł w 2025 r. z 9 do 15 mg na kg masy ciała dziennie, czyli 1050 mg przy 70 kg. Napoje mogą
+        zawierać najwyżej 350 mg na litr, więc odpowiada to 3 litrom dziennie. Najwyższe szacunki spożycia były
+        zasadniczo poniżej limitu we wszystkich grupach wieku.
+    sources:
+      - { id: swt-efsa-acesulfame-2025, locator: "Abstract" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+rules:
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: Approved since 1988, with the same daily limit of 15 mg per kg of body weight.
+      pl: Dopuszczony od 1988 r., z takim samym limitem dziennym 15 mg na kg masy ciała.
+    since: "1988"
+    source: swm-fda-sweeteners
+priority:
+  severity: 1
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      EFSA found no harm at the amounts people take in, and 3 litres a day of the strongest permitted drink only reaches
+      the limit. Zero drinks are common, and the label names the sweetener.
+    pl: >-
+      EFSA nie stwierdziła szkód przy spożywanych ilościach, a do limitu trzeba by wypić 3 litry dziennie napoju o
+      najwyższej dozwolonej zawartości. Napoje zero są powszechne, a słodzik jest podany na etykiecie.
+ingredients: [acesulfame-k, aspartame-acesulfame-salt]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Not checked whether the Commission has adopted the impurity limit EFSA proposed in 2025."

@@ -1,0 +1,161 @@
+id: vitamin-a-d-excess-and-liver
+category: supplements
+name:
+  en: Too much vitamin A (supplements, liver) or vitamin D (high-dose supplements)
+  pl: Nadmiar witaminy A (suplementy, wątróbka) lub witaminy D (suplementy w dużych dawkach)
+summary:
+  en: >-
+    In early pregnancy, high intakes of ready-made vitamin A (retinol) can cause birth defects, so EFSA advises against liver
+    before and during pregnancy. Too much vitamin D raises calcium in blood and urine. Ordinary diets rarely reach the
+    limits; frequent liver and high-dose supplements can.
+  pl: >-
+    Duże ilości gotowej witaminy A (retinolu) na początku ciąży mogą powodować wady wrodzone, dlatego EFSA odradza wątróbkę
+    przed ciążą i w jej trakcie. Nadmiar witaminy D podnosi poziom wapnia we krwi i w moczu. Zwykła dieta rzadko sięga
+    limitów; częste jedzenie wątróbki i suplementy w dużych dawkach mogą je
+    przekroczyć.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Liver and liver pâté are a particularly rich source of ready-made vitamin A. Fish liver oil is high in it too, and many
+        multivitamins contain it. Vegetables and fruit provide beta-carotene, which the body turns into vitamin A itself.
+      pl: >-
+        Wątróbka i pasztet z wątroby to wyjątkowo bogate źródło gotowej witaminy A. Dużo jest jej też w tranie, a wiele
+        multiwitamin ją zawiera. Warzywa i owoce dostarczają beta-karotenu, który organizm sam przekształca w witaminę A.
+    sources: [{ id: exp-kitchen-nhs-vitamin-a }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [pregnancy]
+    note:
+      en: >-
+        High intakes of ready-made vitamin A in the first months of pregnancy can cause birth defects. This is documented in
+        animals and in people, and EFSA bases its limit on it. Human data point to a threshold of about 3,000 µg a day.
+      pl: >-
+        Duże ilości gotowej witaminy A w pierwszych miesiącach ciąży mogą powodować wady wrodzone. Udokumentowano to
+        u zwierząt i u ludzi, a EFSA oparła na tym swój limit. Dane z badań u ludzi wskazują na próg około 3000 µg dziennie.
+    sources: [{ id: exp-kitchen-efsa-vitamin-a-2024, locator: "section 3.6.1.3; abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general]
+    note:
+      en: >-
+        Too much vitamin D leads to lasting excess calcium in urine and then in blood. In two trials the lowest dose with
+        this effect was 250 µg (10,000 IU) a day; EFSA divided it by 2.5 to set the limit.
+      pl: >-
+        Nadmiar witaminy D prowadzi do utrzymującego się podwyższonego poziomu wapnia w moczu, a potem we krwi. W dwóch próbach
+        najniższą dawką z tym skutkiem było 250 µg (10 000 IU) dziennie; EFSA podzieliła ją przez 2,5, ustalając limit.
+    sources: [{ id: efsa-vitd-ul-2023, locator: "abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        Beta-carotene pills raised the risk of lung cancer in a trial of male heavy smokers taking 20 mg a day for about six
+        years. Beta-carotene from ordinary food shows no such sign.
+      pl: >-
+        Beta-karoten w tabletkach zwiększył ryzyko raka płuca w próbie z udziałem nałogowych palaczy, którzy przyjmowali
+        20 mg dziennie przez około sześć lat. Beta-karoten ze zwykłej żywności nie daje takiego sygnału.
+    sources: [{ id: exp-kitchen-efsa-vitamin-a-2024, locator: "abstract; discussion of supplemental beta-carotene" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA upper limits a day: vitamin A 3,000 µg of ready-made retinol for adults and 600 to 2,600 µg for children, depending
+        on age; vitamin D 100 µg (4,000 IU) from age 11 and 50 µg for ages 1 to 10. EFSA expects Europeans to stay under the
+        vitamin A limit if they eat liver or offal at most once a month.
+      pl: >-
+        Górne limity EFSA na dobę: witamina A 3000 µg gotowego retinolu u dorosłych i od 600 do 2600 µg u dzieci, zależnie od
+        wieku; witamina D 100 µg (4000 IU) od 11. roku życia i 50 µg w wieku 1–10 lat. Według EFSA Europejczycy mieszczą się
+        w limicie witaminy A, jeśli jedzą wątróbkę i podroby najwyżej raz w miesiącu.
+    sources:
+      - { id: exp-kitchen-efsa-vitamin-a-2024, locator: "abstract" }
+      - { id: efsa-vitd-ul-2023, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: advice
+    scope:
+      en: ready-made vitamin A (retinol)
+      pl: gotowa witamina A (retinol)
+    detail:
+      en: >-
+        EFSA: at most 3,000 µg a day for adults. Women who are pregnant or planning a pregnancy are advised not to eat liver
+        products.
+      pl: >-
+        EFSA: najwyżej 3000 µg dziennie u dorosłych. Kobietom w ciąży i planującym ciążę zaleca się niejedzenie wątróbki
+        i jej przetworów.
+    since: "2024"
+    source: exp-kitchen-efsa-vitamin-a-2024
+  - jurisdiction: EU
+    status: advice
+    scope:
+      en: beta-carotene in supplements
+      pl: beta-karoten w suplementach
+    detail:
+      en: "EFSA: smokers should avoid supplements with beta-carotene. No upper limit could be set."
+      pl: "EFSA: osoby palące powinny unikać suplementów z beta-karotenem. Nie udało się wyznaczyć górnego limitu."
+    since: "2024"
+    source: exp-kitchen-efsa-vitamin-a-2024
+  - jurisdiction: EU
+    status: advice
+    scope:
+      en: vitamin D from all sources
+      pl: witamina D ze wszystkich źródeł
+    detail:
+      en: "EFSA: at most 100 µg (4,000 IU) a day for adults, pregnant women and adolescents from age 11."
+      pl: "EFSA: najwyżej 100 µg (4000 IU) dziennie u dorosłych, kobiet w ciąży i młodzieży od 11. roku życia."
+    since: "2023"
+    source: efsa-vitd-ul-2023
+  - jurisdiction: PL
+    status: advice
+    scope:
+      en: food supplements
+      pl: suplementy diety
+    detail:
+      en: >-
+        The Food Supplements Panel sets these maximum daily amounts: 800 µg of vitamin A as retinol, 7 mg of beta-carotene, and
+        2,000 IU (50 µg) of vitamin D for healthy adults up to 75. Products only for people over 75 may contain 4,000 IU.
+      pl: >-
+        Zespół do spraw Suplementów Diety określił maksymalne ilości w porcji dziennej: 800 µg witaminy A w postaci retinolu,
+        7 mg beta-karotenu oraz 2000 IU (50 µg) witaminy D dla zdrowych dorosłych do 75. roku życia. Produkty wyłącznie dla osób
+        powyżej 75 lat mogą zawierać 4000 IU.
+    source: exp-kitchen-gis-panel
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The NHS advises liver or liver pâté at most once a week, none in pregnancy, and no vitamin A supplements for
+        people who eat liver every week.
+      pl: >-
+        NHS zaleca wątróbkę lub pasztet z wątroby najwyżej raz w tygodniu, w ciąży wcale, a osobom jedzącym wątróbkę
+        co tydzień odradza suplementy z witaminą A.
+    source: exp-kitchen-nhs-vitamin-a
+priority:
+  severity: 4
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      Birth defects are permanent, but the effect concerns early pregnancy and intakes that need frequent liver or strong
+      supplements. Skipping both is a single decision.
+    pl: >-
+      Wady wrodzone są trwałe, ale skutek dotyczy wczesnej ciąży i ilości, które wymagają częstego jedzenia wątróbki lub mocnych
+      suplementów. Rezygnacja z obu to jedna decyzja.
+ingredients: [vitamin-d3, vitamin-d2, carotenes]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA (liver at most once a month) and the NHS (at most once a week) differ; both are recorded."
+  - "The conversion of 250 µg of vitamin D to 10,000 IU uses the 100 µg = 4,000 IU equivalence shown by the Polish panel."
+  - "The Polish panel's resolutions (6/2019 for vitamin A, 1/2021 for vitamin D) were read in the summary table on the GIS page, not as separate documents."

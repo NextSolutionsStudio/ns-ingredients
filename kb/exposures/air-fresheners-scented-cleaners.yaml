@@ -1,0 +1,130 @@
+id: air-fresheners-scented-cleaners
+category: home
+name:
+  en: Air fresheners and scented cleaning sprays
+  pl: Odświeżacze powietrza i zapachowe środki czystości w sprayu
+summary:
+  en: >-
+    Plug-ins, sprays and scented cleaners put fragrance compounds into the air, where some react with ozone to form
+    formaldehyde. In a ten-country European study, adults who used cleaning or air-freshening sprays at least weekly developed
+    asthma symptoms about 1.5 times as often. About 2% of adults have a fragrance contact allergy.
+  pl: >-
+    Wtyczki, spraye i zapachowe środki czystości uwalniają do powietrza substancje zapachowe, z których część w reakcji
+    z ozonem tworzy formaldehyd. W badaniu z dziesięciu krajów u dorosłych używających sprayów co najmniej raz w tygodniu
+    objawy astmy pojawiały się około 1,5 raza częściej. Około 2% dorosłych ma alergię kontaktową na zapachy.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In a 50 m³ test room air fresheners gave off 35-180 mg of fragrance compounds a day, which kept the air at 30-160 µg/m³ on
+        average. Undiluted pine-oil cleaner led to 1,000-1,100 µg/m³ of limonene after an hour. Terpenes like this react with
+        ozone to form formaldehyde and ultrafine particles.
+      pl: >-
+        W pokoju testowym o objętości 50 m³ odświeżacze uwalniały 35–180 mg substancji zapachowych na dobę, co dawało średnio
+        30–160 µg/m³ w powietrzu. Po użyciu nierozcieńczonego płynu z olejkiem sosnowym stężenie limonenu wynosiło po godzinie
+        1000–1100 µg/m³. Takie terpeny w reakcji z ozonem tworzą formaldehyd i ultradrobny pył.
+    sources: [{ id: exp-singer-2006-fresheners, locator: "abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Among 3,503 adults without asthma who cleaned their own homes, weekly spray use went with more new asthma symptoms or
+        medication (RR 1.49, 95% CI 1.12-1.99). The link was seen mainly for glass, furniture and air-freshening sprays;
+        products not sprayed showed none.
+      pl: >-
+        Wśród 3503 dorosłych bez astmy, którzy sami sprzątali dom, używanie sprayów co najmniej raz w tygodniu wiązało się
+        z częstszym pojawieniem się objawów lub leczenia astmy (RR 1,49; 95% CI 1,12–1,99). Dotyczyło to głównie sprayów do szyb,
+        mebli i odświeżania powietrza; przy środkach nierozpylanych związku nie było.
+    sources: [{ id: exp-zock-2007-sprays, locator: "abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        Fragrances can cause contact allergy of the skin. Patch tests of 3,119 adults from five European countries put clinically
+        relevant fragrance allergy at 1.9% (95% CI 1.5-2.5%), about twice as common in women as in men.
+      pl: >-
+        Substancje zapachowe mogą wywoływać alergię kontaktową skóry. W testach płatkowych u 3119 dorosłych z pięciu krajów
+        Europy istotna klinicznie alergia na zapachy występowała u 1,9% (95% CI 1,5–2,5%), u kobiet około dwa razy częściej niż
+        u mężczyzn.
+    sources: [{ id: exp-diepgen-2015-fragrance, locator: "abstract" }]
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A French test-house study saw no long-term concern at average use, but in heavy use acrolein and formaldehyde
+        could pass health reference values, and sprays could push fine particles above 100 µg/m³ for an hour. In a
+        pessimistic EU model an electric freshener reached 17% of the short-term formaldehyde limit and a floor
+        cleaner 82%.
+      pl: >-
+        We francuskim badaniu w domu testowym przeciętne używanie nie budziło obaw w dłuższym okresie, ale przy
+        intensywnym akroleina i formaldehyd mogły przekraczać zdrowotne wartości odniesienia, a spraye na godzinę
+        podnosić stężenie drobnych pyłów powyżej 100 µg/m³. W pesymistycznym modelu unijnym elektryczny odświeżacz
+        sięgał 17% krótkoterminowego limitu formaldehydu, a płyn do podłóg 82%.
+    sources:
+      - { id: exp-karr-2022-fresheners, locator: "abstract" }
+      - { id: exp-trantallidi-2015-ephect, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Devices that release ozone do not clean the air. According to the US EPA, at levels within health standards ozone does not
+        remove many odours or particles effectively, it irritates the lungs, and it can form new irritating compounds.
+      pl: >-
+        Urządzenia wydzielające ozon nie oczyszczają powietrza. Według EPA w stężeniach zgodnych z normami zdrowotnymi ozon nie
+        usuwa skutecznie wielu zapachów ani pyłu, za to podrażnia płuca i może tworzyć nowe związki drażniące.
+    sources: [{ id: exp-epa-ozone-generators }]
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    scope:
+      en: in detergents and cleaning products
+      pl: w detergentach i środkach czystości
+    detail:
+      en: Listed allergenic fragrances added above 0.01% by weight must be named on the label.
+      pl: Alergizujące substancje zapachowe z listy, dodane w ilości powyżej 0,01% masy, muszą być wymienione na etykiecie.
+    since: "2005-10-08"
+    source: exp-reg-648-2004
+  - jurisdiction: EU
+    status: warning_label
+    scope:
+      en: in detergents and cleaning products
+      pl: w detergentach i środkach czystości
+    detail:
+      en: >-
+        From 23 September 2029 the new detergents regulation takes over. It keeps the 0.01% threshold and has its own
+        list of fragrance allergens.
+      pl: >-
+        Od 23 września 2029 r. zacznie obowiązywać nowe rozporządzenie w sprawie detergentów. Zachowuje próg 0,01% i
+        ma własną listę alergenów zapachowych.
+    since: "2029-09-23"
+    source: exp-reg-2026-405
+priority:
+  severity: 3
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      Weekly sprays went with a moderate rise in new asthma in one large study, not proven to be causal. In that study 42% of
+      participants used them that often. Swapping a spray for a cloth is one habit.
+    pl: >-
+      W jednym dużym badaniu cotygodniowe spraye wiązały się z umiarkowanie częstszą nową astmą, bez dowodu przyczynowości.
+      Tak często używało ich 42% badanych. Zamiana sprayu na ściereczkę to jeden nawyk.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The asthma study counted cleaning and air-freshening sprays together; it gives no separate figure for plug-in fresheners in its abstract."
+  - "Air fresheners themselves are not detergents; labelling rules specific to them were not opened."

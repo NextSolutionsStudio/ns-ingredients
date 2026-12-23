@@ -1,0 +1,96 @@
+id: citric-acid-aluminium-absorption
+category: drinks
+name:
+  en: Citrate and aluminium taken together
+  pl: Cytryniany spożywane razem z glinem
+summary:
+  en: >-
+    Citric acid and its salts bind aluminium in the gut and carry more of it into the body. In small trials citrate taken with
+    aluminium hydroxide raised the amount in urine several times. It concerns mainly people with chronic kidney disease, who
+    remove aluminium poorly.
+  pl: >-
+    Kwas cytrynowy i jego sole wiążą glin w jelitach i ułatwiają mu przenikanie do organizmu. W małych próbach cytrynian
+    przyjęty z wodorotlenkiem glinu kilkakrotnie zwiększał ilość glinu w moczu. Dotyczy to głównie osób z przewlekłą chorobą
+    nerek, które słabo go usuwają.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Aluminium normally passes through the gut almost unabsorbed, because it is poorly soluble there. Citrate forms a soluble
+        complex with it and loosens the junctions between cells of the gut wall.
+      pl: >-
+        Zwykle glin prawie się nie wchłania, bo w jelicie jest słabo rozpuszczalny. Cytrynian tworzy z nim rozpuszczalny kompleks
+        i rozluźnia połączenia między komórkami ściany jelita.
+    sources: [{ id: exp-drinks-gupta-2014-citrate-aluminium, locator: "Sections 2 and 3" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        In 8 healthy adults aluminium taken with citrate raised the amount in urine by 327 µg a day, against 45 µg for aluminium
+        alone. In another 10, aluminium hydroxide with calcium citrate gave about four times as much as without it.
+      pl: >-
+        U 8 zdrowych dorosłych glin przyjęty z cytrynianem zwiększył jego ilość w moczu o 327 µg na dobę, a sam glin o 45 µg. U
+        innych 10 osób wodorotlenek glinu z cytrynianem wapnia dał około cztery razy więcej niż bez niego.
+    sources:
+      - { id: exp-drinks-walker-1990-citrate-aluminium, locator: "Abstract" }
+      - { id: exp-drinks-nolan-1990-citrate-aluminium, locator: "Abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        The rise also shows with aluminium from an ordinary diet: in 30 healthy women taking calcium citrate, blood aluminium
+        went from 87 to 143 nmol/l. In chronic kidney disease the kidneys clear aluminium poorly, so it can build up. What the
+        rise means for healthy people was not measured.
+      pl: >-
+        Wzrost widać też przy glinie ze zwykłej diety: u 30 zdrowych kobiet przyjmujących cytrynian wapnia stężenie glinu we krwi
+        wzrosło z 87 do 143 nmol/l. W przewlekłej chorobie nerek glin jest słabo usuwany i może się odkładać. Nie zmierzono, co
+        ten wzrost oznacza dla zdrowych osób.
+    sources: [{ id: exp-drinks-gupta-2014-citrate-aluminium, locator: "Section 3; Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA's tolerable weekly intake for aluminium is 1 mg per kg of body weight, or 70 mg a week at 70 kg. It estimated the
+        average intake of adults at 0.2–1.5 mg per kg a week, mostly from food, so some people exceed it.
+      pl: >-
+        Tolerowane tygodniowe pobranie glinu według EFSA to 1 mg na kg masy ciała, czyli 70 mg tygodniowo przy 70 kg. Średnie
+        spożycie dorosłych oszacowano na 0,2–1,5 mg na kg tygodniowo, głównie z żywności, więc część osób je przekracza.
+    sources: [{ id: exp-kitchen-efsa-aluminium-2008 }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Aluminium in food is often linked with Alzheimer's disease. EFSA looked at the data in 2008 and did not consider intake
+        through food a risk for developing it.
+      pl: >-
+        Glin z żywności często łączy się z chorobą Alzheimera. EFSA przeanalizowała dane w 2008 r. i nie uznała spożycia z
+        żywnością za czynnik ryzyka tej choroby.
+    sources: [{ id: exp-kitchen-efsa-aluminium-2008 }]
+priority:
+  severity: 2
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      The effect is large only when citrate meets a big dose of aluminium, and it matters chiefly in kidney disease. Few people
+      are in that position, and it depends on one specific combination.
+    pl: >-
+      Efekt jest duży tylko wtedy, gdy cytrynian trafia na dużą dawkę glinu, i ma znaczenie głównie w chorobie nerek. Dotyczy to
+      niewielu osób i zależy od jednego konkretnego połączenia.
+ingredients: [citric-acid, sodium-citrates, potassium-citrates, calcium-citrates]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The full EFSA 2008 opinion would not open; its news release does not mention citrate."

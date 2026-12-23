@@ -1,0 +1,565 @@
+# Citations for the everyday exposures of the food_colours category (kb/exposures). Same schema as kb/sources.yaml.
+sources:
+  - id: exp-colours-reg-1223-2009
+    type: regulation
+    title: "Regulation (EC) No 1223/2009 on cosmetic products (consolidated)"
+    publisher: "EUR-Lex"
+    year: 2009
+    url: "https://eur-lex.europa.eu/eli/reg/2009/1223/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Read in the consolidated text of 18 May 2026."
+  - id: exp-colours-reg-238-2010
+    type: regulation
+    title: "Commission Regulation (EU) No 238/2010 amending Annex V to Regulation (EC) No 1333/2008 with regard to the labelling requirement for beverages with more than 1,2 % by volume of alcohol and containing certain food colours"
+    publisher: "EUR-Lex"
+    year: 2010
+    url: "https://eur-lex.europa.eu/eli/reg/2010/238/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-reg-2019-1793
+    type: regulation
+    title: "Commission Implementing Regulation (EU) 2019/1793 on the temporary increase of official controls and emergency measures governing the entry into the Union of certain goods from certain third countries (consolidated)"
+    publisher: "EUR-Lex"
+    year: 2019
+    url: "https://eur-lex.europa.eu/eli/reg_impl/2019/1793/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Read in the consolidated text of 30 June 2026."
+  - id: exp-colours-reg-2020-771
+    type: regulation
+    title: "Commission Regulation (EU) 2020/771 as regards the use of Annatto, Bixin, Norbixin (E 160b)"
+    publisher: "EUR-Lex"
+    year: 2020
+    url: "https://eur-lex.europa.eu/eli/reg/2020/771/oj"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-ec-tio2-medicines-2025
+    type: regulatory_opinion
+    title: "Commission Staff Working Document on the use of titanium dioxide in medicinal products, SWD(2025) 244 final"
+    publisher: "European Commission"
+    year: 2025
+    url: "https://health.ec.europa.eu/document/download/34542b69-8507-4fc2-b106-bd15b481e40d_en?filename=mp_working-doc-titanium-dioxide_en.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-sccs-tio2-2024
+    type: regulatory_opinion
+    title: "Scientific Advice on Titanium dioxide (TiO2), SCCS/1661/23"
+    publisher: "European Commission, Scientific Committee on Consumer Safety"
+    year: 2024
+    url: "https://health.ec.europa.eu/publications/scientific-advice-titanium-dioxide-tio2-casec-numbers-13463-67-7236-675-5-1317-70-0215-280-1-1317-80_en"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-cjeu-tio2-2025
+    type: reference
+    title: "Press release No 99/25: The Court of Justice upholds the annulment of the classification of titanium dioxide in certain powder forms as a carcinogenic substance"
+    publisher: "Court of Justice of the European Union"
+    year: 2025
+    url: "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-08/cp250099en.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-acn-2024-08
+    type: dataset
+    title: "Report on EU agri-food fraud suspicions, August 2024"
+    publisher: "European Commission, Alert and Cooperation Network"
+    year: 2024
+    url: "https://lf.dk/media/31tfogqb/ff_ffn_monthly-report_202408.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Copy hosted by a third party. Lists suspicions found by official controls, not how common they are."
+  - id: exp-colours-acn-2024-12
+    type: dataset
+    title: "Report on EU agri-food fraud suspicions, December 2024"
+    publisher: "European Commission, Alert and Cooperation Network"
+    year: 2024
+    url: "https://lf.dk/media/xzahk2zc/ff_ffn_monthly-report_202412.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Copy hosted by a third party. Lists suspicions found by official controls, not how common they are."
+  - id: exp-colours-acn-2025-02
+    type: dataset
+    title: "Report on EU agri-food fraud suspicions, February 2025"
+    publisher: "European Commission, Alert and Cooperation Network"
+    year: 2025
+    url: "https://lf.dk/media/pcneqom4/ff_ffn_monthly-report_202502.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Copy hosted by a third party. Lists suspicions found by official controls, not how common they are."
+  - id: exp-colours-acn-2026-04
+    type: dataset
+    title: "Report on EU agri-food fraud suspicions, April 2026"
+    publisher: "European Commission, Alert and Cooperation Network"
+    year: 2026
+    url: "https://cibum.gr/wp-content/uploads/2026/06/ff_ffn_monthly-report_202604.pdf"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Copy hosted by a third party. Lists suspicions found by official controls, not how common they are."
+  - id: exp-colours-efsa-illegal-dyes-2005
+    type: regulatory_opinion
+    title: "EFSA reviews toxicological data of illegal dyes in food"
+    publisher: "EFSA"
+    year: 2005
+    url: "https://www.efsa.europa.eu/en/press/news/050912"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-southampton-2008
+    type: regulatory_opinion
+    title: "EFSA evaluates Southampton study on food additives and child behaviour"
+    publisher: "EFSA"
+    year: 2008
+    url: "https://www.efsa.europa.eu/en/press/news/080314"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-sunset-yellow-2014
+    type: regulatory_opinion
+    title: "Sunset Yellow: EFSA sets ADI"
+    publisher: "EFSA"
+    year: 2014
+    url: "https://www.efsa.europa.eu/en/press/news/140715"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-caramel-2011
+    type: regulatory_opinion
+    title: "EFSA reviews safety of caramel colours"
+    publisher: "EFSA"
+    year: 2011
+    url: "https://www.efsa.europa.eu/en/press/news/ans110308"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-caramel-2012
+    type: regulatory_opinion
+    title: "Caramel colours: consumer exposure lower than previously estimated"
+    publisher: "EFSA"
+    year: 2012
+    url: "https://www.efsa.europa.eu/en/press/news/121219"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-topic
+    type: reference
+    title: "Food colours (topic page)"
+    publisher: "EFSA"
+    url: "https://www.efsa.europa.eu/en/topics/topic/food-colours"
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-colouring-foods-guidance
+    type: reference
+    title: "Guidance notes on the classification of food extracts with colouring properties (EU)"
+    publisher: "European Commission, hosted by the Dutch food authority NVWA"
+    year: 2013
+    url: "https://english.nvwa.nl/documents/food/safety/documents/guidance-notes-on-the-classification-of-food-extracts-with-colouring-properties-eu"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-curcumin-2014
+    type: regulatory_opinion
+    title: "Refined exposure assessment for curcumin (E 100)"
+    publisher: "EFSA Journal 12(10):3876"
+    year: 2014
+    url: "https://doi.org/10.2903/j.efsa.2014.3876"
+    doi: "10.2903/j.efsa.2014.3876"
+    pmid: "42087949"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-anthocyanins-2013
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive"
+    publisher: "EFSA Journal 11(4):3145"
+    year: 2013
+    url: "https://doi.org/10.2903/j.efsa.2013.3145"
+    doi: "10.2903/j.efsa.2013.3145"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in OpenAlex; the publisher page answered HTTP 403."
+  - id: exp-colours-efsa-paprika-2015
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of paprika extract (E 160c) as a food additive"
+    publisher: "EFSA Journal 13(12):4320"
+    year: 2015
+    url: "https://doi.org/10.2903/j.efsa.2015.4320"
+    doi: "10.2903/j.efsa.2015.4320"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in OpenAlex; the publisher page answered HTTP 403."
+  - id: exp-colours-efsa-beetroot-2016
+    type: regulatory_opinion
+    title: "Safety of the proposed extension of use of beetroot red (E 162) in foods for special medical purposes in young children"
+    publisher: "EFSA Journal 14(5):4487"
+    year: 2016
+    url: "https://doi.org/10.2903/j.efsa.2016.4487"
+    doi: "10.2903/j.efsa.2016.4487"
+    pmid: "42109449"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-carmine-2015
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of cochineal, carminic acid, carmines (E 120) as a food additive"
+    publisher: "EFSA Journal 13(11):4288"
+    year: 2015
+    url: "https://doi.org/10.2903/j.efsa.2015.4288"
+    doi: "10.2903/j.efsa.2015.4288"
+    pmid: "42169840"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-annatto-2017
+    type: regulatory_opinion
+    title: "Exposure assessment of annatto colouring principles bixin and norbixin (E 160b) when used as food additives"
+    publisher: "EFSA Journal 15(8):4966"
+    year: 2017
+    url: "https://doi.org/10.2903/j.efsa.2.17.4966"
+    doi: "10.2903/j.efsa.2.17.4966"
+    pmid: "32625627"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "The registered DOI really reads 2.17, not 2017. Abstract read in Europe PMC."
+  - id: exp-colours-efsa-annatto-2019
+    type: regulatory_opinion
+    title: "Safety of annatto E and the exposure to the annatto colouring principles bixin and norbixin (E 160b) when used as a food additive"
+    publisher: "EFSA Journal 17(3):5626"
+    year: 2019
+    url: "https://doi.org/10.2903/j.efsa.2019.5626"
+    doi: "10.2903/j.efsa.2019.5626"
+    pmid: "32626252"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-colours-efsa-erythrosine-2011
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of Erythrosine (E 127) as a food additive"
+    publisher: "EFSA Journal 9(1):1854"
+    year: 2011
+    url: "https://doi.org/10.2903/j.efsa.2011.1854"
+    doi: "10.2903/j.efsa.2011.1854"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in OpenAlex; the publisher page answered HTTP 403."
+  - id: exp-colours-efsa-erythrosine-feed-2019
+    type: regulatory_opinion
+    title: "Safety of erythrosine for ornamental fish"
+    publisher: "EFSA Journal 17(5):5699"
+    year: 2019
+    url: "https://doi.org/10.2903/j.efsa.2019.5699"
+    doi: "10.2903/j.efsa.2019.5699"
+    pmid: "32626322"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-e133-2010
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of Brilliant Blue FCF (E 133) as a food additive"
+    publisher: "EFSA Journal 8(11):1853"
+    year: 2010
+    url: "https://doi.org/10.2903/j.efsa.2010.1853"
+    doi: "10.2903/j.efsa.2010.1853"
+    pmid: "42079524"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-e132-2023
+    type: regulatory_opinion
+    title: "Follow-up of the re-evaluation of indigo carmine (E 132) as a food additive"
+    publisher: "EFSA Journal 21(7):8103"
+    year: 2023
+    url: "https://doi.org/10.2903/j.efsa.2023.8103"
+    doi: "10.2903/j.efsa.2023.8103"
+    pmid: "37502014"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-e151-2010
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of Brilliant Black BN (E 151) as a food additive"
+    publisher: "EFSA Journal 8(4):1540"
+    year: 2010
+    url: "https://doi.org/10.2903/j.efsa.2010.1540"
+    doi: "10.2903/j.efsa.2010.1540"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Crossref; the publisher page answered HTTP 403."
+  - id: exp-colours-efsa-e155-2014
+    type: regulatory_opinion
+    title: "Refined exposure assessment of Brown HT (E 155)"
+    publisher: "EFSA Journal 12(5):3719"
+    year: 2014
+    url: "https://doi.org/10.2903/j.efsa.2014.3719"
+    doi: "10.2903/j.efsa.2014.3719"
+    pmid: "42125358"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-silver-2025
+    type: regulatory_opinion
+    title: "Follow-up of the re-evaluation of silver (E 174) as a food additive (EFSA-Q-2023-00169)"
+    publisher: "EFSA Journal 23(4):9316"
+    year: 2025
+    url: "https://doi.org/10.2903/j.efsa.2025.9316"
+    doi: "10.2903/j.efsa.2025.9316"
+    pmid: "40270597"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-efsa-gold-2016
+    type: regulatory_opinion
+    title: "Scientific Opinion on the re-evaluation of gold (E 175) as a food additive"
+    publisher: "EFSA Journal 14(1):4362"
+    year: 2016
+    url: "https://doi.org/10.2903/j.efsa.2016.4362"
+    doi: "10.2903/j.efsa.2016.4362"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in OpenAlex; the publisher page answered HTTP 403."
+  - id: exp-colours-efsa-monitoring-2026
+    type: regulatory_opinion
+    title: "The 2024 European Union monitoring report on food additives and flavourings (1st pilot)"
+    publisher: "EFSA Journal 24(4):10070"
+    year: 2026
+    url: "https://doi.org/10.2903/j.efsa.2026.10070"
+    doi: "10.2903/j.efsa.2026.10070"
+    pmid: "42063806"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-bfr-sudan-2003
+    type: regulatory_opinion
+    title: "Dyes Sudan I to IV in food: BfR Opinion of 19 November 2003"
+    publisher: "Bundesinstitut für Risikobewertung (BfR)"
+    year: 2003
+    url: "https://mobil.bfr.bund.de/cm/349/dyes_sudan_I_IV.pdf"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-uk-food-additives
+    type: reference
+    title: "Food additives (guidance)"
+    publisher: "UK Government, Food Standards Agency"
+    year: 2026
+    url: "https://www.gov.uk/government/publications/food-additives/food-additives"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-colours-uk-approved-additives
+    type: reference
+    title: "Approved additives and E numbers"
+    publisher: "UK Government, Food Standards Agency"
+    year: 2026
+    url: "https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-colours-fsa-science-2025
+    type: reference
+    title: "FSA 25/09/05: Annual FSA Science Update"
+    publisher: "UK Government, Food Standards Agency"
+    year: 2025
+    url: "https://www.gov.uk/government/publications/fsa-250905-annual-fsa-science-update/fsa-250905-annual-fsa-science-update"
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-colours-fda-color-summary
+    type: reference
+    title: "Summary of Color Additives for Use in the United States in Foods, Drugs, Cosmetics, and Medical Devices"
+    publisher: "US FDA"
+    year: 2025
+    url: "https://www.fda.gov/industry/color-additives/summary-color-additives-use-united-states-foods-drugs-cosmetics-and-medical-devices"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-colours-fda-4mei-qa
+    type: reference
+    title: "Questions & Answers about Caramel Coloring and 4-MEI"
+    publisher: "US FDA"
+    year: 2020
+    url: "https://www.fda.gov/food/food-additives-petitions/questions-answers-caramel-coloring-and-4-mei"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-colours-fr-red3-2026
+    type: regulation
+    title: "Micro-Tracers, Inc.; Response to Objections and Requests for a Public Hearing (21 CFR Part 74, FD&C Red No. 3)"
+    publisher: "US FDA, Federal Register"
+    year: 2026
+    url: "https://www.federalregister.gov/d/2026-15920"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+    note: "Read in the public-inspection copy, public-inspection.federalregister.gov/2026-15920.pdf."
+  - id: exp-colours-cfr-73-100
+    type: regulation
+    title: "21 CFR 73.100: Cochineal extract; carmine"
+    publisher: "US eCFR"
+    year: 2026
+    url: "https://www.ecfr.gov/current/title-21/section-73.100"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-colours-ntp-tr535
+    type: reference
+    title: "Toxicology and Carcinogenesis Studies of 4-Methylimidazole in F344/N Rats and B6C3F1 Mice (Feed Studies)"
+    publisher: "US National Toxicology Program"
+    year: 2007
+    url: "https://ntp.niehs.nih.gov/publications/reports/tr/500s/tr535"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-colours-ntp-tr226
+    type: reference
+    title: "Carcinogenesis Bioassay of C.I. Solvent Yellow 14 in F344/N Rats and B6C3F1 Mice (Feed Study)"
+    publisher: "US National Toxicology Program"
+    year: 1982
+    url: "https://ntp.niehs.nih.gov/publications/reports/tr/200s/tr226"
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-colours-oehha-4mei-2011
+    type: regulatory_opinion
+    title: "No Significant Risk Level (NSRL) for the Proposition 65 Carcinogen 4-Methylimidazole"
+    publisher: "California OEHHA"
+    year: 2011
+    url: "https://oehha.ca.gov/sites/default/files/media/100711_4MEIfindings.pdf"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-ca-prop65-faq
+    type: reference
+    title: "Proposition 65: Frequently Asked Questions"
+    publisher: "California Attorney General"
+    url: "https://oag.ca.gov/prop65/faq"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-ca-edc-49431-2
+    type: regulation
+    title: "California Education Code section 49431.2"
+    publisher: "California Public Law (copy of the state code)"
+    url: "https://california.public.law/codes/education_code_section_49431.2"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-ca-ab418-signing-2023
+    type: reference
+    title: "Assembly Bill 418: signing message"
+    publisher: "Office of the Governor of California"
+    year: 2023
+    url: "https://www.gov.ca.gov/wp-content/uploads/2023/10/AB-418-Signing.pdf"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-wv-hb2354-2025
+    type: reference
+    title: "Governor Patrick Morrisey Signs Food Dye Legislation Into Law"
+    publisher: "Office of the Governor of West Virginia"
+    year: 2025
+    url: "https://governor.wv.gov/article/governor-patrick-morrisey-signs-food-dye-legislation-law"
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-oehha-miller-2022
+    type: systematic_review
+    title: "Potential impacts of synthetic food dyes on activity and attention in children: a review of the human and animal evidence"
+    publisher: "Environmental Health"
+    year: 2022
+    url: "https://doi.org/10.1186/s12940-022-00849-9"
+    doi: "10.1186/s12940-022-00849-9"
+    pmid: "35484553"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-kemp-2008
+    type: review
+    title: "Food additives and hyperactivity"
+    publisher: "BMJ"
+    year: 2008
+    url: "https://doi.org/10.1136/bmj.39582.375336.be"
+    doi: "10.1136/bmj.39582.375336.be"
+    pmid: "18497374"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Editorial."
+  - id: exp-colours-morita-2016
+    type: review
+    title: "Genotoxicity assessment of 4-methylimidazole: regulatory perspectives"
+    publisher: "Genes and Environment"
+    year: 2016
+    url: "https://doi.org/10.1186/s41021-016-0050-z"
+    doi: "10.1186/s41021-016-0050-z"
+    pmid: "27822321"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-tran-2026
+    type: observational
+    title: "An updated U.S. population dietary exposure assessment for 4-methylimidazole (4-MEI) from foods containing colour and from formation of 4-MEI through thermal treatment of foods"
+    publisher: "Food Additives & Contaminants: Part A"
+    year: 2026
+    url: "https://doi.org/10.1080/19440049.2025.2579840"
+    doi: "10.1080/19440049.2025.2579840"
+    pmid: "41542868"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read. One author works for the American Beverage Association."
+  - id: exp-colours-shah-diabetes-2026
+    type: observational
+    title: "Food Coloring Additives and Incidence of Type 2 Diabetes in the NutriNet-Santé Prospective Cohort"
+    publisher: "Diabetes Care"
+    year: 2026
+    url: "https://doi.org/10.2337/dc25-2727"
+    doi: "10.2337/dc25-2727"
+    pmid: "42157365"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-shah-cancer-2026
+    type: observational
+    title: "Food colouring additives and cancer incidence in the NutriNet-Santé prospective cohort"
+    publisher: "European Journal of Epidemiology"
+    year: 2026
+    url: "https://doi.org/10.1007/s10654-026-01393-3"
+    doi: "10.1007/s10654-026-01393-3"
+    pmid: "41954817"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-czech-zalubska-2023
+    type: observational
+    title: "Dyes Used in Processed Meat Products in the Polish Market, and Their Possible Risks and Benefits for Consumer Health"
+    publisher: "Foods"
+    year: 2023
+    url: "https://doi.org/10.3390/foods12132610"
+    doi: "10.3390/foods12132610"
+    pmid: "37444348"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-colours-sadowska-2022
+    type: observational
+    title: "Carmine allergy in urticaria patients"
+    publisher: "Postępy Dermatologii i Alergologii"
+    year: 2022
+    url: "https://doi.org/10.5114/ada.2020.100821"
+    doi: "10.5114/ada.2020.100821"
+    pmid: "35369613"
+    licence: "CC BY-NC-SA 4.0; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-colours-yamaura-2024
+    type: observational
+    title: "A Case of Fish Sausage Anaphylaxis Induced by Epicutaneous Sensitization to Carmine Contained in Eyeshadows: The Effect of Chelation on Carmine Allergy"
+    publisher: "Case Reports in Dermatological Medicine"
+    year: 2024
+    url: "https://doi.org/10.1155/2024/1057957"
+    doi: "10.1155/2024/1057957"
+    pmid: "39296428"
+    licence: "CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Case report."
+  - id: exp-colours-tabar-2003
+    type: observational
+    title: "[Asthma and allergy due to carmine dye]"
+    publisher: "Anales del Sistema Sanitario de Navarra"
+    year: 2003
+    url: "https://pubmed.ncbi.nlm.nih.gov/13679965/"
+    pmid: "13679965"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-babbel-2021
+    type: review
+    title: "Adverse reactions to food additives"
+    publisher: "Journal of Food Allergy"
+    year: 2021
+    url: "https://doi.org/10.2500/jfa.2021.3.210004"
+    doi: "10.2500/jfa.2021.3.210004"
+    pmid: "39022633"
+    licence: "CC BY-NC-ND 4.0; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."
+  - id: exp-colours-nish-1991
+    type: observational
+    title: "Anaphylaxis to annatto dye: a case report"
+    publisher: "Annals of Allergy"
+    year: 1991
+    url: "https://pubmed.ncbi.nlm.nih.gov/1994783/"
+    pmid: "1994783"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read in Europe PMC."

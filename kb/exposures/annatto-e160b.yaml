@@ -1,0 +1,98 @@
+id: annatto-e160b
+category: food_colours
+name:
+  en: Annatto, bixin and norbixin (E160b)
+  pl: Annato, biksyna i norbiksyna (E160b)
+summary:
+  en: >-
+    A yellow-orange colour from the seeds of a tropical tree, best known from orange cheese. EFSA sees no health concern
+    at current intakes. A true allergy exists but is known only from single case reports.
+  pl: >-
+    Żółtopomarańczowy barwnik z nasion tropikalnego drzewa, znany głównie z pomarańczowych serów. EFSA nie widzi
+    zagrożenia dla zdrowia przy obecnym spożyciu. Zdarza się prawdziwa alergia, ale znana jest tylko z opisów
+    pojedynczych przypadków.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The pigment is washed off the outer coat of annatto seeds (Bixa orellana) with solvents, oil or alkali. Bixin is
+        the main pigment; treating it with alkali gives norbixin. In a product database for 2013 to 2018, annatto was on
+        14% of hard and semi-hard cheeses, but on only 1.4% of foods on average.
+      pl: >-
+        Barwnik zmywa się z zewnętrznej osłonki nasion arnoty (Bixa orellana) rozpuszczalnikami, olejem lub zasadą.
+        Głównym pigmentem jest biksyna; po działaniu zasady powstaje norbiksyna. W bazie produktów z lat 2013–2018
+        annato było w 14% serów twardych i półtwardych, ale średnio tylko w 1,4% produktów.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 160b(i) and E 160b(ii), Definition (text of 23 April 2024)" }
+      - { id: exp-colours-efsa-annatto-2019, locator: "Mintel GNPD data; Appendix B" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        A rare allergy, known from case reports. In 1991 a patient had hives, swelling and a severe drop in blood
+        pressure within 20 minutes of eating milk and cereal coloured with annatto. The blood held antibodies to
+        a protein in the dye, probably left over from the seed.
+      pl: >-
+        Rzadka alergia, znana z opisów przypadków. W 1991 r. opisano osobę, która w ciągu 20 minut po zjedzeniu mleka
+        z płatkami barwionymi annato dostała pokrzywki, obrzęku i silnego spadku ciśnienia. We krwi miała przeciwciała
+        przeciw białku z barwnika, prawdopodobnie pozostałości nasion.
+    sources: [{ id: exp-colours-nish-1991, locator: "abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Acceptable daily intakes are 6 mg of bixin and 0.3 mg of norbixin per kg of body weight. In 2017 EFSA estimated
+        that toddlers and children with the highest intakes exceeded the norbixin limit. In 2019 only toddlers in one
+        country reached it, probably an overestimate, and EFSA saw no health concern.
+      pl: >-
+        Dopuszczalne dzienne spożycie to 6 mg biksyny i 0,3 mg norbiksyny na kg masy ciała. W 2017 r. EFSA oszacowała,
+        że małe dzieci i dzieci o najwyższym spożyciu przekraczają limit norbiksyny. W 2019 r. osiągały go tylko małe
+        dzieci w jednym kraju, a wynik był prawdopodobnie zawyżony; EFSA nie widziała zagrożenia dla zdrowia.
+    sources:
+      - { id: exp-colours-efsa-annatto-2017, locator: "abstract" }
+      - { id: exp-colours-efsa-annatto-2019, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Allowed only in listed foods. Bixin and norbixin have separate limits, for example 15 mg/kg each in orange and
+        yellow ripened cheese; red Leicester may have 50 mg/kg of norbixin and Mimolette 35 mg/kg.
+      pl: >-
+        Dozwolone tylko w wymienionych produktach. Biksyna i norbiksyna mają osobne limity, np. po 15 mg/kg
+        w dojrzewających serach pomarańczowych i żółtych; w Red Leicester może być 50 mg/kg norbiksyny, a w Mimolette 35
+        mg/kg.
+    since: "2020-07-02"
+    source: exp-colours-reg-2020-771
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: Allowed in food as annatto extract, without the batch testing that synthetic dyes need.
+      pl: Dozwolone w żywności jako ekstrakt z annato, bez badania każdej partii, wymaganego dla barwników syntetycznych.
+    since: "1963"
+    source: exp-colours-fda-color-summary
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The allergy can be severe but rests on case reports and is rare. EFSA saw no concern for everyone else. Orange
+      cheese is the main place to check.
+    pl: >-
+      Alergia może być ciężka, ale jest rzadka i znana tylko z opisów przypadków. Dla pozostałych osób EFSA nie widziała
+      zagrożenia. Warto sprawdzać przede wszystkim pomarańczowe sery.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Two more reports, an antibody-driven reaction to annatto in cheese (2009) and one confirmed by a placebo-controlled test (2021), were seen only as titles, so they are not cited."
+  - "There is no entry for annatto in kb/ingredients, so its EU status is given here."

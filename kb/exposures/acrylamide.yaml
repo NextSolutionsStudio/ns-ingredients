@@ -1,0 +1,143 @@
+id: acrylamide
+category: food
+name:
+  en: Acrylamide in browned starchy food and coffee
+  pl: Akrylamid w przyrumienionych produktach skrobiowych i kawie
+summary:
+  en: >-
+    A compound that forms by itself when starchy food browns above about 120 °C: chips, crisps, toast, biscuits, coffee.
+    It causes tumours in laboratory animals. Studies in people have not shown a clear link with cancer, so EFSA speaks
+    of a potential risk whose size cannot be stated.
+  pl: >-
+    Związek, który sam powstaje, gdy produkty skrobiowe rumienią się powyżej około 120 °C: frytki, chipsy, tosty,
+    ciastka, kawa. U zwierząt laboratoryjnych wywołuje nowotwory. Badania u ludzi nie wykazały wyraźnego związku z
+    rakiem, dlatego EFSA mówi o potencjalnym ryzyku, którego wielkości nie da się podać.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Sugars react with the amino acid asparagine during frying, baking, roasting or toasting, the same reaction that
+        browns food. Nobody adds it. Adults get most of it from fried potatoes and coffee, then soft bread, biscuits and
+        crispbread. For most children fried potatoes make up as much as half.
+      pl: >-
+        Cukry reagują z aminokwasem asparaginą podczas smażenia, pieczenia, prażenia i opiekania. To ta sama reakcja,
+        która rumieni jedzenie. Nikt go nie dodaje. Dorośli dostają go najwięcej ze smażonych ziemniaków i kawy, potem z
+        miękkiego pieczywa, ciastek i pieczywa chrupkiego. U większości dzieci smażone ziemniaki dają nawet połowę.
+    sources: [{ id: exp-food-efsa-acrylamide-topic, locator: "introduction; FAQ on main dietary sources" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        In animals it damages DNA and causes tumours, so EFSA (2015) concluded that it may raise cancer risk at every
+        age, with children most exposed for their weight. A 2022 analysis of 16 studies and 1.15 million adults found no
+        association with the cancers it covered, apart from lung cancer in smokers.
+      pl: >-
+        U zwierząt uszkadza DNA i wywołuje guzy, dlatego EFSA (2015) uznała, że może zwiększać ryzyko raka w każdym
+        wieku, a dzieci są najbardziej narażone w przeliczeniu na masę ciała. Analiza z 2022 r. (16 badań, 1,15 mln
+        dorosłych) nie wykazała związku z badanymi nowotworami, poza rakiem płuca u palaczy.
+    sources:
+      - { id: exp-food-efsa-acrylamide-2015, locator: "paragraphs 2–4" }
+      - { id: exp-food-filippini-2022, locator: "Abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EU benchmark levels in µg/kg: chips 500, crisps 750, soft wheat bread 50, biscuits 350, gingerbread 800, roast
+        coffee 400, instant coffee 850, cereal coffee substitutes 500, pure chicory substitutes 4,000. A producer above
+        the level has to review its process; the food may still be sold.
+      pl: >-
+        Poziomy odniesienia UE w µg/kg: frytki 500, chipsy 750, miękki chleb pszenny 50, herbatniki 350, pierniki 800,
+        kawa palona 400, kawa rozpuszczalna 850, kawa zbożowa 500, namiastki kawy z samej cykorii 4000. Producent, który
+        je przekracza, musi skorygować proces, ale żywność można nadal sprzedawać.
+    sources: [{ id: exp-food-reg-2017-2158, locator: "Annex IV; Art. 1(1) and 4(5)" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general, children]
+    note:
+      en: >-
+        UK diet data give a margin of exposure of about 300 for an average adult and 120 for toddlers; 10,000 or more
+        would count as low concern. Tests compiled by EFSA found up to 118 µg/kg in bread toasted for five minutes,
+        against 31 µg/kg after three.
+      pl: >-
+        Według brytyjskich danych margines narażenia wynosi około 300 u przeciętnej osoby dorosłej i 120 u małych
+        dzieci; za mało niepokojący uznaje się 10 000 lub więcej. W testach zebranych przez EFSA chleb opiekany pięć
+        minut miał do 118 µg/kg, a opiekany trzy minuty 31 µg/kg.
+    sources:
+      - { id: exp-food-uk-acrylamide, locator: "paragraphs on the margin of exposure" }
+      - { id: exp-food-efsa-acrylamide-topic, locator: "How can acrylamide levels in food be reduced? (findings not validated by EFSA)" }
+  - topic: misconception
+    certainty: maybe
+    kind: opinion
+    grade: C
+    note:
+      en: >-
+        Advice on keeping raw potatoes in the fridge differs. The Polish sanitary service tells consumers not to,
+        because cold raises sugars. The UK agency withdrew the same advice after a study found no material increase at
+        home. EU law keeps the rule for food businesses: above 6 °C.
+      pl: >-
+        Zalecenia co do trzymania surowych ziemniaków w lodówce są rozbieżne. Polski sanepid to odradza, bo chłód
+        zwiększa ilość cukrów. Brytyjska agencja wycofała taką radę po badaniu, które nie wykazało istotnego wzrostu w
+        warunkach domowych. Prawo UE utrzymuje wymóg dla firm: powyżej 6 °C.
+    sources:
+      - { id: exp-food-psse-acrylamide, locator: "list of advice" }
+      - { id: exp-food-uk-acrylamide, locator: "paragraphs on storing potatoes" }
+      - { id: exp-food-reg-2017-2158, locator: "Annex I and Annex II, potato storage" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Food businesses must apply measures that limit acrylamide and act when a benchmark level is exceeded. Most
+        must also test their products; small local shops and restaurants need not. The regulation sets benchmark
+        levels, not maximum levels.
+      pl: >-
+        Firmy spożywcze muszą stosować środki ograniczające akrylamid i reagować, gdy przekroczą poziom odniesienia.
+        Większość musi też badać produkty; małe lokalne sklepy i restauracje są z tego zwolnione. Rozporządzenie
+        ustala poziomy odniesienia, a nie najwyższe dopuszczalne poziomy.
+    since: "2018-04-11"
+    source: exp-food-reg-2017-2158
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: "The sanitary service advises browning lightly instead of burning: golden chips and golden toast, not brown."
+      pl: "Sanepid radzi lekko rumienić, a nie przypalać: frytki i tosty na kolor złoty, nie brązowy."
+    source: exp-food-psse-acrylamide
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The Food Standards Agency advises a golden yellow colour or lighter for starchy food that is fried, baked,
+        toasted or roasted.
+      pl: >-
+        Food Standards Agency zaleca, by smażone, pieczone i opiekane produkty skrobiowe miały najwyżej złotożółty
+        kolor.
+    since: "2018"
+    source: exp-food-uk-acrylamide
+priority:
+  severity: 3
+  exposure: 5
+  ease: 3
+  basis:
+    en: >-
+      Animal evidence of cancer that large human studies have not confirmed. Bread, potatoes and coffee make it a daily
+      exposure; lighter browning lowers it but cannot remove it.
+    pl: >-
+      Dowody na działanie rakotwórcze pochodzą z badań na zwierzętach, a duże badania u ludzi ich nie potwierdziły.
+      Chleb, ziemniaki i kawa sprawiają, że narażenie jest codzienne; lżejsze rumienienie je zmniejsza, ale nie usuwa.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA's own 2015 margins of exposure were not read: the journal page did not open."
+  - "The 2022 meta-analysis excludes gynaecological cancers."
+  - "No amendment of Regulation (EU) 2017/2158 was listed on EUR-Lex on 23 December 2026; a planned revision was not checked."

@@ -180,6 +180,87 @@ export const Ingredient = z.object({
   review_notes: z.array(z.string()).optional(),
 }).strict();
 
+/** Everyday exposures (kb/exposures): things met in daily life, most of them not on a food label. */
+export const EXPOSURE_CATEGORIES = [
+  "air",
+  "home",
+  "tobacco",
+  "food",
+  "water",
+  "kitchen",
+  "supplements",
+  "drinks",
+  "food_colours",
+  "clothing",
+  "personal_care",
+] as const;
+
+/** Exposure texts are read without a label beside them, so Polish is required, not optional. */
+const BiText = z.object({ en: z.string().min(1), pl: z.string().min(1) }).strict();
+
+const Step = z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]);
+
+export const ExposureClaim = z.object({
+  /** origin: how it arises or is made; effect: what it does; dose: limits and typical levels; misconception. */
+  topic: z.enum(["origin", "effect", "dose", "misconception"]),
+  certainty: z.enum(CERTAINTIES),
+  kind: z.enum(KINDS),
+  grade: z.enum(GRADES),
+  population: z.array(z.enum(["general", "children", "infants", "pregnancy", "athletes", "older_people"]))
+    .optional(),
+  /** On exactly one effect claim: the effect `priority.severity` is about. Its grade is the one that ranks. */
+  ranks: z.literal(true).optional(),
+  note: BiText,
+  sources: z.array(SourceRef).min(1),
+}).strict();
+
+export const ExposureRule = z.object({
+  /** EU, CODEX, a two-letter country code (UK, not GB, as elsewhere in the KB), or a US state such as US-CA. */
+  jurisdiction: z.string().regex(/^(EU|CODEX|[A-Z]{2}|US-[A-Z]{2})$/),
+  status: z.enum([
+    "banned",
+    "not_authorised",
+    "restricted",
+    "warning_label",
+    "authorised",
+    "phase_out",
+    "proposed",
+    "advice",
+  ]),
+  detail: BiText,
+  /** What the rule covers when that is narrower than the entry: "in medicines", "in toothpaste". */
+  scope: BiText.optional(),
+  /** The day, month or year it applies from; it may lie ahead. YAML reads bare dates and years as Date and number; accept both. */
+  since: z.preprocess(
+    (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : typeof v === "number" ? String(v) : v),
+    z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/).refine((s) => {
+      const d = new Date(s); // 2026-02-31 rolls over or fails to parse, so it does not come back unchanged
+      return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s);
+    }, "not a real date"),
+  ).optional(),
+  source: slug,
+}).strict();
+
+/** Facts only. Assistants read these entries, so nothing in them tells the reader what to do; tests/kb checks it. */
+export const Exposure = z.object({
+  id: slug,
+  category: z.enum(EXPOSURE_CATEGORIES),
+  name: BiText,
+  summary: BiText,
+  claims: z.array(ExposureClaim).min(1),
+  rules: z.array(ExposureRule).optional(),
+  /** Our editorial estimates behind the order; docs/METHODOLOGY.md, "Everyday exposures", defines the steps. `ease` and `basis`
+   *  are working notes about avoiding the thing, so the API does not return them. */
+  priority: z.object({ severity: Step, exposure: Step, ease: Step, basis: BiText }).strict(),
+  /** Entries of kb/ingredients about the same substance. They own its food-additive status; `rules` never repeats it. */
+  ingredients: z.array(slug).optional(),
+  review_status: z.enum(REVIEW),
+  provenance: z.enum(PROVENANCE),
+  review_notes: z.array(z.string()).optional(),
+}).strict();
+
+export type ExposureClaimT = z.infer<typeof ExposureClaim>;
+export type ExposureT = z.infer<typeof Exposure>;
 export type SourceT = z.infer<typeof Source>;
 export type ImplicationT = z.infer<typeof Implication>;
 export type FunctionClassT = z.infer<typeof FunctionClass>;
@@ -205,6 +286,8 @@ export interface KbBundle {
   classes: FunctionClassT[];
   /** Curated first, then generated entries that no curated entry supersedes. */
   ingredients: IngredientT[];
+  /** Absent in hand-built bundles; readKb always sets it. */
+  exposures?: ExposureT[];
   /** Content hash of every KB file — the kb_version stamped on responses. */
   version: string;
   counts: { curated: number; generated: number; superseded: number };

@@ -1,0 +1,151 @@
+id: processed-meat-nitrites
+category: food
+name:
+  en: Processed meat (ham, sausage, bacon) and added nitrites
+  pl: Przetwory mięsne (szynka, kiełbasa, boczek) i dodane azotyny
+summary:
+  en: >-
+    Meat that is cured, salted, smoked or fermented. It is a proven cause of bowel cancer: about 18% more relative risk
+    for every 50 g eaten daily. For one person the added risk stays small, and it grows with the amount. Nitrites, added
+    against botulism, can form nitrosamines.
+  pl: >-
+    Mięso peklowane, solone, wędzone lub fermentowane. To udowodniona przyczyna raka jelita grubego: około 18% większe
+    ryzyko względne na każde 50 g jedzone codziennie. Dla jednej osoby dodatkowe ryzyko jest małe i rośnie z ilością.
+    Azotyny, dodawane przeciw botulizmowi, mogą tworzyć nitrozoaminy.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Processed meat is meat changed by salting, curing, fermenting, smoking or similar steps: ham, sausages,
+        frankfurters, corned beef, jerky, canned meat. Nitrite and nitrate salts (E 249–252) hold back microbes,
+        botulism above all, and keep the meat red.
+      pl: >-
+        Przetwory mięsne to mięso solone, peklowane, fermentowane, wędzone lub przetworzone podobnie: szynka, kiełbasy,
+        parówki, peklowana wołowina, suszone mięso, konserwy. Azotyny i azotany (E 249–252) hamują rozwój
+        drobnoustrojów, przede wszystkim chronią przed botulizmem, i utrzymują czerwoną barwę.
+    sources:
+      - { id: exp-food-who-meat-qa, locator: "definitions of red and processed meat" }
+      - { id: exp-food-efsa-nitrites-news-2017, locator: "2nd paragraph" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        IARC placed processed meat in Group 1 in 2015: enough evidence in people that it causes bowel cancer. Its
+        experts put the rise at 18% for each 50 g eaten every day. A later pooled analysis by the World Cancer Research
+        Fund gave 16%.
+      pl: >-
+        W 2015 r. IARC zaliczyła przetwory mięsne do grupy 1: dowody u ludzi wystarczają, by uznać je za przyczynę raka
+        jelita grubego. Eksperci oszacowali wzrost ryzyka na 18% na każde 50 g jedzone codziennie. Późniejsza analiza
+        zbiorcza World Cancer Research Fund dała 16%.
+    sources:
+      - { id: exp-food-iarc-pr240, locator: "p. 1" }
+      - { id: exp-food-bell-2026, locator: "section on colorectal cancer (WCRF 2018 dose–response)" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [general]
+    note:
+      en: >-
+        In half a million UK adults followed for about 7 years, bowel cancer was found in 45 of every 10,000 who ate
+        under 11 g of red and processed meat a day. At 79 g a day there were 14 more cases per 10,000. Over a lifetime,
+        an extra 70 g a day would mean roughly 16–19 more cases per 1,000 people, if the link is causal.
+      pl: >-
+        Wśród pół miliona dorosłych Brytyjczyków obserwowanych około 7 lat raka jelita grubego wykryto u 45 na 10 000
+        osób jedzących poniżej 11 g mięsa czerwonego i przetworów dziennie. Przy 79 g dziennie było o 14 przypadków
+        więcej na 10 000. W skali życia dodatkowe 70 g dziennie to około 16–19 przypadków więcej na 1000 osób, jeśli
+        związek jest przyczynowy.
+    sources:
+      - { id: exp-food-cruk-meat, locator: "absolute figures from the 2020 UK Biobank study" }
+      - { id: exp-food-bell-2026, locator: "paragraph applying the UK Biobank result to lifetime risk" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    population: [general]
+    note:
+      en: >-
+        Nitrosamines cause liver tumours in rodents. EFSA (2023) sees a health concern at current dietary intake in
+        every age group, with meat products as the main source. For nitrite used as an additive within the limits, EFSA
+        (2017) rated the share formed inside the body as a low concern.
+      pl: >-
+        Nitrozoaminy powodują guzy wątroby u gryzoni. EFSA (2023) uznała, że obecne spożycie z dietą budzi obawy
+        zdrowotne w każdej grupie wieku, a głównym źródłem są produkty mięsne. Udział nitrozoamin powstających w
+        organizmie z azotynów dodanych zgodnie z limitami oceniła w 2017 r. jako mało niepokojący.
+    sources:
+      - { id: exp-food-efsa-nitrosamines-2023, locator: "Abstract" }
+      - { id: exp-food-efsa-nitrites-news-2017, locator: "paragraph on nitrosamines" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Sharing Group 1 with tobacco does not make a sausage as risky as smoking: the group rates the certainty of
+        evidence, not the size of the risk. Reviews also differ on that certainty. One from 2025 rated the bowel cancer
+        link as weak but consistent with at least a 7% rise.
+      pl: >-
+        Ta sama grupa 1 co tytoń nie oznacza, że kiełbasa niesie takie ryzyko jak palenie: grupa opisuje pewność
+        dowodów, a nie wielkość ryzyka. Przeglądy różnią się też w ocenie tej pewności. Jeden z 2025 r. uznał związek z
+        rakiem jelita grubego za słaby, ale wskazujący na wzrost ryzyka o co najmniej 7%.
+    sources:
+      - { id: exp-food-who-meat-qa, locator: "answers on Group 1 and Group 2A" }
+      - { id: exp-food-haile-2025, locator: "Abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: nitrites added to meat products
+      pl: azotyny dodawane do produktów mięsnych
+    detail:
+      en: >-
+        At most 80 mg/kg of added nitrite in most meat products and 55 mg/kg in sterilised ones, counted as nitrite ion;
+        residues up to 45 and 25 mg/kg. The former 150 mg/kg was counted as sodium nitrite, about 100 mg/kg as ion.
+        Listed traditional products have their own limits.
+      pl: >-
+        Najwyżej 80 mg/kg dodanych azotynów w większości produktów mięsnych i 55 mg/kg w sterylizowanych, w przeliczeniu
+        na jon azotynowy; pozostałość do 45 i 25 mg/kg. Dawne 150 mg/kg liczono jako azotyn sodu, czyli około 100 mg/kg
+        jonu. Wymienione produkty tradycyjne mają własne limity.
+    since: "2025-10-09"
+    source: exp-food-reg-2023-2108
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: "The national healthy eating recommendations: no more than 500 g of red meat and meat products a week, together."
+      pl: "Krajowe zalecenia zdrowego żywienia: łącznie nie więcej niż 500 g mięsa czerwonego i przetworów mięsnych tygodniowo."
+    since: "2020-10-17"
+    source: exp-food-pacjent-diet
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        The NHS advises anyone eating more than 90 g of red and processed meat a day (cooked weight) to cut down to 70
+        g.
+      pl: >-
+        NHS zaleca osobom jedzącym ponad 90 g mięsa czerwonego i przetworów dziennie (po obróbce) zejść do 70 g.
+    source: exp-food-nhs-meat
+priority:
+  severity: 4
+  exposure: 4
+  ease: 4
+  basis:
+    en: >-
+      A proven cause of bowel cancer, with risk rising at a few slices a day, though the added risk for one person is
+      small. Poultry, eggs, fish or pulses replace it easily.
+    pl: >-
+      Udowodniona przyczyna raka jelita grubego; ryzyko rośnie już przy kilku plastrach dziennie, choć dla jednej osoby
+      dodatkowe ryzyko jest małe. Łatwo zastąpić je drobiem, jajami, rybami lub strączkami.
+ingredients: [sodium-nitrite]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The 80 mg/kg nitrite limit is not comparable with the old 150 mg/kg without converting units: recital 20 of Regulation (EU) 2023/2108 gives the factor 0.67."
+  - "Whether products cured with vegetable extracts carry less nitrite or nitrosamine was not checked."
+  - "No Polish per-person figure for processed meat was found in a source that was opened."

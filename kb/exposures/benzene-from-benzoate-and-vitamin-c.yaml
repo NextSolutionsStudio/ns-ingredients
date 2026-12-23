@@ -1,0 +1,90 @@
+id: benzene-from-benzoate-and-vitamin-c
+category: drinks
+name:
+  en: Benzene formed in soft drinks from benzoate and vitamin C
+  pl: Benzen powstający w napojach z benzoesanu i witaminy C
+summary:
+  en: >-
+    Drinks that contain both a benzoate (E 210–E 213) and vitamin C can form traces of benzene, more so in heat and
+    light. Benzene can cause cancer, but surveys in 2005–2007 found little or none in nearly all drinks, and makers
+    changed the recipes of those that stood out.
+  pl: >-
+    W napojach zawierających jednocześnie benzoesan (E 210–E 213) i witaminę C mogą powstawać śladowe ilości benzenu,
+    zwłaszcza w cieple i na świetle. Benzen może wywoływać raka, ale w badaniach z lat 2005–2007 prawie wszystkie napoje
+    nie miały go wcale albo miały bardzo mało, a producenci zmienili receptury tych, które odstawały.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Benzene can form when a drink contains benzoate and ascorbic acid; heat and light speed this up. Both can also
+        be there naturally: one of the drinks above the US limit was a cranberry juice drink with added vitamin C but no
+        added benzoate.
+      pl: >-
+        Benzen może powstawać, gdy w napoju są benzoesan i kwas askorbinowy; ciepło i światło przyspieszają ten proces.
+        Oba składniki mogą też występować naturalnie: jednym z napojów powyżej limitu w USA był napój żurawinowy z
+        dodaną witaminą C, ale bez dodanego benzoesanu.
+    sources: [{ id: exp-drinks-fda-benzene-qa, locator: "Questions 4 and 7" }]
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        Benzene has caused cancer in workers who breathed in high levels. For the amounts found in drinks, the US FDA
+        and the Irish food safety authority both concluded that there is no safety concern for consumers.
+      pl: >-
+        Benzen wywoływał raka u pracowników wdychających jego wysokie stężenia. Przy ilościach wykrytych w napojach
+        amerykańska FDA i irlandzki urząd ds. bezpieczeństwa żywności uznały, że nie ma powodów do obaw o konsumentów.
+    sources:
+      - { id: exp-drinks-fda-benzene-qa, locator: "Questions 2 and 3" }
+      - { id: exp-drinks-fsai-benzene-2006, locator: "Conclusions" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        FDA found more than 5 µg per litre in 10 of almost 200 drinks; after recipe changes they had less than 1.5 µg.
+        In Ireland 7 of 76 had 1 µg or more, and the highest, 91 µg, was a diet lemon drink past its best-before date.
+        For comparison, the EU limit for drinking water is 1 µg.
+      pl: >-
+        FDA wykryła ponad 5 µg na litr w 10 z prawie 200 napojów; po zmianie receptur było to poniżej 1,5 µg. W Irlandii
+        1 µg lub więcej miało 7 z 76 napojów, a najwyższy wynik, 91 µg, dotyczył dietetycznego napoju cytrynowego po
+        terminie. Dla porównania: unijny limit dla wody pitnej to 1 µg.
+    sources:
+      - { id: exp-drinks-fda-benzene-qa, locator: "Questions 2 and 7" }
+      - { id: exp-drinks-fsai-benzene-2006, locator: "Results, Table 1" }
+      - { id: exp-drinks-dir-2020-2184, locator: "Annex I, Part B" }
+rules:
+  - jurisdiction: IE
+    status: advice
+    detail:
+      en: >-
+        The Irish food safety authority (FSAI) wants benzene in drinks kept below 10 µg per litre, with withdrawal of
+        drinks above that where a risk assessment calls for it.
+      pl: >-
+        Irlandzki urząd ds. bezpieczeństwa żywności (FSAI) zaleca, by benzenu w napojach było mniej niż 10 µg na litr, a
+        napoje powyżej tej wartości wycofywać, jeśli wskaże na to ocena ryzyka.
+    since: "2006"
+    source: exp-drinks-fsai-benzene-2006
+priority:
+  severity: 1
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      Benzene can cause cancer, but both authorities that tested drinks saw no safety concern at the levels found. Only
+      drinks with both ingredients are affected, and cool, dark storage slows the reaction.
+    pl: >-
+      Benzen może wywoływać raka, ale oba urzędy, które badały napoje, nie miały obaw przy wykrytych ilościach. Dotyczy
+      to tylko napojów z oboma składnikami, a chłodne i ciemne miejsce spowalnia reakcję.
+ingredients: [sodium-benzoate, ascorbic-acid]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The surveys are from 2005-2007; no newer EU-wide survey was found."
+  - "No EU limit for benzene in soft drinks was found; the drinking-water limit is given only for comparison."

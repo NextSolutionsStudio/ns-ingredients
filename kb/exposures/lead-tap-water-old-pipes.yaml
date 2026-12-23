@@ -1,0 +1,151 @@
+id: lead-tap-water-old-pipes
+category: water
+name:
+  en: "Lead in tap water from old pipes and fittings"
+  pl: "Ołów w kranówce ze starych rur i armatury"
+summary:
+  en: >-
+    Lead can dissolve into tap water from old pipes, solder and fittings inside a building. It affects children's
+    brain development, and no level is known to be without effect. The risk depends on the building: many have no lead
+    parts. Running the tap and using only cold water for drinking and baby formula cut the dose.
+  pl: >-
+    Ołów może przechodzić do kranówki ze starych rur, lutów i armatury w budynku. Zaburza rozwój mózgu dzieci i nie
+    jest znany poziom, który nie dawałby skutków. Ryzyko zależy od budynku: wiele instalacji nie ma ołowianych
+    elementów. Przepuszczenie wody przez kran i używanie tylko zimnej do picia i mleka modyfikowanego zmniejszają
+    dawkę.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Lead gets into water when lead pipes, solder or fittings corrode, more so when the water is acidic or low in
+        minerals. The longer water has stood in the pipes, the more lead it may contain.
+      pl: >-
+        Ołów trafia do wody, gdy korodują ołowiane rury, luty lub armatura, zwłaszcza przy wodzie kwaśnej lub ubogiej
+        w minerały. Im dłużej woda stała w rurach, tym więcej ołowiu może zawierać.
+    sources:
+      - { id: exp-body-water-epa-lead-water, locator: "How lead gets into drinking water; Run your water" }
+      - { id: exp-food-who-lead, locator: "Overview" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [children, infants, pregnancy]
+    note:
+      en: >-
+        Lead can permanently affect a child's brain: lower IQ, shorter attention and learning problems. In pregnancy
+        it can slow the baby's growth and bring on early birth. In adults, long-term exposure raises the risk of high
+        blood pressure, heart disease and kidney damage.
+      pl: >-
+        Ołów może trwale zaburzyć rozwój mózgu dziecka: obniżyć iloraz inteligencji, osłabić koncentrację i utrudnić
+        naukę. W ciąży może spowolnić wzrost dziecka i wywołać przedwczesny poród. U dorosłych długotrwałe narażenie
+        zwiększa ryzyko nadciśnienia, chorób serca i uszkodzenia nerek.
+    sources:
+      - { id: exp-food-who-lead, locator: "Overview; Health effects in children" }
+      - { id: exp-body-water-epa-lead-water, locator: "Health Effects" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        WHO knows of no level without effect, and EPA's health goal is zero. EPA estimates that drinking water can
+        account for 20% or more of a person's lead exposure, and 40 to 60% for babies fed mostly on formula mixed with
+        water.
+      pl: >-
+        WHO nie zna poziomu, który byłby bez skutków, a cel zdrowotny EPA to zero. Według EPA woda może odpowiadać za
+        20% lub więcej narażenia człowieka na ołów, a u niemowląt karmionych głównie mlekiem modyfikowanym z wodą za
+        40–60%.
+    sources:
+      - { id: exp-food-who-lead, locator: "Key facts" }
+      - { id: exp-body-water-epa-lead-water, locator: "Is there a safe level of lead in drinking water?" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Boiling does not remove lead from water.
+      pl: >-
+        Gotowanie nie usuwa ołowiu z wody.
+    sources:
+      - { id: exp-body-water-epa-lead-water, locator: "section on cold water" }
+  - topic: misconception
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A filter certified for lead helps but does not catch every form of it. In a lab test with lead phosphate
+        nanoparticles, six certified filters removed very different amounts: 45 to 65% for tap-mounted ones and 11 to
+        93% for jugs.
+      pl: >-
+        Filtr z certyfikatem na ołów pomaga, ale nie zatrzymuje każdej jego postaci. W teście laboratoryjnym z
+        nanocząstkami fosforanu ołowiu sześć certyfikowanych filtrów działało bardzo różnie: nakranowe usunęły 45–65%,
+        a dzbankowe 11–93%.
+    sources:
+      - { id: exp-body-water-dore-2021, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Limit in drinking water: 10 µg/L, falling to 5 µg/L by 12 January 2036 at the latest. After that date the
+        lower limit binds at the point of supply to the building; for pipes inside it, 5 µg/L is a target.
+      pl: >-
+        Limit w wodzie do spożycia: 10 µg/l, a najpóźniej od 12 stycznia 2036 r. 5 µg/l. Po tej dacie niższy limit
+        obowiązuje w miejscu dostarczenia wody do budynku; w instalacji wewnętrznej 5 µg/l pozostaje celem.
+    source: exp-drinks-dir-2020-2184
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        The Health Ministry's water regulation sets the same limits: 10 µg/L now, 5 µg/L by 12 January 2036.
+      pl: >-
+        Rozporządzenie Ministra Zdrowia ustala te same limity: 10 µg/l obecnie i 5 µg/l najpóźniej od 12 stycznia 2036
+        r.
+    source: exp-body-water-dzu-2026-748
+  - jurisdiction: PL
+    status: restricted
+    scope:
+      en: "water systems inside buildings"
+      pl: "instalacje wewnętrzne w budynkach"
+    detail:
+      en: >-
+        Owners or managers of blocks of flats must review the plumbing and report any lead parts to the sanitary
+        inspectorate, which then issues recommendations. Larger non-residential buildings for pregnant women or
+        children up to 6, such as nurseries, must also test for lead unless their risk assessment rules it out.
+        Single-family houses are exempt.
+      pl: >-
+        Właściciele lub zarządcy bloków muszą sprawdzić instalację i zgłosić elementy z ołowiu do sanepidu, który
+        wydaje zalecenia. Większe budynki niemieszkalne dla kobiet w ciąży lub dzieci do 6 lat, np. żłobki, muszą też
+        badać wodę na ołów, chyba że wykluczy go ocena ryzyka. Domy jednorodzinne są zwolnione.
+    since: "2026-05-21"
+    source: exp-body-water-dzu-2026-605
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: >-
+        EPA's health goal for lead in drinking water is zero. The goal is not enforceable.
+      pl: >-
+        Cel zdrowotny EPA dla ołowiu w wodzie do picia wynosi zero. Nie jest to wiążący limit.
+    source: exp-body-water-epa-lead-water
+priority:
+  severity: 4
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      Lead permanently affects children's brains and no level is known to be without effect, but only buildings with
+      old lead parts carry the risk. Flushing the tap and using cold water lower the dose.
+    pl: >-
+      Ołów trwale zaburza rozwój mózgu dzieci i nie jest znany poziom bez skutków, ale ryzyko dotyczy tylko budynków
+      ze starymi ołowianymi elementami. Przepuszczanie wody przez kran i używanie zimnej zmniejszają dawkę.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No figures were found on how many Polish buildings still have lead pipes, or on lead test results from Polish taps."
+  - "Polish duties for buildings are in art. 4i to 4k of the water supply act, as added in 2026; first reports to the inspectorate are due by 30 June 2028."

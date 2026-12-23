@@ -1,0 +1,129 @@
+id: sulphites-e220-e228
+category: drinks
+name:
+  en: Sulphites (E 220–E 228) in wine, dried fruit and juices
+  pl: Siarczyny (E 220–E 228) w winie, suszonych owocach i sokach
+summary:
+  en: >-
+    Sulphur dioxide and its salts stop browning and spoilage in wine, dried fruit and juices. Some people with asthma,
+    3–10% in most studies, react to them, sometimes severely. For everyone else the open question is a high daily
+    intake: in 2022 EFSA could not set an acceptable daily intake.
+  pl: >-
+    Dwutlenek siarki i jego sole zapobiegają brązowieniu i psuciu się wina, suszonych owoców i soków. Część osób z
+    astmą, według większości badań 3–10%, reaguje na nie, czasem ciężko. U pozostałych otwarte pozostaje pytanie o
+    wysokie codzienne spożycie: w 2022 r. EFSA nie zdołała ustalić dopuszczalnego dziennego spożycia.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Added as preservatives and antioxidants to dried fruit and vegetables, potato products, beer, wine and fruit
+        juices. They also occur naturally, for example in wine, apples, onions, cabbage and the human body.
+      pl: >-
+        Dodawane jako konserwanty i przeciwutleniacze do suszonych owoców i warzyw, przetworów ziemniaczanych, piwa,
+        wina i soków. Występują też naturalnie, m.in. w winie, jabłkach, cebuli, kapuście i w ludzkim organizmie.
+    sources: [{ id: exp-drinks-efsa-sulfites-news-2022 }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        In sensitive people sulphites bring on wheezing, hives, flushing or stomach pain, and rarely a life-threatening
+        reaction. Most studies find this in 3–10% of people with asthma; a 1986 challenge study put it below 3.9%. Those
+        with steroid-dependent asthma react most often.
+      pl: >-
+        U osób wrażliwych siarczyny wywołują świszczący oddech, pokrzywkę, zaczerwienienie skóry lub ból brzucha, a
+        rzadko reakcję zagrażającą życiu. Według większości badań dotyczy to 3–10% osób z astmą; w badaniu prowokacyjnym
+        z 1986 r. oszacowano to na mniej niż 3,9%. Najczęściej reagują osoby z astmą zależną od steroidów.
+    sources:
+      - { id: exp-drinks-vally-2012-sulphites, locator: "Abstract" }
+      - { id: exp-drinks-bush-1986-sulphites, locator: "Abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA (2022) withdrew its temporary acceptable daily intake because data were missing. It sees a safety concern
+        for high consumers in every age group except adolescents. The effect it relies on, slower nerve signals, was
+        seen in animals.
+      pl: >-
+        EFSA wycofała w 2022 r. tymczasowe dopuszczalne dzienne spożycie, bo brakowało danych. Ma zastrzeżenia co do
+        osób spożywających dużo siarczynów we wszystkich grupach wieku poza nastolatkami. Efekt, na którym się oparła,
+        czyli wolniejsze przewodzenie nerwowe, zaobserwowano u zwierząt.
+    sources:
+      - { id: exp-drinks-efsa-sulfites-2022, locator: "Abstract" }
+      - { id: exp-drinks-efsa-sulfites-news-2022 }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA compared intakes with 38 mg of SO2 per kg of body weight a day and wanted them at least 80 times lower.
+        High consumers may be over that line by up to 12.5% at ages 3–10 and up to 60% as adults. Dried apricots may
+        legally contain 2,000 mg per kg, so 50 g can carry 100 mg.
+      pl: >-
+        EFSA porównała spożycie z dawką 38 mg SO2 na kg masy ciała dziennie i uznała, że powinno być co najmniej 80 razy
+        niższe. Osoby jedzące dużo siarczynów mogą przekraczać ten próg o maksymalnie 12,5% w wieku 3–10 lat i 60% wśród
+        dorosłych. Suszone morele mogą zawierać do 2000 mg na kg, więc 50 g to nawet 100 mg.
+    sources:
+      - { id: exp-drinks-efsa-sulfites-2022, locator: "Abstract" }
+      - { id: exp-drinks-efsa-sulfites-news-2022 }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 04.2.1 (consolidated text of 8 November 2026)" }
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        Must be declared as an allergen when the product ready to eat or drink has more than 10 mg of SO2 per kg or
+        litre.
+      pl: >-
+        Obowiązek oznaczenia jako alergen, gdy produkt gotowy do spożycia zawiera ponad 10 mg SO2 na kilogram lub litr.
+    source: reg-1169-2011
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        At most 150 mg of SO2 per litre in dry still red wine and 200 mg in dry still white and rosé. Sweeter wines have
+        higher limits.
+      pl: >-
+        Najwyżej 150 mg SO2 na litr w wytrawnym niemusującym winie czerwonym i 200 mg w białym i różowym. Dla słodszych
+        win limity są wyższe.
+    scope:
+      en: in wine
+      pl: w winie
+    source: exp-drinks-reg-2019-934
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        At most 2,000 mg of SO2 per kg in dried apricots, peaches and figs, raisins and prunes, 1,000 mg in dried
+        bananas and 600 mg in dried apples and pears.
+      pl: >-
+        Najwyżej 2000 mg SO2 na kg w suszonych morelach, brzoskwiniach, śliwkach i figach oraz w rodzynkach, 1000 mg w
+        suszonych bananach i 600 mg w suszonych jabłkach i gruszkach.
+    scope:
+      en: in dried fruit
+      pl: w suszonych owocach
+    source: reg-1333-2008
+priority:
+  severity: 2
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      Reactions affect a minority of people with asthma and are rarely severe; the concern about high intake rests on
+      animal data. Wine, beer, juice and dried fruit are common, and labels name sulphites.
+    pl: >-
+      Reakcje dotyczą mniejszości osób z astmą i rzadko są ciężkie, a zastrzeżenia co do wysokiego spożycia wynikają z
+      badań na zwierzętach. Wino, piwo, soki i suszone owoce są powszechne, a etykiety wymieniają siarczyny.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "kb/ingredients has no curated entry for E 220-E 228 (only generated identity data), so nothing is linked and the EU limits are stated here."
+  - "Not checked whether the Commission has acted on EFSA's 2022 opinion beyond the limits in the consolidated text of 8 November 2026."

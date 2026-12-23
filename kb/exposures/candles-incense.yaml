@@ -1,0 +1,105 @@
+id: candles-incense
+category: home
+name:
+  en: Candles and incense
+  pl: Świece i kadzidełka
+summary:
+  en: >-
+    Burning wax or incense adds soot, fine particles and gases such as formaldehyde to a room. In Singapore, long-term incense
+    users, most of them daily, died of heart disease and stroke slightly more often. For candles, tests mostly found
+    levels below indoor air guidelines.
+  pl: >-
+    Palenie świec i kadzidełek dodaje do powietrza w pokoju sadzę, drobny pył i gazy, takie jak formaldehyd. W Singapurze osoby
+    od lat używające kadzidełek, zwykle codziennie, nieco częściej umierały na choroby serca i udar. Przy świecach testy
+    najczęściej wykazywały stężenia poniżej zaleceń dla powietrza w pomieszczeniach.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Wax burns incompletely. In 24 chamber tests candles gave off carbon monoxide, nitrogen oxides, formaldehyde, benzene,
+        polycyclic aromatic hydrocarbons and fine and ultrafine particles, and scented ones also fragrance. Incense sticks
+        release formaldehyde too.
+      pl: >-
+        Wosk nie spala się całkowicie. W 24 testach komorowych świece wydzielały tlenek węgla, tlenki azotu, formaldehyd, benzen,
+        wielopierścieniowe węglowodory aromatyczne oraz drobny i ultradrobny pył, a zapachowe także substancje zapachowe.
+        Formaldehyd uwalniają również kadzidełka.
+    sources:
+      - { id: exp-salthammer-2021-candles, locator: "abstract" }
+      - { id: exp-salthammer-2019-formaldehyde, locator: "Table 10 and the section on incense" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Among 63,257 adults in Singapore, current incense users had 12% higher mortality from heart and vessel disease (HR 1.12,
+        95% CI 1.04-1.20) and 19% higher from stroke. About 90% of the users had burned it daily for 20 years or more. Such a
+        study cannot prove cause.
+      pl: >-
+        Wśród 63 257 dorosłych w Singapurze u osób używających kadzidełek śmiertelność z powodu chorób układu krążenia była
+        o 12% wyższa (HR 1,12; 95% CI 1,04–1,20), a z powodu udaru o 19%. Około 90% z nich paliło je codziennie od co najmniej
+        20 lat. Takie badanie nie dowodzi związku przyczynowego.
+    sources: [{ id: exp-pan-2014-incense, locator: "abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        In a crossover trial 36 people with mild asthma breathed air with candle smoke (about 90 µg/m³ of PM2.5) for five hours.
+        A few markers shifted slightly; inflammation markers in the blood showed little or no change.
+      pl: >-
+        W badaniu naprzemiennym 36 osób z łagodną astmą oddychało przez pięć godzin powietrzem z dymem ze świec (około 90 µg/m³
+        PM2,5). Kilka wskaźników nieznacznie się zmieniło, a wskaźniki stanu zapalnego we krwi prawie wcale.
+    sources: [{ id: exp-laursen-2023-candles, locator: "abstract" }]
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In a deliberately pessimistic EU model one candle reached 10% of the short-term limit for formaldehyde. The 2021 chamber
+        study, designed together with candle makers, put most levels well below guideline values; in some cases nitrogen dioxide,
+        acrolein and benzo[a]pyrene were exceptions.
+      pl: >-
+        W celowo pesymistycznym modelu unijnym jedna świeca dawała 10% krótkoterminowej granicy dla formaldehydu. W badaniu
+        z 2021 r., zaplanowanym wspólnie z producentami świec, większość stężeń była wyraźnie poniżej zaleceń; wyjątkiem bywały
+        dwutlenek azotu, akroleina i benzo[a]piren.
+    sources:
+      - { id: exp-trantallidi-2015-ephect, locator: "abstract" }
+      - { id: exp-salthammer-2021-candles, locator: "abstract" }
+  - topic: misconception
+    certainty: unknown
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        That incense at home causes lung cancer is not established. A review found seven studies: three saw a higher risk, three
+        no link and one a lower risk.
+      pl: >-
+        Nie ustalono, czy kadzidełka palone w domu powodują raka płuca. Przegląd objął siedem badań: w trzech ryzyko było wyższe,
+        w trzech nie było związku, a w jednym było niższe.
+    sources: [{ id: exp-seow-2016-incense, locator: "abstract" }]
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The finding on mortality concerns daily incense for decades, which is rare in Poland as far as we can judge; candles
+      mostly stay below guideline values. Airing or skipping the flame is easy.
+    pl: >-
+      Wynik dotyczący śmiertelności odnosi się do codziennego palenia kadzidełek przez dziesiątki lat, co w Polsce, jak
+      zakładamy, zdarza się rzadko; świece zwykle nie przekraczają zaleceń. Łatwo wywietrzyć lub zrezygnować z płomienia.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No Polish or EU rule on emissions from candles or incense was opened."
+  - "A 2014 industry-related study that found no known risk from scented candles (Petry et al.) was left out; its author affiliations could not be confirmed from the abstract."
+  - "The Danish EPA's candle survey (2017) could not be opened."
+  - "How often people in Poland burn incense was not found; the exposure step is an estimate."

@@ -1,0 +1,139 @@
+id: mould-mycotoxins-household
+category: kitchen
+name:
+  en: Mouldy food at home (ochratoxin A, patulin and others)
+  pl: Spleśniała żywność w domu (ochratoksyna A, patulina i inne)
+summary:
+  en: >-
+    Mould grows into food further than the eye can see, and some moulds make mycotoxins that survive cooking. In animals they
+    damage the kidneys and liver, and aflatoxins can cause liver cancer in people. Cutting off the visible part usually does not remove all of it.
+  pl: >-
+    Pleśń wrasta w żywność głębiej, niż widać, a niektóre pleśnie wytwarzają mykotoksyny, które przetrwają gotowanie.
+    U zwierząt uszkadzają one nerki i wątrobę, a aflatoksyny mogą powodować raka wątroby u ludzi. Odcięcie widocznej części zwykle nie usuwa jej w całości.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Moulds form in warm, damp storage and send fine threads deep into food. Ochratoxin A turns up in cereals, coffee, dried
+        fruit, wine and spices, patulin mainly in rotting apples and their juice. Mycotoxins mostly withstand heat and acid, so
+        boiling, frying or pickling does not remove them.
+      pl: >-
+        Pleśnie rozwijają się w cieple i wilgoci, a ich strzępki wrastają głęboko w żywność. Ochratoksyna A występuje w zbożach,
+        kawie, suszonych owocach, winie i przyprawach, a patulina głównie w gnijących jabłkach i soku z nich. Mykotoksyny są
+        zwykle odporne na temperaturę i kwas, więc gotowanie, smażenie i marynowanie ich nie usuwa.
+    sources:
+      - { id: exp-food-bfr-mould }
+      - { id: exp-food-who-mycotoxins }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        Ochratoxin A damages the kidneys of animals and causes kidney tumours in rodents; in people the cancer link is unclear.
+        EFSA (2020) saw a possible health concern for almost all consumers if the substance damages DNA directly, but called the
+        uncertainty high and said the risk may be overestimated.
+      pl: >-
+        Ochratoksyna A uszkadza nerki zwierząt i powoduje guzy nerek u gryzoni; u ludzi związek z rakiem jest niejasny. EFSA
+        (2020) uznała, że może to budzić obawy o zdrowie niemal wszystkich konsumentów, jeśli substancja bezpośrednio uszkadza
+        DNA, ale oceniła niepewność jako dużą i dodała, że ryzyko może być przeszacowane.
+    sources:
+      - { id: exp-kitchen-efsa-ota-2020, locator: "abstract" }
+      - { id: exp-food-who-mycotoxins, locator: "Ochratoxin A" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general]
+    note:
+      en: >-
+        Aflatoxins can cause liver cancer and are in IARC group 1, which rates the strength of the evidence, not the risk of a
+        portion. In Poland they are found mostly in imported peanuts, Brazil nuts, pistachios, maize and rice.
+      pl: >-
+        Aflatoksyny mogą powodować raka wątroby i należą do grupy 1 IARC, która mówi o sile dowodów, a nie o ryzyku związanym
+        z porcją. W Polsce wykrywa się je najczęściej w importowanych orzechach arachidowych i brazylijskich, pistacjach,
+        kukurydzy i ryżu.
+    sources:
+      - { id: exp-kitchen-ncez-aflatoxins }
+      - { id: exp-food-who-mycotoxins, locator: "Aflatoxins" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        From the whole diet Europeans take in on average 0.6 to 17.8 ng of ochratoxin A per kg of body weight a day,
+        and high consumers 2.4 to 51.7 ng. The benchmark for kidney tumours in rats is 14,500 ng.
+      pl: >-
+        Z całej diety Europejczycy przyjmują średnio od 0,6 do 17,8 ng ochratoksyny A na kg masy ciała dziennie, a
+        przy wysokim spożyciu od 2,4 do 51,7 ng. Punkt odniesienia dla guzów nerek u szczurów to 14 500 ng.
+    sources: [{ id: exp-kitchen-efsa-ota-2020, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Skimming mould off jam or cutting it off bread does not make the rest fine, because the threads and mycotoxins reach
+        further. The German BfR makes an exception for air-dried salami and whole ham, with a generous cut; the Polish sanitary
+        inspection makes none.
+      pl: >-
+        Zebranie pleśni z dżemu lub odkrojenie jej z chleba nie wystarcza, bo strzępki i mykotoksyny sięgają dalej. Niemiecki BfR
+        robi wyjątek dla salami suszonego na powietrzu i całej szynki dojrzewającej, po odkrojeniu z dużym zapasem; polski sanepid
+        wyjątków nie podaje.
+    sources:
+      - { id: exp-food-bfr-mould }
+      - { id: exp-kitchen-psse-lobez }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Food on sale has maximum levels. Ochratoxin A: 8 µg/kg in raisins and dried figs, 3 in roasted coffee, 5 in instant
+        coffee. Patulin: 50 µg/kg in fruit juice and 25 in apple purée and compote.
+      pl: >-
+        Żywność w sprzedaży ma najwyższe dopuszczalne poziomy. Ochratoksyna A: 8 µg/kg w rodzynkach i suszonych figach, 3 w kawie
+        palonej, 5 w kawie rozpuszczalnej. Patulina: 50 µg/kg w sokach owocowych i 25 w musie i kompocie jabłkowym.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        A district sanitary station (Łobez): food with visible mould must be thrown away whole and not fed to animals either.
+      pl: >-
+        Powiatowa Stacja Sanitarno-Epidemiologiczna w Łobzie: żywność z widoczną pleśnią trzeba wyrzucić w całości; nie wolno też
+        podawać jej zwierzętom.
+    source: exp-kitchen-psse-lobez
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR says mouldy food should be thrown away. Its only exceptions are air-dried salami and whole ham, once
+        the mouldy part is generously cut off.
+      pl: >-
+        Według BfR spleśniałą żywność należy wyrzucić. Jedyne wyjątki to salami suszone na powietrzu i cała szynka
+        dojrzewająca, po odkrojeniu spleśniałej części z dużym zapasem.
+    since: "2026-03-24"
+    source: exp-food-bfr-mould
+priority:
+  severity: 3
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      Kidney damage and tumours are shown in animals and EFSA sees a possible concern, but nobody has measured what food gone
+      mouldy at home adds. Throwing it away costs little.
+    pl: >-
+      Uszkodzenie i guzy nerek wykazano u zwierząt, a EFSA widzi możliwy powód do obaw, ale nikt nie zmierzył, ile dokłada
+      żywność spleśniała w domu. Wyrzucenie jej kosztuje niewiele.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA's news item says there is a health concern for most consumer groups; the opinion itself makes this conditional and says the risk may be overestimated. The entry follows the opinion."
+  - "No authority's rule for hard cheese was found; the US food safety page on moulds would not open."
+  - "Limits for ochratoxin A and patulin existed before Regulation (EU) 2023/915; the date given is when the current act took effect."

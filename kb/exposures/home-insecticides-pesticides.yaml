@@ -1,0 +1,99 @@
+id: home-insecticides-pesticides
+category: home
+name:
+  en: Insect sprays and other pesticides used at home
+  pl: Preparaty na owady i inne pestycydy w domu
+summary:
+  en: >-
+    Sprays, foggers, powders and liquids against insects and other pests. Children in homes that used indoor insecticides had
+    leukaemia and lymphoma somewhat more often in pooled studies. These studies rely on parents' memory, so cause and effect
+    are not proven.
+  pl: >-
+    Aerozole, zamgławiacze, proszki i płyny przeciw owadom i innym szkodnikom. W łącznych analizach dzieci z domów, w których
+    stosowano środki owadobójcze, nieco częściej chorowały na białaczkę i chłoniaka. Badania opierają się na pamięci rodziców,
+    więc związek przyczynowy nie jest dowiedziony.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Residues do not disappear with the spray cloud: surfaces and dust collect them and release them later, and shoes bring
+        in more from outside. The US EPA cites a study suggesting that 80% of most people's exposure happens indoors.
+      pl: >-
+        Pozostałości nie znikają razem z chmurą aerozolu: zbierają się na powierzchniach i w kurzu, skąd później się uwalniają,
+        a kolejne wnosimy na butach. EPA przytacza badanie, według którego 80% narażenia większości ludzi przypada na wnętrza.
+    sources: [{ id: exp-epa-pesticides-indoor }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [children]
+    note:
+      en: >-
+        A meta-analysis of 16 studies linked indoor insecticides in childhood with leukaemia (OR 1.47, 95% CI 1.26-1.72) and
+        lymphoma (OR 1.43, 1.15-1.78). Insecticides used outdoors showed no significant link.
+      pl: >-
+        Metaanaliza 16 badań powiązała stosowanie środków owadobójczych w domu w dzieciństwie z białaczką (OR 1,47; 95% CI
+        1,26–1,72) i chłoniakiem (OR 1,43; 1,15–1,78). Dla środków stosowanych na zewnątrz istotnego związku nie było.
+    sources: [{ id: exp-chen-2015-pesticides, locator: "abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [pregnancy]
+    note:
+      en: >-
+        Pooled data from 12 case-control studies show a similar link with acute lymphoblastic leukaemia in the child when any
+        pesticide was used at home during pregnancy (OR 1.43, 95% CI 1.32-1.54).
+      pl: >-
+        Połączone dane z 12 badań kliniczno-kontrolnych pokazują podobny związek z ostrą białaczką limfoblastyczną u dziecka,
+        gdy w ciąży używano w domu jakichkolwiek pestycydów (OR 1,43; 95% CI 1,32–1,54).
+    sources: [{ id: exp-bailey-2015-pesticides, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        A higher odds ratio here is not proof of cause. Parents of ill children may recall sprays better, and the reviewers call
+        the data too scarce to settle it. The same authors still consider limiting home use sensible.
+      pl: >-
+        Wyższy iloraz szans nie jest tu dowodem przyczyny. Rodzice chorych dzieci mogą lepiej pamiętać użycie środków, a autorzy
+        przeglądu uznają dane za zbyt skąpe, by to rozstrzygnąć. Mimo to ograniczenie użycia w domu uważają za rozsądne.
+    sources:
+      - { id: exp-bailey-2015-pesticides, locator: "abstract" }
+      - { id: exp-van-maele-fabry-2011, locator: "abstract, Conclusions" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Insecticides for home use need authorisation; while an active substance is still under EU review, national
+        rules apply. As a rule the public may not be sold products in the most severe acute hazard classes, or ones
+        classed as causing cancer, genetic damage or reproductive damage (1A or 1B).
+      pl: >-
+        Domowe środki owadobójcze wymagają zezwolenia; dopóki substancja czynna jest jeszcze oceniana w UE, obowiązują
+        przepisy krajowe. Zasadniczo nie wolno sprzedawać konsumentom produktów z najwyższych klas ostrego zagrożenia
+        ani zaklasyfikowanych jako rakotwórcze, mutagenne lub działające na rozrodczość (1A lub 1B).
+    since: "2013-09-01"
+    source: exp-reg-528-2012
+priority:
+  severity: 3
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The possible link concerns serious illnesses in children, but the increase is modest and not proven to be causal. It
+      matters mainly in homes that spray, which we assume is occasional. Choosing another method is up to each home.
+    pl: >-
+      Możliwy związek dotyczy poważnych chorób u dzieci, ale wzrost jest umiarkowany, a przyczynowość niedowiedziona.
+      Ma znaczenie głównie tam, gdzie się pryska, a zakładamy, że zwykle od czasu do czasu. O wyborze innej metody decyduje
+      domownik.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "None of the opened studies gives a dose or a number of uses above which the risk rises."
+  - "How often Polish households use such products was not found; the exposure step is an estimate."

@@ -1,0 +1,123 @@
+id: phthalates-plastisol-prints
+category: clothing
+name:
+  en: Phthalates in rubbery prints and PVC trims
+  pl: Ftalany w gumowatych nadrukach i dodatkach z PVC
+summary:
+  en: >-
+    Softeners for PVC, including the thick, rubbery prints on clothes. Several can impair reproduction, so the EU caps
+    them at 0.1% of the soft material. The dose from clothes has only been modelled, and tests still find items over
+    the limit.
+  pl: >-
+    Zmiękczacze PVC, także grubych, gumowatych nadruków na ubraniach. Kilka z nich może zaburzać rozrodczość, dlatego
+    UE dopuszcza najwyżej 0,1% w miękkim tworzywie. Dawkę z ubrań tylko modelowano, a testy nadal wykrywają wyroby
+    powyżej limitu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Phthalates make hard PVC soft and flexible. On clothes they can be present in PVC or plastisol prints. To work
+        as softeners they usually have to make up 20–40% of the plastic, so the 0.1% limit acts as a ban on using
+        them.
+      pl: >-
+        Ftalany nadają twardemu PVC miękkość i elastyczność. Na ubraniach mogą występować w nadrukach z PVC, czyli
+        plastizolowych. Żeby zmiękczać, muszą zwykle stanowić 20–40% tworzywa, więc limit 0,1% działa jak zakaz ich
+        stosowania.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Phthalate" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [children, pregnancy]
+    note:
+      en: >-
+        DEHP, DBP, BBP and DIBP are classed in the EU as impairing reproduction. A study of preschool clothes from
+        seven Asian countries modelled a median of 0.54–0.95 µg per kg of body weight a day through the skin for six
+        phthalates together. Its authors judged that several garments worn together could exceed an acceptable risk.
+      pl: >-
+        DEHP, DBP, BBP i DIBP są w UE zaklasyfikowane jako zaburzające rozrodczość. W badaniu ubrań dla przedszkolaków
+        z siedmiu krajów Azji wyliczono dla sześciu ftalanów razem medianę 0,54–0,95 µg na kg masy ciała dziennie
+        przez skórę. Zdaniem autorów kilka ubrań noszonych naraz może przekraczać akceptowalne ryzyko.
+    sources:
+      - { id: exp-reg-2018-2005, locator: "recital 1" }
+      - { id: exp-kitchen-efsa-phthalates-2019, locator: "abstract" }
+      - { id: exp-tang-clothing-phthalates-2020, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In a 2025 test by an environmental group, 14 of 56 items from one online marketplace exceeded EU phthalate
+        limits. Poland's 2025 laboratory checks looked for phthalates only in table covers: 11 of 30 failed, the worst
+        with 5.7% DEHP, 57 times the limit (our count from the published list).
+      pl: >-
+        W teście organizacji ekologicznej z 2025 r. limity UE dla ftalanów przekroczyło 14 z 56 wyrobów z jednej
+        platformy internetowej. Polskie badania laboratoryjne z 2025 r. szukały ftalanów tylko w obrusach i ceratach:
+        nie przeszło 11 z 30, a najgorsza zawierała 5,7% DEHP, czyli 57-krotność limitu (nasze zliczenie z
+        opublikowanego wykazu).
+    sources:
+      - { id: exp-textiles-chemtrust-2025 }
+      - { id: exp-uokik-chemistry-list-2025, locator: "rows \"ftalany\"" }
+      - { id: exp-uokik-chemistry-2026 }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Washing does not reliably remove them. In an experiment with worn jeans, one wash took out under 5% of the
+        DEHP they had picked up but about 75% of a lighter phthalate (medians). Prints were not tested.
+      pl: >-
+        Pranie nie usuwa ich niezawodnie. W doświadczeniu z noszonymi dżinsami jedno pranie usunęło mniej niż 5% DEHP,
+        który w nie wsiąkł, ale około 75% lżejszego ftalanu (mediany). Nadruków nie badano.
+    sources:
+      - { id: exp-gong-clothing-phthalates-2016, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "DEHP, DBP, BBP and DIBP"
+      pl: "DEHP, DBP, BBP i DIBP"
+    detail:
+      en: >-
+        Together less than 0.1% by weight of the soft plastic in an article. Printed designs, coatings and decals
+        count as such material.
+      pl: "Łącznie mniej niż 0,1% masy miękkiego tworzywa w wyrobie. Liczą się też nadruki, powłoki i naklejki."
+    since: "2020-07-07"
+    source: exp-reg-2018-2005
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Five more phthalates in clothing
+      pl: Pięć kolejnych ftalanów w odzieży
+    detail:
+      en: >-
+        May not be sold with 1,000 mg/kg or more, alone or together with other phthalates classed as impairing
+        reproduction.
+      pl: >-
+        Nie wolno jej sprzedawać, jeśli zawiera 1000 mg/kg lub więcej, osobno lub razem z innymi ftalanami
+        sklasyfikowanymi jako zaburzające rozrodczość.
+    since: "2020-11-01"
+    source: exp-reg-2018-1513
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The concern is reproduction, but the dose from clothes has only been modelled, and only for children's clothes.
+      The items that failed came from one marketplace or were table covers. Rubbery prints are easy to avoid.
+    pl: >-
+      Chodzi o rozrodczość, ale dawkę z ubrań jedynie wyliczono w modelu, i to tylko dla ubranek dziecięcych. Wyroby
+      niezgodne pochodziły z jednej platformy lub były obrusami i ceratami. Gumowatych nadruków łatwo unikać.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No measured skin dose from plastisol prints was found; the Tang 2020 figures are for whole garments and six phthalates, while EFSA's group limit covers DBP, BBP, DEHP and DINP, so the comparison is rough."
+  - "The Polish 2025 campaign tested no printed clothes for phthalates (clothes were tested for formaldehyde), so it says nothing about prints."

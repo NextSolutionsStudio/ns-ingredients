@@ -1,0 +1,138 @@
+id: radon
+category: air
+name:
+  en: Radon gas in basements and ground-floor rooms
+  pl: Radon w piwnicach i pomieszczeniach na parterze
+summary:
+  en: >-
+    A natural radioactive gas that seeps from the ground and builds up indoors, mostly at ground level and below. It has no
+    smell or colour. Long-term exposure causes lung cancer, and smoking multiplies the risk. Only a measurement shows
+    whether a home has a high level.
+  pl: >-
+    Naturalny gaz promieniotwórczy, który przenika z gruntu i gromadzi się w budynkach, głównie w piwnicach i na parterze.
+    Nie ma zapachu ani koloru. Wieloletnie narażenie powoduje raka płuca, a palenie zwielokrotnia ryzyko. Wysoki poziom
+    w domu wykryje tylko pomiar.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Radon forms when uranium in rocks and soil decays. It gets in through cracks in floors, gaps around pipes and
+        drains. Levels are usually highest in basements and rooms touching the ground, and can differ a lot between
+        neighbouring houses.
+      pl: >-
+        Radon powstaje podczas rozpadu uranu zawartego w skałach i glebie. Do domu wnika przez pęknięcia podłóg, szczeliny
+        wokół rur i odpływy. Najwyższe stężenia są zwykle w piwnicach i pomieszczeniach przy gruncie, a sąsiednie budynki
+        mogą się bardzo różnić.
+    sources: [{ id: exp-who-radon, locator: "Radon in buildings" }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Its decay products settle in the airways, damage DNA and can cause lung cancer. WHO attributes 3-14% of lung cancers
+        in a country to radon; the risk rises by about 16% per 100 Bq/m³ of long-term average. Smokers are estimated to be
+        25 times more at risk from it than non-smokers.
+      pl: >-
+        Produkty rozpadu radonu osiadają w drogach oddechowych, uszkadzają DNA i mogą wywołać raka płuca. WHO przypisuje
+        radonowi 3–14% raków płuca w danym kraju; ryzyko rośnie o około 16% na każde 100 Bq/m³ wieloletniej średniej.
+        U palaczy ryzyko związane z radonem szacuje się na 25 razy większe niż u niepalących.
+    sources:
+      - { id: exp-who-radon, locator: "Health effects of radon" }
+      - { id: exp-darby-2006-radon, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Pooled data from 13 European studies, taking a lifelong non-smoker without radon as 1: at 400 Bq/m³ the lung cancer
+        risk is 1.6 for a lifelong non-smoker and 42.3 for someone smoking 15-24 cigarettes a day (25.8 without radon).
+      pl: >-
+        Łączna analiza 13 badań europejskich, w której 1 oznacza ryzyko osoby nigdy niepalącej i bez radonu: przy 400 Bq/m³
+        ryzyko raka płuca wynosi 1,6 u nigdy niepalących i 42,3 u palących 15–24 papierosy dziennie (25,8 bez radonu).
+    sources: [{ id: exp-darby-2006-radon, locator: "abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Indoor levels range from 10 to more than 10,000 Bq/m³. Poland's reference level is 300 Bq/m³ as a yearly average;
+        WHO recommends 100, and at most 300 where 100 cannot be reached. Poland lists 27 areas where many buildings may
+        exceed 300, 14 of them in Lower Silesia.
+      pl: >-
+        Stężenia w budynkach wynoszą od 10 do ponad 10 000 Bq/m³. Polski poziom odniesienia to 300 Bq/m³ średnio w roku;
+        WHO zaleca 100, a najwyżej 300, gdy 100 jest nieosiągalne. W Polsce wyznaczono 27 terenów, na których wiele
+        budynków może przekraczać 300, z czego 14 na Dolnym Śląsku.
+    sources:
+      - { id: exp-who-radon, locator: "Radon in buildings; WHO response" }
+      - { id: exp-paa-radon-law }
+      - { id: exp-dzu-2020-1139, locator: "annex" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        It is not only a problem of old houses with a cellar. According to the Polish atomic energy agency, new and old
+        homes, airtight and draughty ones, with or without a basement, can all have high radon.
+      pl: >-
+        To nie jest problem wyłącznie starych domów z piwnicą. Według Państwowej Agencji Atomistyki podwyższony radon może
+        wystąpić w domach nowych i starych, szczelnych i pełnych przeciągów, z piwnicą i bez niej.
+    sources: [{ id: exp-paa-radon-qa }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Each member state must set a reference level for homes of at most 300 Bq/m³ (yearly average) and help find and fix
+        homes above it. The same ceiling applies to workplaces, unless national circumstances justify a higher one.
+      pl: >-
+        Każde państwo musi ustalić dla mieszkań poziom odniesienia nie wyższy niż 300 Bq/m³ (średnia roczna) oraz wspierać
+        wykrywanie i naprawę domów, które go przekraczają. Ten sam pułap dotyczy miejsc pracy, chyba że wyższy uzasadniają
+        warunki krajowe.
+    since: "2018-02-06"
+    source: exp-dir-2013-59-euratom
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        The reference level is 300 Bq/m³. In the listed areas employers must measure radon in ground-floor and
+        basement workplaces. Anyone selling a home, and a business letting one, must give its radon data on request.
+        Private homes need not be tested.
+      pl: >-
+        Poziom odniesienia to 300 Bq/m³. Na wskazanych terenach pracodawcy muszą mierzyć radon w miejscach pracy na
+        parterze i w piwnicach. Każdy, kto sprzedaje mieszkanie lub dom, a także firma, która je wynajmuje, musi na
+        żądanie podać dane o radonie. Prywatnych mieszkań nie trzeba badać.
+    since: "2019"
+    source: exp-paa-radon-law
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: >-
+        The EPA recommends fixing homes at 4 pCi/L (150 Bq/m³) or more and considering it between 75 and 150 Bq/m³.
+      pl: >-
+        EPA zaleca działania naprawcze w domach od 4 pCi/L (150 Bq/m³), a ich rozważenie między 75 a 150 Bq/m³.
+    source: exp-epa-radon-action-level
+priority:
+  severity: 4
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      Radon causes lung cancer, but high levels are mainly a matter of certain areas and of rooms close to the ground.
+      Measuring is simple; lowering a high level takes building work.
+    pl: >-
+      Radon powoduje raka płuca, ale wysokie stężenia dotyczą głównie określonych terenów i pomieszczeń blisko gruntu.
+      Pomiar jest prosty, a obniżenie wysokiego poziomu wymaga prac budowlanych.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No measured national average for Polish homes was found on a page that could be opened."
+  - "WHO words the smoker comparison loosely; the pooled analysis found no difference in relative risk by smoking history, so the extra risk comes from smokers' much higher baseline."

@@ -1,0 +1,125 @@
+id: ultra-cheap-online-fashion-imports
+category: clothing
+name:
+  en: Very cheap clothes sent straight from outside the EU
+  pl: Bardzo tanie ubrania wysyłane prosto spoza UE
+summary:
+  en: >-
+    EU chemical limits apply to imported clothes too, but checks reach only a small share. In a 2025 test of one
+    online marketplace 32% of items broke them; in a wider European sample from all kinds of shops it was 16%. The
+    tests show what is in a garment, not what reaches the body.
+  pl: >-
+    Unijne limity chemiczne obejmują też ubrania z importu, ale kontrole docierają do niewielkiej części. W teście
+    jednej platformy internetowej z 2025 r. złamało je 32% wyrobów, a w szerszej europejskiej próbie z różnych sklepów
+    16%. Testy pokazują, co jest w ubraniu, a nie, ile trafia do organizmu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        About 28 billion garments circulate in Europe and 80% of them come from outside the EU. REACH, the EU
+        chemicals law, covers imports as well, but inspections usually reach only a small part of the products on the
+        market.
+      pl: >-
+        W Europie krąży około 28 miliardów sztuk odzieży, a 80% pochodzi spoza UE. Unijne rozporządzenie chemiczne
+        REACH obejmuje też import, ale kontrole zwykle docierają tylko do niewielkiej części wyrobów na rynku.
+    sources:
+      - { id: exp-reach4textiles-results }
+      - { id: exp-textiles-bfr-faq-2026, locator: "legal rules" }
+      - { id: exp-textiles-eea-alerts-2026, locator: "Data analysis" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        Substances found above the limits matter for health: chromium VI can trigger skin allergy, cadmium builds up
+        in the body and can damage organs and cause cancer, and some phthalates can affect reproduction. How much of
+        them reaches the wearer was not measured in these tests.
+      pl: >-
+        Substancje wykrywane powyżej limitów mają znaczenie dla zdrowia: chrom VI może wywołać alergię skórną, kadm
+        gromadzi się w organizmie i może uszkadzać narządy oraz powodować raka, a niektóre ftalany mogą wpływać na
+        rozrodczość. W tych testach nie mierzono, ile z nich trafia do osoby noszącej ubranie.
+    sources:
+      - { id: exp-textiles-eea-alerts-2026, locator: "Assessment" }
+      - { id: exp-textiles-chemtrust-2025 }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        An environmental group tested 56 items from one marketplace in 2025: 18 exceeded EU limits, 14 of them for
+        phthalates, and 7 had high PFAS levels. Lead, cadmium and formaldehyde turned up too. In 2022 it was 7 of 47.
+        The EU alert system logged 72 chemical alerts for textiles in 2025.
+      pl: >-
+        Organizacja ekologiczna zbadała w 2025 r. 56 wyrobów z jednej platformy: 18 przekraczało limity UE, w tym 14
+        dla ftalanów, a 7 miało dużo PFAS. Znaleziono też ołów, kadm i formaldehyd. W 2022 r. było to 7 z 47. Unijny
+        system ostrzegania odnotował w 2025 r. 72 alerty chemiczne dotyczące tekstyliów.
+    sources:
+      - { id: exp-textiles-greenpeace-2025 }
+      - { id: exp-textiles-chemtrust-2025 }
+      - { id: exp-textiles-eea-alerts-2026 }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A European shop is no guarantee. In a project that tested 160 items, 26 failed, and they came from every type
+        of seller, brand shops and outlets included. In Poland the Trade Inspection checked 332 batches and challenged
+        7% of the products, though these were jewellery, table covers and leather goods, not other clothes.
+      pl: >-
+        Europejski sklep nie daje gwarancji. W projekcie, w którym zbadano 160 wyrobów, nie przeszło 26, a pochodziły
+        ze wszystkich typów sklepów, także markowych i outletów. W Polsce Inspekcja Handlowa sprawdziła 332 partie i
+        zakwestionowała 7% produktów, ale były to biżuteria, obrusy i wyroby skórzane, a nie inne ubrania.
+    sources:
+      - { id: exp-reach4textiles-results }
+      - { id: exp-uokik-chemistry-2026 }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Online marketplaces
+      pl: Internetowe platformy handlowe
+    detail:
+      en: >-
+        Marketplaces active in the EU must register in the Safety Gate portal and name a contact point. More than
+        1,200 had done so by the end of 2025.
+      pl: >-
+        Platformy działające w UE muszą zarejestrować się w portalu Safety Gate i podać punkt kontaktowy. Do końca
+        2025 r. zrobiło to ponad 1200.
+    since: "2024"
+    source: exp-textiles-ec-safety-gate-2025
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Nonylphenol ethoxylates in washable textiles
+      pl: Etoksylaty nonylofenolu w tekstyliach do prania
+    detail:
+      en: "Less than 0.01% by weight. The limit protects life in rivers and lakes, not the wearer."
+      pl: "Mniej niż 0,01% masy. Limit chroni życie w rzekach i jeziorach, a nie osobę noszącą ubranie."
+    since: "2021-02-03"
+    source: exp-reg-2016-26
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The tests show limits being broken, not harm to wearers, and the substances differ from item to item. Most items
+      passed even in the marketplace test. Buying elsewhere and washing first are simple.
+    pl: >-
+      Testy pokazują przekroczenia limitów, a nie szkody u użytkowników, a substancje są różne w różnych wyrobach.
+      Nawet w teście platformy większość rzeczy była zgodna z przepisami. Zakup gdzie indziej i pranie przed
+      założeniem są proste.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The marketplace test was run by an environmental organisation that chose the items, so 32% is not a market average."
+  - "No source was found for the share of people in Poland who buy clothes this way; exposure is an estimate."
+  - "The weaker checks on parcels sent straight to buyers were not confirmed by an opened source, so they are not claimed."

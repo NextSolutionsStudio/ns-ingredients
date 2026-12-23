@@ -1,0 +1,154 @@
+id: tobacco-smoke
+category: tobacco
+name:
+  en: "Tobacco smoke: smoking and second-hand smoke"
+  pl: "Dym tytoniowy: palenie i bierne palenie"
+summary:
+  en: >-
+    Tobacco smoke contains more than 5,000 chemicals, some of which cause cancer. WHO counts over 7 million deaths a
+    year from tobacco, more than 1.6 million of them among people who do not smoke. No level of exposure is free of
+    risk. Quitting lowers cancer risk at any age, and a smoke-free home and car protect everyone in them.
+  pl: >-
+    Dym tytoniowy zawiera ponad 5000 substancji chemicznych, a część z nich wywołuje raka. Według WHO tytoń zabija
+    rocznie ponad 7 mln osób, w tym ponad 1,6 mln niepalących. Nie ma poziomu narażenia bez ryzyka. Rzucenie palenia
+    zmniejsza ryzyko raka w każdym wieku, a dom i samochód wolne od dymu chronią wszystkich, którzy w nich przebywają.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Second-hand smoke is what smokers breathe out plus what rises from the burning end of a cigarette, cigar, pipe
+        or shisha. It can be invisible, spreads from room to room, stays in the air for hours and settles on surfaces.
+      pl: >-
+        Bierne palenie to wdychanie dymu wydychanego przez palaczy oraz dymu z tlącego się końca papierosa, cygara,
+        fajki lub sziszy. Dym bywa niewidoczny, przenosi się z pokoju do pokoju, utrzymuje się w powietrzu godzinami i
+        osiada na powierzchniach.
+    sources:
+      - { id: exp-body-water-ecac-secondhand, locator: "Najważniejsze informacje; Działania zmniejszające ryzyko" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        Smoking causes at least 16 types of cancer, as well as heart disease, stroke and lung disease. About 82% of
+        lung cancer cases in Europe are put down to it.
+      pl: >-
+        Palenie powoduje co najmniej 16 rodzajów nowotworów, a także choroby serca, udar i choroby płuc. Szacuje się,
+        że odpowiada za około 82% zachorowań na raka płuca w Europie.
+    sources:
+      - { id: exp-body-water-ecac-smoking, locator: "Tytoń a nowotwory" }
+      - { id: exp-body-water-who-tobacco, locator: "Key facts" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, infants, children, pregnancy]
+    note:
+      en: >-
+        Second-hand smoke can cause lung cancer, heart disease and stroke in people who never smoked. Exposure in
+        pregnancy is linked to low birth weight; babies and children face a higher risk of respiratory and ear disease
+        and of sudden infant death.
+      pl: >-
+        Bierne palenie może wywołać raka płuca, choroby serca i udar u osób, które nigdy nie paliły. Narażenie w ciąży
+        wiąże się z niską masą urodzeniową dziecka, a u niemowląt i dzieci rośnie ryzyko chorób układu oddechowego i
+        uszu oraz śmierci łóżeczkowej.
+    sources:
+      - { id: exp-body-water-ecac-secondhand, locator: "Wtórny dym tytoniowy a nowotwory; Dodatkowe korzyści" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        In the EU, second-hand smoke caused about 53,000 deaths in 2021. In 2023, 23% of EU residents aged 15 and over
+        breathed tobacco smoke indoors, half of them every day. In Poland, 29% of adults smoked in 2022, according to
+        a Polish Academy of Sciences report cited by the sanitary inspectorate.
+      pl: >-
+        W UE bierne palenie spowodowało w 2021 r. około 53 000 zgonów. W 2023 r. dym tytoniowy w pomieszczeniach
+        wdychało 23% mieszkańców UE w wieku co najmniej 15 lat, z czego połowa codziennie. W Polsce w 2022 r. paliło
+        29% dorosłych, jak podaje sanepid za raportem Polskiej Akademii Nauk.
+    sources:
+      - { id: exp-body-water-ecac-secondhand, locator: "Wtórny dym tytoniowy a nowotwory" }
+      - { id: exp-body-water-psse-drawsko-2025, locator: "first paragraph" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        An open window does not solve it. Airing a home or a car does not fully remove the exposure.
+      pl: >-
+        Otwarte okno nie rozwiązuje problemu. Wietrzenie mieszkania lub samochodu nie usuwa całkowicie narażenia.
+    sources:
+      - { id: exp-body-water-ecac-secondhand, locator: "Działania zmniejszające ryzyko" }
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        Packs of cigarettes, rolling tobacco and waterpipe tobacco must carry a photo and text health warning over 65%
+        of the front and back.
+      pl: >-
+        Opakowania papierosów, tytoniu do skręcania i do fajki wodnej muszą mieć ostrzeżenie zdrowotne ze zdjęciem i
+        tekstem na 65% przodu i tyłu.
+    since: "2016-05-20"
+    source: exp-body-water-dir-2014-40
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "cigarettes and rolling tobacco with a characterising flavour"
+      pl: "papierosy i tytoń do skręcania o aromacie charakterystycznym"
+    detail:
+      en: >-
+        A clearly noticeable flavour other than tobacco, such as menthol, fruit or vanilla, is not allowed. Flavours
+        that held 3% or more of EU sales in their category had until 20 May 2020.
+      pl: >-
+        Niedozwolony jest wyraźnie wyczuwalny aromat inny niż tytoniowy, np. mentolowy, owocowy lub waniliowy.
+        Aromaty, które miały co najmniej 3% sprzedaży w swojej kategorii w UE, objęto zakazem od 20 maja 2020 r.
+    since: "2016-05-20"
+    source: exp-body-water-dir-2014-40
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        No smoking, vaping or heated tobacco in health-care buildings, schools, universities, indoor workplaces,
+        restaurants and bars, public transport and its stops, playgrounds and other indoor public places. Some of
+        them, such as workplaces, hotels and bars, may set up a closed smoking room. Councils may add more smoke-free
+        zones.
+      pl: >-
+        Zakaz palenia, wapowania i używania podgrzewanego tytoniu obowiązuje w placówkach ochrony zdrowia, szkołach,
+        na uczelniach, w zamkniętych miejscach pracy, lokalach gastronomicznych, transporcie publicznym i na
+        przystankach, na placach zabaw oraz w innych zamkniętych miejscach publicznych. Część z nich, np. zakłady
+        pracy, hotele i bary, może urządzić zamkniętą palarnię. Gminy mogą wyznaczać kolejne strefy bez dymu.
+    source: exp-body-water-dzu-2026-1214
+  - jurisdiction: PL
+    status: restricted
+    detail:
+      en: >-
+        Tobacco may not be supplied to anyone under 18, sold online or from vending machines, or advertised.
+      pl: >-
+        Wyrobów tytoniowych nie wolno udostępniać osobom poniżej 18 lat, sprzedawać przez internet ani w automatach,
+        ani reklamować.
+    source: exp-body-water-dzu-2026-1214
+priority:
+  severity: 5
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      Tobacco kills over 7 million people a year and no exposure is free of risk. Many adults in Poland smoke or
+      breathe other people's smoke. Not starting and keeping the home smoke-free are single decisions; quitting is
+      harder, but support more than doubles the odds.
+    pl: >-
+      Tytoń zabija ponad 7 mln osób rocznie i nie ma narażenia bez ryzyka. Wielu dorosłych w Polsce pali albo wdycha
+      cudzy dym. Niezaczynanie i dom bez dymu to pojedyncze decyzje; rzucenie palenia jest trudniejsze, ale wsparcie
+      ponad dwukrotnie zwiększa szanse.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Estimates of smoking in Poland differ by survey and year; the 29% (2022) figure is second-hand, quoted by a county sanitary inspectorate."
+  - "The start date of the Polish public-place ban is not given: the consolidated act (state of law on 27 August 2026) shows only the current wording."

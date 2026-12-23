@@ -1,6 +1,6 @@
 # Methodology
 
-**Version 2026-10-26.** `GET /v1/meta` returns `methodology_version`; every analysis is produced under the
+**Version 2026-12-23.** `GET /v1/meta` returns `methodology_version`; every analysis is produced under the
 version it names. Changes are listed at the end of this document.
 
 This document explains what the API asserts and how it gets from an ingredient list to a flag. It is a
@@ -14,7 +14,9 @@ origin, processing, regulatory status, published health assessments), with the e
 It does **not**:
 
 - **Score or rank products.** There is no healthiness grade and no overall traffic light, and no single
-  number can combine an allergen fact with a contested animal study.
+  number can combine an allergen fact with a contested animal study. [Everyday exposures](#everyday-exposures)
+  are put in an order, but they are things met in daily life, never products, and the order is published as a
+  rank with its parts, not as a score.
 - **Guess amounts.** An ingredient list rarely states quantities, and a hazard is not a risk without exposure.
   Amounts come only from nutrition the caller declares (see [Amounts](#amounts)). Where a published
   assessment sets an intake level (ADI, UL), the API cites it; it doesn't estimate your intake.
@@ -160,6 +162,46 @@ When `carbohydrate_g` is declared, `nutrition.glycemic_load` estimates GL = GI �
    is 20 or more per serving. As a sensitivity it ranks and sets `summary.danger` only when the profile asks
    for it.
 
+## Everyday exposures
+
+`kb/exposures/` covers things people meet in daily life, most of them not on a food label: carbon monoxide, smog,
+fabric finishes, receipts, cosmetics, drinking water. `GET /v1/exposures` returns them in order of priority. This
+layer is separate from label analysis: `POST /v1/analyze` never reads it, and no product is ranked by it. Both
+share one knowledge base, so a change to an exposure changes the `kb_version` an analysis reports, not its findings.
+
+**Claims.** Each entry has cited claims with the same certainty, kind and grade as an ingredient's, on four topics:
+where the exposure comes from, what it does, the dose, and what is commonly believed but not shown (there, `certainty`
+answers the belief: `no` means the evidence speaks against it). Rules cite their source too. Facts are always grade A.
+Entries describe; they do not tell the reader what to do. An authority's advice is reported as that body's.
+
+**What the order rests on.** Two estimates and one grade, all returned with the entry:
+
+| Part | Meaning | Weight |
+|---|---|---|
+| `severity` | 1: no harm shown at real doses, or minor · 2: mild but lasting, or an allergy in a minority · 3: a plausible modest rise in chronic disease · 4: established serious harm, such as cancer or organ damage, at realistic doses · 5: can kill or cause severe acute harm | 0.5 · 2 · 4 · 8 · 16 |
+| `exposure` | How often a typical adult in Poland meets it at a dose that matters: 1 rare, 3 weekly, 5 daily for nearly everyone | 1 to 5 |
+| `grade` | The evidence grade of the one effect claim the severity is about (`ranks: true` in the YAML) | A 1 · B 0.85 · C 0.65 · D 0.35 |
+
+Entries are sorted by severity weight × exposure × grade weight. Ties share a rank.
+
+**How to read it.**
+
+- **Severity and exposure are our editorial estimates** (`kind: "estimate"`). The reason for each is written in the
+  entry's YAML (`basis`), with a 1 to 5 note of how much one habit removes (`ease`); the API returns neither. The
+  weights are a choice too: each severity step counts about twice the one below. A reader with other weights can
+  re-sort from the parts.
+- **It is not a personal risk.** It describes a typical adult in Poland. When the effect concerns only some people, such
+  as children, `priority.population` says so.
+- **We return the rank and its parts, not the product.** One number would hide whether an entry is high because it is
+  severe, common or well proven.
+- **No harm shown means no rank.** Severity 1 entries, often things people worry about, are listed last with
+  `rank: null` and the evidence.
+- **Hazard is not risk.** An IARC group says how sure we are that something can cause cancer, not how likely that is at
+  everyday doses. Claims say which of the two they mean.
+
+**One owner per fact.** A food additive's legal status stays in its ingredient entry. The exposure links to it, and the
+validator rejects a repeated status unless the rule covers something narrower, such as use in medicines.
+
 ## Diets
 
 Four diets are evaluated: vegan, vegetarian, gluten-free and lactose-free. Each is `yes`, `no`, `maybe` or
@@ -203,6 +245,8 @@ knowledge-base history with the new `kb_version`.
 
 ## Changelog
 
+- **2026-12-23**: the [Everyday exposures](#everyday-exposures) layer: `GET /v1/exposures`, its ordering rule, and why
+  it returns a rank and its parts instead of a score. Label analysis is unchanged.
 - **2026-10-26**: `allergen.unrecognised_emphasis` for capitalised items the KB does not know; "printed in
   capitals" counts words, not letters; `nutrition` input and the [Amounts](#amounts) section (sugar bands, reference intake,
   `health.high_sugar`, the glycemic-load estimate and `health.high_glycemic_load`); position facts on added

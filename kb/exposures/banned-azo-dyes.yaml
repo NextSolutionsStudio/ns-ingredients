@@ -1,0 +1,137 @@
+id: banned-azo-dyes
+category: clothing
+name:
+  en: Azo dyes that release cancer-causing amines
+  pl: Barwniki azowe uwalniające rakotwórcze aminy
+summary:
+  en: >-
+    Some textile dyes can split into amines that cause cancer. The EU has kept them out of clothes since 2003, but
+    they still turn up now and then, mostly in imports. The risk to people wearing such clothes has been calculated,
+    not observed.
+  pl: >-
+    Niektóre barwniki do tkanin mogą rozpadać się na rakotwórcze aminy. W UE nie wolno ich stosować w odzieży od 2003
+    r., ale nadal czasem się trafiają, głównie w towarach z importu. Ryzyko dla osób noszących takie ubrania
+    obliczono, a nie zaobserwowano.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        About half of the roughly 4,000 dyes in the Colour Index are azo dyes. Around 500 were made from
+        cancer-causing amines, and in 2012 about 150 of those were still on the market. Bacteria in the gut and on the
+        skin, and enzymes in the liver, can split them back into the amines.
+      pl: >-
+        Około połowy z mniej więcej 4000 barwników w wykazie Colour Index to barwniki azowe. Około 500 powstało z
+        rakotwórczych amin, a w 2012 r. około 150 z nich wciąż było w sprzedaży. Bakterie jelitowe i skórne oraz
+        enzymy wątroby mogą rozkładać je z powrotem na te aminy.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "section 4" }
+      - { id: exp-textiles-bfr-faq-2026, locator: "Azofarbstoffe" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        The amines are proven or suspected human carcinogens. For wearers there are only calculations: in 1999 an EU
+        scientific committee reviewed estimates from 1 extra cancer in 200,000 people to 1 in 100. It thought them
+        likely too high, still saw reason for concern, and noted that no studies in people existed.
+      pl: >-
+        Te aminy są rakotwórcze dla ludzi lub podejrzewane o takie działanie. Dla osób noszących ubrania są tylko
+        obliczenia: w 1999 r. komitet naukowy UE ocenił szacunki od 1 dodatkowego zachorowania na raka na 200 000 osób
+        do 1 na 100. Uznał je za raczej zawyżone, ale nadal niepokojące, i zaznaczył, że nie ma badań u ludzi.
+    sources:
+      - { id: exp-textiles-cstee-azo-1999, locator: "justification, Annexes III and IV" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Items over the limit of 30 mg of amine per kg are a minority. German inspectors found 15 among 155 samples
+        tested in 2002 and 9 among 359 in a joint check. In a European project that tested 160 textile items in
+        2022–2023, these amines were the last on the list of reasons for failing.
+      pl: >-
+        Wyroby powyżej limitu 30 mg aminy na kg to mniejszość. Niemieccy inspektorzy znaleźli ich 15 wśród 155 próbek
+        z 2002 r. i 9 wśród 359 we wspólnej kontroli. W europejskim projekcie, w którym w latach 2022–2023 zbadano 160
+        wyrobów, te aminy zamykały listę przyczyn niezgodności.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "section 4, official monitoring" }
+      - { id: exp-reach4textiles-results, locator: "project figures" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The ban does not cover azo dyes in general, only those that release the listed amines, so "synthetic dyes
+        cause cancer" says too much. Germany's risk assessment institute (BfR) expected no effect on the body as a
+        whole from wearing textiles, with contact allergy as the exception.
+      pl: >-
+        Zakaz nie dotyczy wszystkich barwników azowych, tylko tych, które uwalniają aminy z listy, więc zdanie
+        „syntetyczne barwniki powodują raka” idzie za daleko. Niemiecki Federalny Instytut Oceny Ryzyka (BfR) nie
+        spodziewał się ogólnoustrojowych skutków noszenia tekstyliów; wyjątkiem są alergie kontaktowe.
+    sources:
+      - { id: exp-reg-2009-552, locator: "entry 43" }
+      - { id: exp-textiles-bfr-2012, locator: "section 10" }
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EU countries had to apply the first common ban from 11 September 2003. The German institute assumed in 2012
+        that such dyes were still present now and then, above all in imported textiles.
+      pl: >-
+        Kraje UE musiały stosować pierwszy wspólny zakaz od 11 września 2003 r. Niemiecki instytut zakładał w 2012 r.,
+        że takie barwniki nadal czasem się pojawiają, przede wszystkim w tekstyliach z importu.
+    sources:
+      - { id: exp-dir-2002-61, locator: "art. 3" }
+      - { id: exp-textiles-bfr-2012, locator: "section 10" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    detail:
+      en: >-
+        Dyes that release a listed amine above 30 mg/kg may not be used in clothing, bedding, towels, footwear, bags,
+        textile toys and other textile or leather items in long contact with skin or mouth. Such items may not be sold
+        either.
+      pl: >-
+        Barwników, które uwalniają aminę z listy w ilości powyżej 30 mg/kg, nie wolno stosować w odzieży, pościeli,
+        ręcznikach, obuwiu, torbach, zabawkach tekstylnych i innych wyrobach mających długi kontakt ze skórą lub
+        ustami. Nie wolno też takich wyrobów sprzedawać.
+    source: exp-reg-2009-552
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Salts of four such amines
+      pl: Sole czterech takich amin
+    detail:
+      en: >-
+        Clothing, footwear and textiles in similar contact with skin may not be sold with 30 mg/kg or more of any one
+        salt.
+      pl: >-
+        Odzieży, obuwia i tekstyliów o podobnym kontakcie ze skórą nie wolno sprzedawać, jeśli zawierają 30 mg/kg lub
+        więcej którejkolwiek z soli.
+    since: "2020-11-01"
+    source: exp-reg-2018-1513
+priority:
+  severity: 3
+  exposure: 1
+  ease: 3
+  basis:
+    en: >-
+      Cancer is the possible outcome, but for wearers it rests on calculations that were probably too high. The ban
+      and the test results suggest few garments carry these dyes, and a shopper cannot see which ones.
+    pl: >-
+      Możliwym skutkiem jest rak, ale u osób noszących ubrania wynika to z obliczeń, raczej zawyżonych. Zakaz i wyniki
+      kontroli wskazują, że takie barwniki ma niewiele ubrań, a w sklepie nie da się ich rozpoznać.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The number of listed amines (22 or 24) was not confirmed in the current consolidated text, so no number is given."
+  - "REACH4Textiles does not give a percentage for amines, only their place in the order of non-compliance."

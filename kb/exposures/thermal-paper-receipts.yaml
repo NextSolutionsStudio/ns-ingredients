@@ -1,0 +1,121 @@
+id: thermal-paper-receipts
+category: home
+name:
+  en: "Thermal paper receipts: BPA and its replacement BPS"
+  pl: "Paragony z papieru termicznego: BPA i jego zamiennik BPS"
+summary:
+  en: >-
+    Till receipts carry a colour developer that rubs off on the skin. The EU has banned bisphenol A (BPA) in them since 2020,
+    and bisphenol S (BPS) mostly took its place. Both are classed as able to damage fertility, but no risk to shoppers from
+    receipts has been shown. Cashiers take in more.
+  pl: >-
+    Paragony zawierają wywoływacz barwy, który przechodzi na skórę. Od 2020 r. w UE nie wolno w nich stosować bisfenolu A
+    (BPA), a jego miejsce zajął głównie bisfenol S (BPS). Oba sklasyfikowano jako mogące działać na płodność, ale nie wykazano
+    ryzyka dla klientów sklepów. Kasjerzy przyjmują więcej.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Heat makes a dye react with a developer in the paper's coating. By the end of 2019 BPS had 39% of the EU developer
+        market and BPA 29%. The Swiss health office wrote in 2023 that most thermal paper in the EU now contains BPS; in
+        Switzerland, where BPS is banned too, Pergafast 201 leads.
+      pl: >-
+        Pod wpływem ciepła barwnik w powłoce papieru reaguje z wywoływaczem. Pod koniec 2019 r. BPS miał 39% unijnego rynku
+        wywoływaczy, a BPA 29%. Szwajcarski urząd zdrowia podał w 2023 r., że większość papieru termicznego w UE zawiera BPS;
+        w Szwajcarii, gdzie zakazano też BPS, dominuje Pergafast 201.
+    sources:
+      - { id: exp-hse-thermal-paper-2025, locator: "sections 1.1 and 2.3" }
+      - { id: exp-bag-thermal-paper-2023, locator: "p. 1" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, pregnancy]
+    note:
+      en: >-
+        EU law classes BPA and BPS as presumed to damage human fertility (1B), and BPS also the unborn child, mostly
+        on animal data. For receipts the UK regulator thinks harm from BPS unlikely: less of it passes through the
+        skin than BPA, and even with BPA no risk to consumers had been identified, only a marginal one to cashiers.
+      pl: >-
+        Prawo UE klasyfikuje BPA i BPS jako substancje, które prawdopodobnie upośledzają płodność (1B), a BPS także
+        jako działające na nienarodzone dziecko, głównie na podstawie badań na zwierzętach. W przypadku paragonów
+        brytyjski urząd uważa szkody zdrowotne z powodu BPS za mało prawdopodobne: przez skórę przenika go mniej niż
+        BPA, a nawet przy BPA nie stwierdzono ryzyka dla konsumentów, jedynie niewielkie dla kasjerów.
+    sources:
+      - { id: exp-reg-2016-1179, locator: "Annex, bisphenol A" }
+      - { id: exp-reg-2022-692, locator: "Annex, bisphenol S" }
+      - { id: exp-hse-thermal-paper-2025, locator: "Summary, Bisphenol S" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        In France 17 cashiers had a median of 2.53 µg of BPS per litre of urine, against 0.67 in 15 other people. In a US test
+        with BPA receipts, people who had just used hand sanitiser and then ate chips with their fingers reached about 7 ng/mL
+        of free BPA in blood.
+      pl: >-
+        We Francji u 17 kasjerów mediana BPS w moczu wynosiła 2,53 µg/l, a u 15 innych osób 0,67. W amerykańskim teście
+        z paragonami z BPA osoby, które tuż wcześniej użyły płynu do dezynfekcji rąk, a potem jadły frytki palcami, osiągały
+        około 7 ng/ml wolnego BPA we krwi.
+    sources:
+      - { id: exp-ndaw-2018-cashiers, locator: "abstract" }
+      - { id: exp-hormann-2014-receipts, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A receipt without BPA is not a receipt without bisphenols. When the EU restricted BPA, its risk committee already warned
+        that the likely substitute, BPS, may have similar effects, and that its risk in thermal paper had not been assessed.
+      pl: >-
+        Paragon bez BPA to nie paragon bez bisfenoli. Już przy ograniczaniu BPA unijny komitet ds. ryzyka ostrzegał, że
+        prawdopodobny zamiennik, BPS, może działać podobnie, a jego ryzyka w papierze termicznym jeszcze nie oceniono.
+    sources: [{ id: exp-reg-2016-2235, locator: "recital on bisphenol S" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: Thermal paper with 0.02% or more BPA by weight may not be placed on the market. BPS is not covered.
+      pl: Nie wolno wprowadzać do obrotu papieru termicznego zawierającego co najmniej 0,02% masy BPA. BPS nie jest objęty.
+    since: "2020-01-02"
+    source: exp-reg-2016-2235
+  - jurisdiction: EU
+    status: proposed
+    detail:
+      en: >-
+        Germany has announced a proposal to restrict bisphenols that disturb hormones in the environment. It would cover thermal
+        paper, leather, textiles and PVC.
+      pl: >-
+        Niemcy zapowiedziały wniosek o ograniczenie bisfenoli zaburzających gospodarkę hormonalną w środowisku. Ma objąć papier
+        termiczny, skórę, tekstylia i PVC.
+    source: exp-miljodir-bisphenols-2026
+  - jurisdiction: CH
+    status: banned
+    detail:
+      en: Both BPA and BPS are banned in thermal paper.
+      pl: W papierze termicznym zakazano zarówno BPA, jak i BPS.
+    since: "2020"
+    source: exp-bag-thermal-paper-2023
+priority:
+  severity: 1
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      Regulators have found no risk to shoppers from receipts, only a marginal one to cashiers from the older BPA paper.
+      Contact is frequent but small, and declining the printout ends it.
+    pl: >-
+      Regulatorzy nie stwierdzili ryzyka dla klientów, a jedynie graniczne dla kasjerów przy dawnym papierze z BPA. Kontakt
+      jest częsty, ale niewielki, i kończy go rezygnacja z wydruku.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The ECHA report on thermal paper could not be opened; its 2019 market shares are cited from the UK HSE report that quotes it."
+  - "The German proposal was read on the Norwegian Environment Agency's page, not in ECHA's registry; the dossier date is not given there."
+  - "In 2021 BPS was still found in 19% of Swiss thermal paper despite the ban."

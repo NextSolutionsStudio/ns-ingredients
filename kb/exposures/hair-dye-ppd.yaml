@@ -1,0 +1,128 @@
+id: hair-dye-ppd
+category: personal_care
+name:
+  en: "Permanent hair dye and \"black henna\" (PPD allergy)"
+  pl: "Trwała farba do włosów i „czarna henna” (alergia na PPD)"
+summary:
+  en: >-
+    Permanent hair dyes and "black henna" tattoos often contain PPD (p-phenylenediamine), a well-known contact
+    allergen. About 1.5% of people in the general population test positive to it. The allergy is lasting and reactions
+    can be severe. A black henna tattoo in childhood can make hair dye a problem for life.
+  pl: >-
+    Trwałe farby do włosów i tatuaże z „czarnej henny” często zawierają PPD (p-fenylenodiaminę), dobrze znany alergen
+    kontaktowy. Dodatni wynik testu ma około 1,5% populacji. Alergia jest trwała, a reakcje bywają ciężkie. Tatuaż z
+    czarnej henny w dzieciństwie może sprawić, że farba do włosów będzie problemem przez całe życie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        PPD is a dye used in permanent hair colours that develop when mixed with an oxidiser. Real henna is a plant
+        dye that stains brown or reddish; "black henna" is often darkened with PPD hair dye, or is simply hair dye put
+        on the skin.
+      pl: >-
+        PPD to barwnik trwałych farb do włosów, które rozwijają kolor po zmieszaniu z utleniaczem. Prawdziwa henna to
+        barwnik roślinny, który barwi na brązowo lub czerwonawo; „czarna henna” często zawiera farbę z PPD albo jest
+        po prostu farbą do włosów nałożoną na skórę.
+    sources:
+      - { id: exp-body-water-reg-1223-2009, locator: "Annex III entry 8a" }
+      - { id: exp-body-water-fda-black-henna, locator: "Henna, or Mehndi, and \"Black Henna\"" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    note:
+      en: >-
+        PPD can cause a lasting contact allergy. In pooled patch tests of the general population, 1.5% reacted to it.
+        The allergy can appear after years of dyeing without trouble, and reactions can be severe.
+      pl: >-
+        PPD może wywołać trwałą alergię kontaktową. W zebranych testach płatkowych populacji ogólnej reagowało na nią
+        1,5% osób. Alergia może pojawić się po latach farbowania bez kłopotów, a reakcje bywają ciężkie.
+    sources:
+      - { id: exp-body-water-alinaghi-2019, locator: "abstract" }
+      - { id: exp-body-water-fda-hair-dyes, locator: "Hair dyes and allergic reactions" }
+      - { id: exp-body-water-reg-1223-2009, locator: "Annex III entry 8a, label warnings" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    population: [children]
+    note:
+      en: >-
+        Case reports describe children who became allergic after a black henna tattoo, where the PPD dose is unknown
+        and may be high. Some were left with pale patches of skin, and later contact with hair dye can set off a
+        strong reaction.
+      pl: >-
+        Opisy przypadków dotyczą dzieci, które uczuliły się po tatuażu z czarnej henny, gdzie dawka PPD jest nieznana
+        i może być wysoka. U części zostały jasne plamy na skórze, a późniejszy kontakt z farbą do włosów może wywołać
+        silną reakcję.
+    sources:
+      - { id: exp-body-water-panfili-2017, locator: "abstract" }
+  - topic: misconception
+    certainty: maybe
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Does dyeing your hair at home cause cancer? In 117,200 US nurses followed for 36 years, users of permanent dye
+        had no more cancer overall than non-users. Basal cell skin cancer was 5% more common, and a few breast and
+        ovarian types rose with heavier use.
+      pl: >-
+        Czy farbowanie włosów w domu wywołuje raka? Wśród 117 200 amerykańskich pielęgniarek obserwowanych przez 36
+        lat używające trwałej farby nie chorowały na raka częściej niż pozostałe. Rak podstawnokomórkowy skóry był
+        częstszy o 5%, a kilka typów raka piersi i rak jajnika częstsze przy większym zużyciu.
+    sources:
+      - { id: exp-body-water-zhang-2020, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        In oxidative hair dyes PPD may reach at most 2% on the hair after mixing. It is also allowed in eyelash dyes
+        at the same limit, for professional use only. No other cosmetic use is listed.
+      pl: >-
+        W oksydacyjnych farbach do włosów stężenie PPD na włosach po zmieszaniu może wynosić najwyżej 2%. Z tym samym
+        limitem dopuszczono ją w farbach do rzęs, tylko do użytku profesjonalnego. Innych zastosowań w kosmetykach nie
+        przewidziano.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        The label must warn of severe allergic reactions and of the added risk from black henna tattoos, say that the
+        product is not meant for under-16s, and tell people who have reacted to hair dye or black henna not to use it.
+      pl: >-
+        Etykieta musi ostrzegać przed ciężkimi reakcjami alergicznymi i większym ryzykiem po tatuażach z czarnej
+        henny, informować, że produkt nie jest przeznaczony dla osób poniżej 16 lat, i odradzać użycie osobom, które
+        reagowały na farbę lub czarną hennę.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: US
+    status: banned
+    scope:
+      en: "cosmetics applied to the skin, such as black henna"
+      pl: "kosmetyki nakładane na skórę, np. czarna henna"
+    detail:
+      en: >-
+        PPD is not permitted in cosmetics meant for the skin.
+      pl: >-
+        PPD jest niedozwolona w kosmetykach przeznaczonych na skórę.
+    source: exp-body-water-fda-black-henna
+priority:
+  severity: 2
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      A lasting allergy in a minority, about 1.5% of people. Only people who dye their hair or get such tattoos meet
+      PPD, and not every day. Skipping black henna is easy; giving up permanent dye is a bigger step.
+    pl: >-
+      Trwała alergia u mniejszości, około 1,5% osób. Z PPD stykają się tylko osoby, które farbują włosy lub robią
+      takie tatuaże, i nie codziennie. Rezygnacja z czarnej henny jest łatwa, z trwałej farby trudniejsza.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "No figure was found for how many adults in Poland dye their hair."
+  - "The start dates of the EU rules on PPD are left out: the consolidated annex shows the current wording only."

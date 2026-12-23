@@ -1,0 +1,118 @@
+id: lead-adulterated-spices
+category: food
+name:
+  en: Lead in adulterated spices (turmeric, cinnamon, chilli)
+  pl: Ołów w fałszowanych przyprawach (kurkuma, cynamon, chili)
+summary:
+  en: >-
+    Some processors have added lead chromate, a yellow pigment, to turmeric and other spices to brighten them. Lead can
+    permanently affect a child's developing brain, and no level without effect is known. The large incidents were in
+    South Asia and the US; in an EU survey one sample in 1,885 had a high level.
+  pl: >-
+    Niektórzy przetwórcy dodawali do kurkumy i innych przypraw chromian ołowiu, żółty pigment, żeby poprawić kolor. Ołów
+    może trwale wpływać na rozwijający się mózg dziecka, a poziomu bez skutków nie znamy. Największe zdarzenia dotyczyły
+    Azji Południowej i USA; w badaniu unijnym wysoką zawartość miała jedna próbka na 1885.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Lead chromate gives turmeric a stronger yellow and adds weight. In a survey of 23 cities in India, Pakistan, Sri
+        Lanka and Nepal, 14% of 356 turmeric samples held detectable lead, some above 1,000 mg/kg. In Bangladesh the
+        share of such market samples fell from 47% in 2019 to 0% in 2021 after enforcement.
+      pl: >-
+        Chromian ołowiu wzmacnia żółty kolor kurkumy i zwiększa jej masę. W badaniu w 23 miastach Indii, Pakistanu, Sri
+        Lanki i Nepalu ołów wykryto w 14% z 356 próbek kurkumy, w niektórych ponad 1000 mg/kg. W Bangladeszu udział
+        takich próbek na targu spadł z 47% w 2019 r. do 0% w 2021 r. po wprowadzeniu kontroli.
+    sources:
+      - { id: exp-food-forsyth-2024, locator: "Abstract" }
+      - { id: exp-food-forsyth-2023, locator: "Abstract" }
+      - { id: exp-food-fda-applesauce, locator: "FAQ on how lead got into the cinnamon" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [children, pregnancy]
+    note:
+      en: >-
+        WHO: lead can permanently affect a child's brain, lowering IQ and changing behaviour, and no safe blood level is
+        known; even 3.5 µg/dl may matter. Small children absorb 4–5 times more of a swallowed dose than adults. In
+        adults it raises the risk of high blood pressure, heart and kidney disease.
+      pl: >-
+        WHO: ołów może trwale wpływać na mózg dziecka, obniżać iloraz inteligencji i zmieniać zachowanie, a bezpiecznego
+        stężenia we krwi nie znamy; znaczenie może mieć już 3,5 µg/dl. Małe dzieci wchłaniają 4–5 razy więcej połkniętej
+        dawki niż dorośli. U dorosłych rośnie ryzyko nadciśnienia, chorób serca i nerek.
+    sources: [{ id: exp-food-who-lead, locator: "Health effects of lead; Exposure" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [children]
+    note:
+      en: >-
+        US, 2023: cinnamon for children's fruit pouches held up to 5,110 mg/kg of lead, about 2,500 times the EU limit
+        for bark spices. Health services reported 566 cases of raised blood lead, 55% in children under 2, with a median
+        peak of 7.2 µg/dl.
+      pl: >-
+        USA, 2023: cynamon użyty w musach owocowych dla dzieci zawierał do 5110 mg/kg ołowiu, około 2500 razy więcej niż
+        unijny limit dla przypraw z kory. Zgłoszono 566 przypadków podwyższonego ołowiu we krwi, 55% u dzieci poniżej 2
+        lat; mediana najwyższych wyników wyniosła 7,2 µg/dl.
+    sources:
+      - { id: exp-food-fda-applesauce, locator: "updates on cinnamon test results" }
+      - { id: exp-food-troeschel-2025, locator: "Abstract" }
+      - { id: exp-food-reg-2023-915, locator: "Annex I, point 3.1.12.3" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Finding fraud is not the same as finding lead. In the first EU-wide authenticity check 11% of turmeric samples
+        were suspicious, but most suspicious herbs and spices held undeclared plant material, and one of 1,885 samples
+        had a high level of lead chromate. Lead itself was not surveyed. In New York spices bought abroad had more
+        lead than those bought in the US.
+      pl: >-
+        Wykryte oszustwo to jeszcze nie ołów. W pierwszej unijnej kontroli autentyczności podejrzanych było 11% próbek
+        kurkumy, ale większość podejrzanych ziół i przypraw zawierała niezadeklarowany materiał roślinny, a wysoki
+        poziom chromianu ołowiu miała jedna z 1885 próbek. Samego ołowiu nie badano. W Nowym Jorku przyprawy kupione
+        za granicą miały więcej ołowiu niż kupione w USA.
+    sources:
+      - { id: exp-food-ec-spices-2021, locator: "main results" }
+      - { id: exp-food-hore-2019, locator: "Abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Maximum lead levels in dried spices, mg/kg: bark (cinnamon) 2.0, roots and rhizomes (turmeric, ginger) 1.50,
+        buds and flower pistils 1.0, seeds 0.90, fruits (pepper, chilli) 0.60.
+      pl: >-
+        Najwyższe dopuszczalne poziomy ołowiu w suszonych przyprawach, mg/kg: z kory (cynamon) 2,0, z korzeni i kłączy
+        (kurkuma, imbir) 1,50, z pąków i słupków kwiatowych 1,0, z nasion 0,90, z owoców (pieprz, chili) 0,60.
+    source: exp-food-reg-2023-915
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: "The FDA keeps a public list of ground cinnamon products with raised lead, about 2 mg/kg and more, and tells consumers to throw them away."
+      pl: "FDA prowadzi publiczną listę produktów z mielonym cynamonem o podwyższonej zawartości ołowiu, od około 2 mg/kg, i zaleca je wyrzucić."
+    since: "2024-03-06"
+    source: exp-food-fda-cinnamon
+priority:
+  severity: 4
+  exposure: 1
+  ease: 4
+  basis:
+    en: >-
+      Lead can permanently affect a child's brain, and the known cases involved very high levels. In EU shops such spice
+      is rare; leaving out spices bought abroad removes most of the remaining risk.
+    pl: >-
+      Ołów może trwale wpłynąć na mózg dziecka, a znane przypadki dotyczyły bardzo dużych ilości. W sklepach w UE takie
+      przyprawy to rzadkość; rezygnacja z przypraw kupowanych za granicą usuwa większość pozostałego ryzyka.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The full JRC report on herbs and spices did not open (service unavailable); figures come from the Commission's page on the same survey."
+  - "Whether whole spices contain less lead than ground ones was not checked."

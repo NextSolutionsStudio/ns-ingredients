@@ -1,0 +1,143 @@
+id: titanium-dioxide-e171
+category: food_colours
+name:
+  en: Titanium dioxide (E171), the white pigment
+  pl: Dwutlenek tytanu (E171), biały pigment
+summary:
+  en: >-
+    A white pigment that left EU food in 2022, because EFSA could not rule out that its particles damage DNA. Illness in
+    people has not been shown. It is still a colour in tens of thousands of medicines and is allowed in cosmetics,
+    toothpaste included. The UK and the US still allow it in food.
+  pl: >-
+    Biały pigment, który zniknął z unijnej żywności w 2022 r., bo EFSA nie mogła wykluczyć, że jego cząstki uszkadzają
+    DNA. Nie wykazano, by wywoływał choroby u ludzi. Nadal barwi dziesiątki tysięcy leków i jest dozwolony
+    w kosmetykach, także w pastach do zębów. Wielka Brytania i USA wciąż dopuszczają go w żywności.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        It makes products white and opaque. In E171 fewer than half of the particles are smaller than 100 nanometres.
+        The EU uses it in about 91,000 human medicines. In cosmetics it appears in the ingredient list as CI 77891.
+      pl: >-
+        Nadaje produktom biel i krycie. W E171 mniej niż połowa cząstek ma poniżej 100 nanometrów. W UE zawiera go około
+        91 000 leków dla ludzi. W składzie kosmetyków występuje jako CI 77891.
+    sources:
+      - { id: efsa-tio2-2021, locator: "abstract" }
+      - { id: exp-colours-ec-tio2-medicines-2025, locator: "section 1" }
+      - { id: exp-colours-reg-1223-2009, locator: "Annex IV, entry 143" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        In cell and animal tests the particles could break DNA strands and damage chromosomes, and EFSA could not tell
+        whether a level without this effect exists. It found no effect on reproduction up to 1,000 mg/kg a day. No
+        suitable study has tested whether the nanoparticles cause cancer.
+      pl: >-
+        W badaniach na komórkach i zwierzętach cząstki mogły powodować pęknięcia nici DNA i uszkodzenia chromosomów,
+        a EFSA nie była w stanie stwierdzić, czy istnieje poziom bez tego efektu. Nie stwierdziła wpływu na rozrodczość
+        do 1000 mg/kg dziennie. Brakuje właściwego badania, które sprawdziłoby, czy nanocząstki wywołują raka.
+    sources: [{ id: efsa-tio2-2021, locator: "abstract" }]
+  - topic: effect
+    certainty: unknown
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Toothpaste and other products used in the mouth: in 2024 the EU's cosmetics committee found the data too weak to
+        exclude DNA damage for almost all grades, and asked for more. It also noted that far less is swallowed this way
+        than was eaten with food.
+      pl: >-
+        Pasty do zębów i inne produkty do jamy ustnej: w 2024 r. unijny komitet ds. bezpieczeństwa kosmetyków uznał, że
+        dane nie pozwalają wykluczyć uszkodzeń DNA dla prawie wszystkich odmian pigmentu, i poprosił o kolejne badania.
+        Zaznaczył też, że połyka się go w ten sposób znacznie mniej niż dawniej z żywnością.
+    sources: [{ id: exp-colours-sccs-tio2-2024, locator: "conclusions 1, 3 and 5" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Little is absorbed from the gut, but the particles may build up in the body. For medicines, the European
+        Medicines Agency judged the cancer risk negligible, because the amounts are small and the grade is pure. It
+        based this on limited data supplied by industry.
+      pl: >-
+        Z przewodu pokarmowego wchłania się niewiele, ale cząstki mogą gromadzić się w organizmie. W przypadku leków
+        Europejska Agencja Leków uznała ryzyko raka za znikome, bo ilości są małe, a pigment ma czystość farmaceutyczną.
+        Oparła się na ograniczonych danych dostarczonych przez przemysł.
+    sources:
+      - { id: efsa-tio2-2021, locator: "abstract" }
+      - { id: exp-colours-ec-tio2-medicines-2025, locator: "section 2, EMA assessment of March 2025" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU does not class it as a carcinogen. An earlier label, "suspected" and only for inhaled powder, was
+        annulled by the EU courts for good in August 2025. On food, bodies disagree: UK advisers think a risk at current
+        intakes is unlikely.
+      pl: >-
+        UE nie klasyfikuje go jako substancji rakotwórczej. Wcześniejszą klasyfikację („podejrzewany”, i to tylko dla
+        wdychanego proszku) sądy UE ostatecznie unieważniły w sierpniu 2025 r. W sprawie żywności instytucje się różnią:
+        brytyjscy doradcy uważają ryzyko przy obecnym spożyciu za mało prawdopodobne.
+    sources:
+      - { id: exp-colours-cjeu-tio2-2025 }
+      - { id: exp-colours-fsa-science-2025, locator: "Titanium dioxide (TiO2)" }
+rules:
+  - jurisdiction: EU
+    status: authorised
+    scope: { en: in medicines, pl: w lekach }
+    detail:
+      en: >-
+        Kept as a colour for medicines. After a review in August 2025 the Commission concluded that this use should
+        continue: a replacement looked feasible for fewer than 5% of medicines.
+      pl: >-
+        Pozostaje dozwolonym barwnikiem w lekach. Po przeglądzie w sierpniu 2025 r. Komisja uznała, że należy to
+        utrzymać: zamiana wydaje się możliwa w mniej niż 5% leków.
+    source: exp-colours-ec-tio2-medicines-2025
+  - jurisdiction: EU
+    status: restricted
+    scope: { en: in cosmetics and toothpaste, pl: w kosmetykach i pastach do zębów }
+    detail:
+      en: >-
+        Allowed as the white colour CI 77891, with no limit specific to toothpaste. Fine powder and nano forms are
+        capped, or barred where they could be breathed in.
+      pl: >-
+        Dozwolony jako biały barwnik CI 77891, bez osobnego limitu dla past do zębów. Drobny proszek i formy nano mają
+        limity albo zakaz tam, gdzie mogłyby być wdychane.
+    source: exp-colours-reg-1223-2009
+  - jurisdiction: UK
+    status: authorised
+    detail:
+      en: >-
+        On the list of approved food colours, except in Northern Ireland, where food makers have not been allowed to
+        use it since 7 August 2022.
+      pl: >-
+        Na liście dozwolonych barwników spożywczych, z wyjątkiem Irlandii Północnej, gdzie producenci żywności nie
+        mogą go używać od 7 sierpnia 2022 r.
+    source: exp-colours-uk-approved-additives
+ingredients: [titanium-dioxide]
+priority:
+  severity: 3
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      EFSA could not rule out DNA damage, but the evidence comes from cells and animals. Food made in the EU no longer
+      contains it; medicines, toothpaste and some imports still do, in smaller amounts.
+    pl: >-
+      EFSA nie mogła wykluczyć uszkodzeń DNA, ale dowody pochodzą z badań na komórkach i zwierzętach. Unijna żywność już
+      go nie zawiera; nadal jest w lekach, pastach do zębów i części importu, w mniejszych ilościach.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The UK is expected to drop E171 when it aligns with EU food rules in March 2028. Only a trade-press report was opened (FoodNavigator, 11 December 2026), so no rule row is given."
+  - "No EU limit for titanium dioxide in toothpaste after the 2024 committee advice was found in the consolidated Regulation 1223/2009 of 18 May 2026."
+  - "The UK committee's own 2024 statement did not open; its conclusion is taken from the Food Standards Agency's 2025 science update."

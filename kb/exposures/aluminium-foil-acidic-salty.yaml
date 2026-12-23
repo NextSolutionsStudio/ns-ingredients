@@ -1,0 +1,114 @@
+id: aluminium-foil-acidic-salty
+category: kitchen
+name:
+  en: Bare aluminium foil and trays with acidic or salty food
+  pl: Folia i tacki aluminiowe bez powłoki a kwaśne lub słone jedzenie
+summary:
+  en: >-
+    Acid and salt dissolve aluminium, more so when food is kept warm in it. Food alone already uses up about half of the
+    tolerable weekly intake of an average adult, so bare foil and trays can push it over. The limit rests
+    on animal studies; what a higher intake does to people is uncertain.
+  pl: >-
+    Kwas i sól rozpuszczają aluminium, zwłaszcza gdy jedzenie jest w nim trzymane na ciepło. Sama żywność wykorzystuje
+    u przeciętnego dorosłego około połowy tolerowanego tygodniowego pobrania, więc z folią i tackami bez powłoki można je
+    przekroczyć. Limit opiera się na badaniach na zwierzętach, a skutki wyższego spożycia u ludzi są niepewne.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        BfR filled uncoated aluminium trays with sauerkraut juice, apple sauce and sieved tomatoes, chilled and reheated them, and
+        kept them warm for two hours. Large amounts of aluminium passed into the food, in part well above the Council of Europe
+        guide value of 5 mg/kg. The test was small.
+      pl: >-
+        BfR napełnił tacki aluminiowe bez powłoki sokiem z kiszonej kapusty, musem jabłkowym i przecierem pomidorowym, schłodził je,
+        podgrzał i trzymał w cieple przez dwie godziny. Do jedzenia przeszły duże ilości aluminium, częściowo znacznie powyżej
+        wartości 5 mg/kg przyjętej przez Radę Europy. Próba była niewielka.
+    sources: [{ id: exp-kitchen-bfr-trays-2017, locator: "page 1" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, children, pregnancy]
+    note:
+      en: >-
+        In animals, high intakes affected the developing nervous system, the testes and embryos. Aluminium stays in the body for a
+        long time and crosses the placenta. BfR says the long-term consequences for people are still uncertain, and that most
+        people need not expect any effect if they cut the avoidable sources.
+      pl: >-
+        U zwierząt duże ilości zaburzały rozwój układu nerwowego oraz działały na jądra i zarodki. Aluminium pozostaje w organizmie
+        długo i przenika przez łożysko. Według BfR długofalowe skutki u ludzi są nadal niepewne, a większość osób nie musi się ich
+        spodziewać, jeśli ograniczy źródła, których można uniknąć.
+    sources:
+      - { id: exp-kitchen-efsa-aluminium-2008 }
+      - { id: exp-kitchen-bfr-aluminium-2019 }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA tolerates 1 mg of aluminium per kg of body weight a week. German adults get about half of that from food on average;
+        across Europe adults ranged from 0.2 to 1.5 mg and children up to 2.3 mg. With foil, trays and cosmetics added, any age
+        group can go over.
+      pl: >-
+        EFSA dopuszcza 1 mg aluminium na kg masy ciała tygodniowo. Dorośli w Niemczech przyjmują z żywnością średnio około połowy
+        tej ilości; w Europie u dorosłych było to od 0,2 do 1,5 mg, a u dzieci do 2,3 mg. Po doliczeniu folii, tacek i kosmetyków
+        limit może zostać przekroczony w każdej grupie wiekowej.
+    sources:
+      - { id: exp-kitchen-efsa-aluminium-2008 }
+      - { id: exp-kitchen-tietz-2019, locator: "abstract" }
+      - { id: exp-kitchen-bfr-aluminium-2019 }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Aluminium in food is often blamed for Alzheimer's disease. EFSA looked at the data in 2008 and did not consider aluminium
+        from food a risk for it.
+      pl: >-
+        Aluminium z żywności często obwinia się o chorobę Alzheimera. EFSA przeanalizowała dane w 2008 r. i nie uznała aluminium
+        z żywności za czynnik ryzyka tej choroby.
+    sources: [{ id: exp-kitchen-efsa-aluminium-2008 }]
+rules:
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        The National Centre for Nutrition Education advises against preparing or storing acidic food in aluminium dishes, and
+        against aluminium trays for meat marinated in vinegar or lemon juice.
+      pl: >-
+        Narodowe Centrum Edukacji Żywieniowej odradza przygotowywanie i przechowywanie kwaśnej żywności w naczyniach aluminiowych
+        oraz używanie tacek aluminiowych do mięsa marynowanego w occie lub soku z cytryny.
+    source: exp-kitchen-ncez-grill
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR advises against preparing or storing food, above all acidic or salty food, in uncoated aluminium
+        dishes or foil.
+      pl: >-
+        BfR odradza przygotowywanie i przechowywanie żywności, zwłaszcza kwaśnej lub słonej, w aluminiowych naczyniach
+        bez powłoki i w folii.
+    since: "2019-11"
+    source: exp-kitchen-bfr-aluminium-2019
+priority:
+  severity: 2
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      Intake can pass the tolerable level, but the effects come from animal studies and are uncertain in people. A steel or
+      coated tray replaces bare aluminium easily.
+    pl: >-
+      Pobranie może przekroczyć tolerowany poziom, ale skutki znane są z badań na zwierzętach, a u ludzi pozostają niepewne.
+      Gołe aluminium łatwo zastąpić stalą lub tacką z powłoką.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Council of Europe value of 5 mg/kg is a guide value for metals in food contact, quoted from BfR's 2017 opinion; whether it has changed since was not checked."
+  - "The animal findings on testes and embryos are from EFSA's 2008 news item; the full opinion was not opened."

@@ -1,0 +1,138 @@
+id: dioxins-pcbs-baltic-fish
+category: food
+name:
+  en: Dioxins and PCBs in fatty Baltic fish
+  pl: Dioksyny i PCB w tłustych rybach bałtyckich
+summary:
+  en: >-
+    Long-lived industrial pollutants that collect in fat. Wild herring, salmon and trout from the Baltic hold more than
+    most food. The main concern is exposure before birth and in childhood, which may lower sperm quality in adult men.
+    In 2026 EFSA cut the tolerable intake to 0.6 pg per kg a week.
+  pl: >-
+    Trwałe zanieczyszczenia przemysłowe, które gromadzą się w tłuszczu. Dzikie śledzie, łososie i trocie z Bałtyku mają
+    ich więcej niż większość żywności. Główna obawa dotyczy narażenia przed urodzeniem i w dzieciństwie, które może
+    pogarszać jakość nasienia w dorosłości. W 2026 r. EFSA obniżyła tolerowane pobranie do 0,6 pg na kg tygodniowo.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Dioxins arise unintentionally when waste burns and when chlorine compounds are made. PCBs were made for
+        transformers, sealants and paint until most countries banned them by the 1980s. Both break down very slowly and
+        climb the food chain, so fatty fish from polluted waters hold the most.
+      pl: >-
+        Dioksyny powstają niezamierzenie przy spalaniu odpadów i produkcji związków chloru. PCB wytwarzano do
+        transformatorów, uszczelniaczy i farb, aż do zakazów, które większość krajów wprowadziła do lat 80. Rozkładają
+        się bardzo wolno i kumulują w łańcuchu pokarmowym, dlatego najwięcej mają ich tłuste ryby z zanieczyszczonych
+        wód.
+    sources:
+      - { id: exp-food-slv-dioxins, locator: "background on sources and exposure via food" }
+      - { id: exp-food-efsa-dioxins-topic, locator: "introduction" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [pregnancy, children, infants]
+    note:
+      en: >-
+        High exposure in the womb and early childhood is linked with lower sperm quality in grown men. EFSA rests its
+        limit on this effect, with support from human and animal data. Studies also suggest changes in thyroid hormones
+        and tooth enamel. For most adults, women of childbearing age aside, EFSA expects no effects at current intake.
+      pl: >-
+        Duże narażenie w życiu płodowym i wczesnym dzieciństwie wiąże się z gorszą jakością nasienia u dorosłych
+        mężczyzn. Na tym skutku EFSA opiera swoją wartość, a potwierdzają go dane u ludzi i zwierząt. Badania sugerują
+        też wpływ na hormony tarczycy i szkliwo zębów. U większości dorosłych, poza kobietami w wieku rozrodczym, EFSA
+        nie spodziewa się skutków przy obecnym spożyciu.
+    sources:
+      - { id: exp-food-efsa-dioxins-2026, locator: "paragraphs 4–6" }
+      - { id: exp-food-slv-dioxins, locator: "health effects; intake calculations" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, children]
+    note:
+      en: >-
+        In June 2026 EFSA set the tolerable weekly intake at 0.6 pg TEQ per kg of body weight, a third of the 2018
+        value. Average intake in Europe is above it at every age, most of all in toddlers. Swedish averages: about 1.7
+        in adults and 5 in young children.
+      pl: >-
+        W czerwcu 2026 r. EFSA ustaliła tolerowane tygodniowe pobranie na 0,6 pg TEQ na kg masy ciała, trzy razy mniej
+        niż w 2018 r. Spożycie w Europie przekracza tę wartość w każdym wieku, najbardziej u małych dzieci. Średnie w
+        Szwecji: około 1,7 u dorosłych i 5 u małych dzieci.
+    sources:
+      - { id: exp-food-efsa-dioxins-2026, locator: "paragraphs 3 and 5" }
+      - { id: exp-food-slv-dioxins, locator: "intake calculations by age group" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        This is not about all salmon and herring. According to the Swedish agency most salmon in its supermarkets is
+        farmed or from the Atlantic or Pacific and holds lower levels, and most herring in jars does not come from the
+        Baltic either. Meat and dairy fat add to intake too.
+      pl: >-
+        Nie chodzi o każdego łososia i śledzia. Według szwedzkiego urzędu większość łososia w tamtejszych sklepach
+        pochodzi z hodowli albo z Atlantyku lub Pacyfiku i ma ich mniej, a większość śledzi w słoikach też nie jest z
+        Bałtyku. Do spożycia dokładają się również tłuste mięso i nabiał.
+    sources: [{ id: exp-food-slv-dioxins, locator: "advice on fatty fish; dietary sources" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Most fish: at most 3.5 pg/g of dioxins and 6.5 pg/g of dioxins with dioxin-like PCBs. Sweden, Finland and Latvia
+        may sell wild Baltic salmon above that on their own markets, Sweden and Finland also herring over 17 cm. Poland
+        has no such exception.
+      pl: >-
+        Większość ryb: najwyżej 3,5 pg/g dioksyn oraz 6,5 pg/g dioksyn z dioksynopodobnymi PCB. Szwecja, Finlandia i
+        Łotwa mogą na swoim rynku sprzedawać dzikiego łososia bałtyckiego powyżej limitu, a Szwecja i Finlandia także
+        śledzie dłuższe niż 17 cm. Polska nie ma takiego wyjątku.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: The state patient portal advises pregnant and breastfeeding women and small children not to eat Baltic salmon or Baltic herring.
+      pl: Państwowy portal pacjenta zaleca, by kobiety w ciąży, karmiące i małe dzieci nie jadły łososia ani śledzia bałtyckiego.
+    source: exp-food-pacjent-fish
+  - jurisdiction: UK
+    status: advice
+    detail:
+      en: >-
+        Because of pollutants, the NHS advises girls and women who may still have children to eat at most 2 portions
+        of oily fish a week (140 g each).
+      pl: >-
+        Ze względu na zanieczyszczenia NHS zaleca dziewczętom i kobietom, które mogą jeszcze mieć dzieci, najwyżej 2
+        porcje tłustych ryb tygodniowo (po 140 g).
+    source: exp-food-nhs-fish
+  - jurisdiction: SE
+    status: advice
+    detail:
+      en: >-
+        For wild Baltic herring, salmon and trout the Swedish Food Agency advises no more than 2–3 times a year for
+        children, adolescents and women of childbearing age, and no more than once a week for others.
+      pl: >-
+        W przypadku dzikiego śledzia, łososia i troci z Bałtyku szwedzki urząd ds. żywności zaleca dzieciom, młodzieży
+        i kobietom w wieku rozrodczym najwyżej 2–3 razy w roku, a pozostałym najwyżej raz w tygodniu.
+    source: exp-food-slv-dioxins
+priority:
+  severity: 3
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The effect concerns children and the next generation and rests partly on observational data. Fatty Baltic fish is
+      one source among several; farmed or ocean fish replaces it easily.
+    pl: >-
+      Skutek dotyczy dzieci i następnego pokolenia i opiera się częściowo na badaniach obserwacyjnych. Tłuste ryby
+      bałtyckie to jedno z kilku źródeł; łatwo je zastąpić rybami hodowlanymi lub oceanicznymi.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA's 2026 opinion (DOI 10.2903/j.efsa.2026.10103) was read through EFSA's news item and the Swedish Food Agency's summary."
+  - "The EU maximum levels still use the older (2005) equivalency factors; the Commission is reviewing them."
+  - "Polish marine institutes have stated that Baltic fish they tested meet the limits; this was seen only as reported by a medical portal in 2023 and is not cited."

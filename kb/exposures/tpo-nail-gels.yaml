@@ -1,0 +1,110 @@
+id: tpo-nail-gels
+category: personal_care
+name:
+  en: "Gel nails: acrylate allergy and the TPO ban"
+  pl: "Paznokcie żelowe: alergia na akrylany i zakaz TPO"
+summary:
+  en: >-
+    Gel polish hardens under a lamp from reactive acrylates, helped by a light-sensitive starter such as TPO. The
+    effect seen in people is a contact allergy to acrylates. TPO has been banned in EU cosmetics since September 2025
+    after it was classed as able to affect reproduction; that does not mean past manicures caused problems.
+  pl: >-
+    Lakier żelowy twardnieje pod lampą z reaktywnych akrylanów, z pomocą światłoczułego inicjatora, np. TPO. Skutkiem
+    obserwowanym u ludzi jest alergia kontaktowa na akrylany. TPO jest zakazany w kosmetykach w UE od września 2025
+    r., bo uznano, że może działać na rozrodczość; nie znaczy to, że wcześniejszy manicure komuś zaszkodził.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        TPO is a light-sensitive substance that helps gel polish set under a UV or LED lamp; until the ban it was
+        allowed in nail products for professionals at up to 5%. Artificial nails are built from acrylates and
+        methacrylates, and traces of the reactive form remain after setting.
+      pl: >-
+        TPO to światłoczuła substancja, która pomaga utwardzić lakier żelowy pod lampą UV lub LED; do czasu zakazu
+        była dozwolona w produktach profesjonalnych do 5%. Sztuczne paznokcie powstają z akrylanów i metakrylanów, a
+        po utwardzeniu zostają śladowe ilości ich reaktywnej formy.
+    sources:
+      - { id: exp-body-water-hpra-tpo, locator: "TPO paragraph" }
+      - { id: exp-body-water-reg-2025-877, locator: "recital 6" }
+      - { id: exp-body-water-fda-nails, locator: "Methacrylate Monomers in Artificial Nails" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        Uncured acrylates can cause a contact allergy. In one clinic, 18% of 955 patients tested for it reacted, and
+        nail products were the main source (47%). In another, 39% of 396 did. These were people referred with skin
+        problems, so the share among all gel users is probably lower and is not known.
+      pl: >-
+        Nieutwardzone akrylany mogą wywołać alergię kontaktową. W jednej klinice zareagowało 18% z 955 zbadanych
+        pacjentów, a głównym źródłem były produkty do paznokci (47%). W innej było to 39% z 396. To osoby skierowane z
+        problemami skórnymi, więc odsetek wśród wszystkich użytkowniczek i użytkowników żeli jest zapewne niższy i nie
+        jest znany.
+    sources:
+      - { id: exp-body-water-ipenburg-2026, locator: "abstract" }
+      - { id: exp-body-water-dascalu-2024, locator: "abstract" }
+      - { id: exp-body-water-gardeen-2020, locator: "abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU classed TPO in 2024 as a category 1B substance for effects on reproduction. In 2014 the EU's scientific
+        committee had raised no concern about up to 5% in nail products, though it called TPO a moderate skin
+        sensitiser. The Commission says earlier opinions no longer apply after the new class.
+      pl: >-
+        W 2024 r. UE zaliczyła TPO do kategorii 1B substancji działających na rozrodczość. W 2014 r. komitet naukowy
+        UE nie miał zastrzeżeń do stężenia do 5% w produktach do paznokci, choć uznał TPO za umiarkowany alergen
+        skórny. Według Komisji po nowej klasyfikacji wcześniejsze opinie nie mają już zastosowania.
+    sources:
+      - { id: exp-body-water-ec-tpo-qa, locator: "questions 1 and 6" }
+      - { id: exp-body-water-sccs-tpo-2014, locator: "Conclusion of the opinion" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The ban is not a finding that gel manicures injured anyone. EU law bars substances in this class automatically
+        unless a company requests and wins an exemption, and none was requested for TPO.
+      pl: >-
+        Zakaz nie oznacza, że stwierdzono szkody po manicure żelowym. Prawo UE wyklucza substancje z tej klasy
+        automatycznie, chyba że firma wystąpi o wyjątek i go uzyska, a dla TPO nikt o to nie wystąpił.
+    sources:
+      - { id: exp-body-water-ec-tpo-qa, locator: "question 1" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "TPO (trimethylbenzoyl diphenylphosphine oxide)"
+      pl: "TPO (trimethylbenzoyl diphenylphosphine oxide)"
+    detail:
+      en: >-
+        Not allowed in any cosmetic, with no period for selling off stock. Salons may not use old stock on clients.
+      pl: >-
+        Niedozwolony w żadnym kosmetyku, bez okresu na wyprzedaż. Salony nie mogą używać starych zapasów u klientów.
+    since: "2025-09-01"
+    source: exp-body-water-ec-tpo-qa
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The proven effect is a contact allergy in a minority of users. TPO itself is no longer allowed in the EU. Only
+      people who have gel nails are exposed, and leaving them out removes it.
+    pl: >-
+      Potwierdzonym skutkiem jest alergia kontaktowa u mniejszości użytkowników. Sam TPO nie jest już w UE dozwolony.
+      Narażone są tylko osoby z paznokciami żelowymi, a rezygnacja z nich usuwa narażenie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The entry covers acrylate allergy as well as TPO, because that is the effect documented in people."
+  - "The animal studies behind the classification of TPO were not opened."
+  - "The date of a UK ban was not checked."

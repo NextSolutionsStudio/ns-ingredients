@@ -1,0 +1,124 @@
+id: metallic-colours-e173-e174-e175
+category: food_colours
+name:
+  en: Metallic colours - aluminium (E173), silver (E174) and gold (E175)
+  pl: Barwniki metaliczne - glin (E173), srebro (E174) i złoto (E175)
+summary:
+  en: >-
+    Metal powder or leaf that gives sweets, cakes and liqueurs a silver or gold finish. No harm has been shown, but
+    little has been studied: in 2025 EFSA could not reach a conclusion on silver. The EU allows them only as decoration
+    and in liqueurs, so amounts are small.
+  pl: >-
+    Metalowy proszek lub płatki, które nadają słodyczom, ciastom i likierom srebrny lub złoty połysk. Nie wykazano
+    szkody, ale zbadano niewiele: w 2025 r. EFSA nie była w stanie ocenić srebra. UE dopuszcza je tylko do dekoracji
+    i w likierach, więc ilości są małe.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        E173 is finely ground aluminium; E174 and E175 are silver and gold. They colour only the surface of sweets and
+        chocolates, or go into liqueurs.
+      pl: >-
+        E173 to drobno zmielony glin, a E174 i E175 to srebro i złoto. Barwią tylko powierzchnię słodyczy i czekoladek
+        albo trafiają do likierów.
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 173, E 174 and E 175" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, 05.2, 05.4 and spirit drinks (consolidated text of 8 November 2026)" }
+  - topic: effect
+    certainty: unknown
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Silver: EFSA (2025) could not conclude on its safety. The data on particle size, DNA damage and repeated intake
+        were inadequate, and its nanoparticles need a separate assessment. That is a gap in knowledge, not evidence of
+        harm.
+      pl: >-
+        Srebro: EFSA (2025) nie była w stanie ocenić jego bezpieczeństwa. Dane o wielkości cząstek, uszkodzeniach DNA
+        i wielokrotnym spożyciu były niewystarczające, a nanocząstki wymagają osobnej oceny. To luka w wiedzy, a nie
+        dowód szkody.
+    sources: [{ id: exp-colours-efsa-silver-2025, locator: "abstract" }]
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Gold: EFSA (2016) had no safety studies on it as a food colour. It did not expect effects throughout the body,
+        because metallic gold hardly dissolves, but noted that some gold can be released where it touches tissue.
+      pl: >-
+        Złoto: EFSA (2016) nie miała badań bezpieczeństwa złota jako barwnika. Nie spodziewała się skutków w całym
+        organizmie, bo złoto metaliczne prawie się nie rozpuszcza, ale zaznaczyła, że w miejscu kontaktu z tkanką może
+        się go trochę uwalniać.
+    sources: [{ id: exp-colours-efsa-gold-2016, locator: "abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        There is no numerical limit: makers may use as much as the decoration needs. EFSA put the highest intake of gold
+        at 1.32 micrograms per kg of body weight a day, and at 0.33 in a more realistic estimate.
+      pl: >-
+        Nie ma limitu liczbowego: producent może użyć tyle, ile wymaga dekoracja. Najwyższe spożycie złota EFSA
+        oszacowała na 1,32 mikrograma na kg masy ciała dziennie, a w bardziej realistycznym wariancie na 0,33.
+    sources:
+      - { id: reg-1333-2008, locator: "Annex II, Part E, 05.2 and 05.4 (consolidated text of 8 November 2026)" }
+      - { id: exp-colours-efsa-gold-2016, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        "Edible gold" may not be gold. An EU list of suspected food fraud (December 2024) includes edible gold leaf
+        from China reported as 85% copper and 14.7% zinc. Such suspicions are not confirmed cases.
+      pl: >-
+        „Jadalne złoto” nie zawsze jest złotem. Unijna lista podejrzeń o oszustwa żywnościowe (grudzień 2024) obejmuje
+        jadalne płatki złota z Chin, zgłoszone jako 85% miedzi i 14,7% cynku. Takie podejrzenia to nie potwierdzone
+        przypadki.
+    sources: [{ id: exp-colours-acn-2024-12, locator: "Other food product / mixed" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Aluminium: only to coat sugar confectionery that decorates cakes and pastries, and not sold to consumers as
+        a colour. Silver and gold: only to coat confectionery, decorate chocolates and in liqueurs.
+      pl: >-
+        Glin: tylko do powlekania wyrobów cukierniczych, którymi dekoruje się ciasta i ciastka; jako barwnika nie wolno
+        go sprzedawać konsumentom. Srebro i złoto: tylko do powlekania słodyczy, dekoracji czekoladek i w likierach.
+    source: reg-1333-2008
+  - jurisdiction: EU
+    status: restricted
+    scope: { en: aluminium lakes of other colours, pl: laki glinowe innych barwników }
+    detail:
+      en: >-
+        Colours bound to aluminium may be used only if they are on a separate list, and only in foods with a set
+        aluminium limit.
+      pl: >-
+        Barwniki związane z glinem wolno stosować tylko wtedy, gdy są na osobnej liście, i tylko w żywności z określonym
+        limitem glinu.
+    since: "2014-08-01"
+    source: reg-1333-2008
+priority:
+  severity: 1
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      No harm has been shown, though EFSA lacked the data to assess silver. These colours are only on decorations and in
+      some liqueurs, so most people meet them rarely and can easily skip them.
+    pl: >-
+      Nie wykazano szkody, choć EFSA nie miała danych, by ocenić srebro. Barwniki te są tylko na dekoracjach
+      i w niektórych likierach, więc większość osób spotyka je rzadko i łatwo może z nich zrezygnować.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The claim that aluminium in food decorations causes Alzheimer's disease was not checked against a source, so it is not addressed."
+  - "There are no entries for E173, E174 or E175 in kb/ingredients, so their EU status is given here."

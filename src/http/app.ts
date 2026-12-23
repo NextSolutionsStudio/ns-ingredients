@@ -11,6 +11,7 @@ import { parseFields, pick, schemaPaths } from "./fields.ts";
 import type { ApiKey, KeyStore, Scope } from "../auth/keys.ts";
 import type { Db } from "../db/client.ts";
 import { analyze } from "../core/analyze.ts";
+import { type RankedExposure, rankingClaim } from "../core/exposures.ts";
 import type { KbIndex } from "../core/kb-index.ts";
 import type { IngredientT, Lang, TextT } from "../kb/schema.ts";
 import type { DailyQuota, LimitDecision, RateLimiter } from "./limits.ts";
@@ -69,7 +70,11 @@ export const PROBLEM_TYPES: Record<string, { title: string; status: number; desc
     status: 403,
     description: "The key does not have the scope this route requires.",
   },
-  "not-found": { title: "Not found", status: 404, description: "No such ingredient, source or route." },
+  "not-found": {
+    title: "Not found",
+    status: 404,
+    description: "No such ingredient, exposure, source or route.",
+  },
   "payload-too-large": {
     title: "Body too large",
     status: 413,
@@ -145,6 +150,113 @@ function fnv1a(s: string): string {
   return (h >>> 0).toString(36);
 }
 
+function sourceSummaries(
+  index: KbIndex,
+  cited: Set<string>,
+): Record<string, z.infer<typeof S.SourceSummary>> {
+  const sources: Record<string, z.infer<typeof S.SourceSummary>> = {};
+  for (const id of [...cited].sort()) {
+    const s = index.sources.get(id);
+    if (s) {
+      sources[id] = {
+        title: s.title,
+        url: s.url,
+        ...(s.year ? { year: s.year } : {}),
+        ...(s.publisher ? { publisher: s.publisher } : {}),
+      };
+    }
+  }
+  return sources;
+}
+
+const EXPOSURE_DISCLAIMER: Record<Lang, string> = {
+  en: "Informational only, not medical advice. The order is our editorial estimate for a typical adult in " +
+    "Poland, not a measure of your own risk.",
+  pl:
+    "Wyłącznie informacyjnie, nie jest to porada medyczna. Kolejność to nasza redakcyjna ocena dla typowej " +
+    "dorosłej osoby w Polsce, a nie miara Twojego własnego ryzyka.",
+  de:
+    "Nur zur Information, keine medizinische Beratung. Die Reihenfolge ist unsere redaktionelle Einschätzung " +
+    "für eine typische erwachsene Person in Polen, kein Maß für Ihr persönliches Risiko.",
+};
+
+const isUnreviewedAi = (x: { review_status: string; provenance: string }) =>
+  x.provenance === "ai-drafted" && x.review_status !== "reviewed";
+
+function exposureHead({ entry: x, rank }: RankedExposure, lang: Lang) {
+  const claim = rankingClaim(x);
+  return {
+    id: x.id,
+    category: x.category,
+    name: t(x.name, lang)!,
+    summary: t(x.summary, lang)!,
+    rank,
+    priority: {
+      severity: x.priority.severity,
+      exposure: x.priority.exposure,
+      grade: claim.grade,
+      ...(claim.population ? { population: claim.population } : {}),
+      kind: "estimate" as const,
+    },
+    review_status: x.review_status,
+    provenance: x.provenance,
+  };
+}
+
+export function presentExposure(
+  index: KbIndex,
+  ranked: RankedExposure,
+  lang: Lang,
+): z.infer<typeof S.Exposure> {
+  const x = ranked.entry;
+  const cited = new Set<string>();
+  const cite = (id: string) => {
+    cited.add(id);
+    return id;
+  };
+  const ingredients = (x.ingredients ?? []).flatMap((id) => {
+    const ing = index.ingredients.get(id);
+    return ing
+      ? [{
+        id,
+        name: index.displayName(ing, lang),
+        ...(ing.e_number ? { e_number: ing.e_number } : {}),
+        regulatory: (ing.regulatory ?? []).map((r) => ({
+          jurisdiction: r.jurisdiction,
+          status: r.status,
+          source: cite(r.source),
+        })),
+      }]
+      : [];
+  });
+  return {
+    ...exposureHead(ranked, lang),
+    claims: x.claims.map((c) => ({
+      topic: c.topic,
+      certainty: c.certainty,
+      kind: c.kind,
+      grade: c.grade,
+      ...(c.population ? { population: c.population } : {}),
+      note: t(c.note, lang)!,
+      sources: c.sources.map((s) => ({ ...s, id: cite(s.id) })),
+    })),
+    rules: (x.rules ?? []).map((r) => ({
+      jurisdiction: r.jurisdiction,
+      status: r.status,
+      detail: t(r.detail, lang)!,
+      ...(r.scope ? { scope: t(r.scope, lang)! } : {}),
+      ...(r.since ? { since: r.since } : {}),
+      source: cite(r.source),
+    })),
+    ingredients,
+    review_notes: x.review_notes ?? [],
+    sources: sourceSummaries(index, cited),
+    disclaimer: EXPOSURE_DISCLAIMER[lang],
+    ai_generated_content: isUnreviewedAi(x),
+    kb_version: index.version,
+  };
+}
+
 export function presentIngredient(
   index: KbIndex,
   ing: IngredientT,
@@ -188,18 +300,7 @@ export function presentIngredient(
   (ing.regulatory ?? []).forEach((r) => cited.add(r.source));
   (ing.reference_values ?? []).forEach((r) => cited.add(r.source));
   (ing.glycemic ?? []).forEach((g) => cited.add(g.source));
-  const sources: Record<string, z.infer<typeof S.SourceSummary>> = {};
-  for (const id of [...cited].sort()) {
-    const s = index.sources.get(id);
-    if (s) {
-      sources[id] = {
-        title: s.title,
-        url: s.url,
-        ...(s.year ? { year: s.year } : {}),
-        ...(s.publisher ? { publisher: s.publisher } : {}),
-      };
-    }
-  }
+  const sources = sourceSummaries(index, cited);
   return {
     id: ing.id,
     type: ing.type,
@@ -381,18 +482,30 @@ export function createApp(deps: AppDeps) {
       fnv1a(c.req.url + "|" + (c.req.header("accept-language") ?? ""))
     }"`;
     if (c.req.header("if-none-match") === tag) {
+      c.header("vary", "Accept-Language", { append: true });
       return c.body(null, 304, { etag: tag, "cache-control": "private, max-age=300" });
     }
     await next();
     if (c.res.status === 200) {
       c.header("etag", tag);
       c.header("cache-control", "private, max-age=300");
+      // Without it a cache answers a Polish request with the English body for as long as max-age lasts.
+      c.header("vary", "Accept-Language", { append: true });
       c.header("x-kb-version", deps.index().version);
     }
   };
 
   // "/v1/ingredients/*" would also match "/v1/ingredients" and run the limiter twice per search.
-  for (const p of ["/v1/ingredients", "/v1/ingredients/:id", "/v1/implications", "/v1/sources/:id"]) {
+  for (
+    const p of [
+      "/v1/ingredients",
+      "/v1/ingredients/:id",
+      "/v1/exposures",
+      "/v1/exposures/:id",
+      "/v1/implications",
+      "/v1/sources/:id",
+    ]
+  ) {
     app.use(p, requireScope("kb:read"), etag);
   }
   app.use("/v1/analyze", requireScope("analyze"));
@@ -447,6 +560,7 @@ export function createApp(deps: AppDeps) {
           implications: idx.implications.size,
           sources: idx.sources.size,
           classes: idx.classes.size,
+          exposures: idx.exposures.length,
         },
         licences: {
           code: "AGPL-3.0-only",
@@ -620,6 +734,68 @@ export function createApp(deps: AppDeps) {
       const s = deps.index().sources.get(c.req.valid("param").id);
       if (!s) return problem(c, 404, "not-found", "Unknown source");
       return c.json(s, 200);
+    },
+  );
+
+  // ---------------------------------------------------------------- everyday exposures
+  app.openapi(
+    createRoute({
+      method: "get",
+      path: "/v1/exposures",
+      tags: ["everyday exposures"],
+      summary: "Everyday exposures in order of priority: air, home, food, drinks, clothing, personal care",
+      description:
+        "Ranks things met in daily life, never products. Entries with no harm shown at real doses come last with " +
+        "`rank: null`. How the order is made: docs/METHODOLOGY.md, “Everyday exposures”.",
+      security,
+      request: { query: S.ExposuresQuery },
+      responses: {
+        200: {
+          description: "Exposures, ranked first",
+          content: { "application/json": { schema: S.ExposuresResponse } },
+        },
+        ...problemResponses(400, 401, 403, 429),
+      },
+    }),
+    (c) => {
+      const q = c.req.valid("query");
+      const lang = langOf(c, q.lang);
+      const idx = deps.index();
+      const hits = idx.exposures.filter((x) => !q.category || x.entry.category === q.category);
+      return c.json({
+        items: hits.map((x) => exposureHead(x, lang)),
+        total: hits.length,
+        disclaimer: EXPOSURE_DISCLAIMER[lang],
+        ai_generated_content: hits.some((x) => isUnreviewedAi(x.entry)),
+        kb_version: idx.version,
+      }, 200);
+    },
+  );
+
+  app.openapi(
+    createRoute({
+      method: "get",
+      path: "/v1/exposures/{id}",
+      tags: ["everyday exposures"],
+      summary: "One everyday exposure: cited claims, rules by jurisdiction, and why it ranks where it does",
+      security,
+      request: {
+        params: z.object({
+          id: z.string().max(80).openapi({ description: "Exposure id", example: "carbon-monoxide" }),
+        }),
+        query: z.object({ lang: S.LangParam }),
+      },
+      responses: {
+        200: { description: "Exposure", content: { "application/json": { schema: S.Exposure } } },
+        ...problemResponses(400, 401, 403, 404, 429),
+      },
+    }),
+    (c) => {
+      const { id } = c.req.valid("param");
+      const idx = deps.index();
+      const hit = idx.exposures.find((x) => x.entry.id === id);
+      if (!hit) return problem(c, 404, "not-found", "Unknown exposure", `No exposure "${id}".`);
+      return c.json(presentExposure(idx, hit, langOf(c, c.req.valid("query").lang)), 200);
     },
   );
 

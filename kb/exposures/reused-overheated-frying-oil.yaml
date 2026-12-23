@@ -1,0 +1,116 @@
+id: reused-overheated-frying-oil
+category: kitchen
+name:
+  en: Reused or overheated frying oil
+  pl: Wielokrotnie używany lub przegrzany olej do smażenia
+summary:
+  en: >-
+    Long or repeated heating breaks frying oil down into oxidised and polymerised compounds. Feeding studies in animals show
+    only slight effects, and human studies rarely measured the state of the oil, so its own role is unknown. In Poland food
+    businesses must discard frying fat above 25% polar compounds.
+  pl: >-
+    Długie lub wielokrotne podgrzewanie rozkłada olej do smażenia na związki utlenione i spolimeryzowane. W badaniach na
+    zwierzętach skutki były niewielkie, a badania u ludzi rzadko sprawdzały stan oleju, więc jego własny wpływ jest nieznany.
+    W Polsce firmy spożywcze nie mogą używać tłuszczu, w którym związków polarnych jest ponad 25%.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Water from the food, air and heat split and oxidise the oil, and the fragments join into polymers. Oils rich in
+        monounsaturated fat, such as olive oil, hold up better than those dominated by polyunsaturated fat. In stop-and-start
+        frying the oil can degrade much further than in continuous frying.
+      pl: >-
+        Woda z jedzenia, powietrze i wysoka temperatura rozkładają i utleniają olej, a powstałe cząstki łączą się w polimery.
+        Oleje bogate w tłuszcze jednonienasycone, jak oliwa, są trwalsze niż te z przewagą wielonienasyconych. Przy smażeniu
+        z przerwami olej może zużyć się znacznie bardziej niż przy smażeniu ciągłym.
+    sources:
+      - { id: exp-kitchen-dobarganes-2015 }
+      - { id: exp-food-bazina-2025 }
+  - topic: effect
+    certainty: unknown
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Animals fed realistic used frying oil showed mostly slight effects, for example on growth and liver size.
+        Studies in people rarely say how degraded the oil was; one that analysed household oils linked worse oil to
+        high blood pressure. A 2015 review saw no problem with moderate amounts from normal cooking, but asked for
+        better control of heavily used oil.
+      pl: >-
+        U zwierząt karmionych zużytym olejem do smażenia w realistycznych warunkach skutki były zwykle niewielkie, np.
+        dla wzrostu i masy wątroby. Badania u ludzi rzadko podają, jak bardzo olej był rozłożony; jedno, w którym
+        zbadano oleje domowe, powiązało gorszy olej z nadciśnieniem. Przegląd z 2015 r. nie widział problemu w
+        umiarkowanych ilościach z normalnego gotowania, ale zalecał lepszą kontrolę mocno zużytego oleju.
+    sources: [{ id: exp-kitchen-dobarganes-2015, locator: "Used frying fats and oils; Conclusions" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [general]
+    note:
+      en: >-
+        Fried food as a whole is another matter: in a meta-analysis, people who ate the most had 28% more major heart and vascular
+        events than those who ate the least. Deaths did not differ, and the results of the studies varied widely.
+      pl: >-
+        Co innego smażone jedzenie jako całość: w metaanalizie osoby jedzące go najwięcej miały o 28% więcej poważnych zdarzeń
+        sercowo-naczyniowych niż jedzące najmniej. Liczba zgonów się nie różniła, a wyniki poszczególnych badań były mocno
+        rozbieżne.
+    sources: [{ id: exp-kitchen-qin-2021, locator: "abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        The most common rule worldwide is to discard frying oil above 25% polar compounds. Samples from fast-food outlets have
+        reached about 60%.
+      pl: >-
+        Najczęstsza na świecie zasada każe wymienić olej, gdy związków polarnych jest ponad 25%. W próbkach z barów szybkiej
+        obsługi bywało ich około 60%.
+    sources: [{ id: exp-kitchen-dobarganes-2015 }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: restaurants and other caterers frying chips and potato products
+      pl: restauracje i inne lokale smażące frytki i wyroby ziemniaczane
+    detail:
+      en: >-
+        To limit acrylamide they must fry below 175 °C and skim crumbs off the oil often to keep its quality.
+      pl: >-
+        Aby ograniczyć akryloamid, muszą smażyć poniżej 175 °C i często zbierać okruchy z oleju, by utrzymać jego jakość.
+    since: "2018-04-11"
+    source: exp-food-reg-2017-2158
+  - jurisdiction: PL
+    status: restricted
+    scope:
+      en: fats used for frying by food businesses
+      pl: tłuszcze do smażenia używane przez firmy spożywcze
+    detail:
+      en: Polar compounds may not exceed 25%. Inspectors use quick tests and confirm doubtful samples in a laboratory.
+      pl: >-
+        Zawartość związków polarnych nie może przekraczać 25%. Kontrola używa szybkich testów, a wątpliwe próbki potwierdza badaniem
+        laboratoryjnym.
+    since: "2012-10-19"
+    source: exp-kitchen-dzu-2012-1096
+priority:
+  severity: 2
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      Animal studies show slight effects and the oil's role in people is unknown, while fried food from oil reused many times is
+      easy to come across. Fresh oil and a lower temperature help at home.
+    pl: >-
+      Badania na zwierzętach pokazują niewielkie skutki, a rola oleju u ludzi jest nieznana, za to na jedzenie z wielokrotnie
+      używanego oleju łatwo trafić. W domu pomaga świeży olej i niższa temperatura.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The Polish 25% limit applies to food businesses, not to home cooking. The Sejm database listed the regulation as in force on the access date."
+  - "No source was found for the amounts of acrolein and other aldehydes from frying at home."

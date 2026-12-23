@@ -1,0 +1,173 @@
+id: southampton-six-synthetic-colours
+category: food_colours
+name:
+  en: 'The "Southampton six" synthetic colours (E102, E104, E110, E122, E124, E129)'
+  pl: „Szóstka z Southampton”, czyli barwniki syntetyczne E102, E104, E110, E122, E124 i E129
+summary:
+  en: >-
+    Six synthetic dyes used in sweets, drinks and desserts. In a 2007 trial, mixes of them with a preservative made some
+    children slightly more hyperactive. EFSA called the evidence limited, and nobody knows which dye was responsible. EU
+    law requires a warning on the label.
+  pl: >-
+    Sześć syntetycznych barwników stosowanych w słodyczach, napojach i deserach. W badaniu z 2007 r. ich mieszanki
+    z konserwantem nieznacznie nasiliły nadpobudliwość u części dzieci. EFSA uznała dowody za ograniczone i nie wiadomo,
+    który barwnik za to odpowiadał. Prawo UE wymaga ostrzeżenia na etykiecie.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Made by chemical synthesis. Five are azo dyes: tartrazine, for example, is made by coupling two aromatic
+        building blocks through a nitrogen bridge. Quinoline yellow (E104) is made another way, by sulfonating
+        a quinoline compound. The EU limits leftover aromatic amines in them.
+      pl: >-
+        Otrzymuje się je syntetycznie. Pięć to barwniki azowe: tartrazyna powstaje na przykład przez połączenie dwóch
+        związków aromatycznych mostkiem azotowym. Żółcień chinolinową (E104) wytwarza się inaczej, przez sulfonowanie
+        związku chinoliny. UE ogranicza w nich pozostałości amin aromatycznych.
+    sources: [{ id: reg-231-2012, locator: "Annex, E 102, E 104, E 110, E 122, E 124 and E 129 (text of 23 April 2024)" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    population: [children]
+    note:
+      en: >-
+        The Southampton trial gave 297 children drinks with dye mixes and sodium benzoate, or a placebo. One mix
+        slightly raised hyperactivity scores in 3-year-olds (effect size 0.20); the other did not. In 8- and 9-year-olds
+        who drank at least 85% of the drinks, both did (0.12 and 0.17).
+      pl: >-
+        W badaniu z Southampton 297 dzieci piło napoje z mieszankami barwników i benzoesanem sodu albo placebo. Jedna
+        mieszanka nieznacznie podniosła wskaźnik nadpobudliwości u 3-latków (wielkość efektu 0,20), druga nie. U 8-
+        i 9-latków, które wypiły co najmniej 85% napojów, zadziałały obie (0,12 i 0,17).
+    sources: [{ id: mccann-2007, locator: "abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [children]
+    note:
+      en: >-
+        Reviewers disagree. EFSA (2008) saw limited evidence of a small, inconsistent effect of unclear importance.
+        California's health assessors (2022) found some sign of an effect in 16 of 25 trials, statistically significant
+        in 13, and noted that not every child reacts.
+      pl: >-
+        Oceny są rozbieżne. EFSA (2008) widziała ograniczone dowody na mały, niespójny efekt o niejasnym znaczeniu.
+        Kalifornijscy eksperci (2022) znaleźli oznaki efektu w 16 z 25 badań, w 13 istotne statystycznie, i zaznaczyli,
+        że nie każde dziecko reaguje.
+    sources:
+      - { id: exp-colours-efsa-southampton-2008 }
+      - { id: exp-colours-oehha-miller-2022, locator: "abstract; Discussion" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The trial's daily dose was about what two 56 g bags of sweets held. EFSA later lowered the acceptable daily
+        intake of E104 (to 0.5 mg/kg), E124 (to 0.7) and, for a time, E110 (to 1, then 4 in 2014), and the EU cut
+        permitted levels. In a first EU monitoring pilot for 2024, intakes of E102 and E124 were well below the limit,
+        though the data are not yet solid enough for decisions.
+      pl: >-
+        Dzienna dawka w badaniu odpowiadała mniej więcej zawartości dwóch 56-gramowych paczek cukierków. EFSA obniżyła
+        potem dopuszczalne dzienne spożycie E104 (do 0,5 mg/kg), E124 (do 0,7) i na pewien czas E110 (do 1, a w 2014
+        r. do 4), a UE zmniejszyła dozwolone ilości. W pierwszym pilotażowym monitoringu UE za 2024 r. spożycie E102 i
+        E124 było znacznie poniżej limitu, choć dane nie są jeszcze dość solidne, by opierać na nich decyzje.
+    sources:
+      - { id: exp-colours-kemp-2008, locator: "first paragraph" }
+      - { id: csh-reg-232-2012, locator: "recitals 3-5" }
+      - { id: exp-colours-efsa-sunset-yellow-2014 }
+      - { id: exp-colours-efsa-monitoring-2026, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The trial did not show that these dyes cause ADHD. It left out children medicated for ADHD, tested mixtures
+        only, and measured small changes. EFSA said it was not known whether these would affect schoolwork.
+      pl: >-
+        Badanie nie wykazało, że te barwniki powodują ADHD. Nie obejmowało dzieci przyjmujących leki na ADHD, sprawdzało
+        tylko mieszanki i zmierzyło niewielkie zmiany. EFSA podkreśliła, że nie wiadomo, czy wpłynęłyby one na naukę.
+    sources: [{ id: exp-colours-efsa-southampton-2008, locator: "main text; notes 1 and 4" }]
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    scope: { en: on the label, pl: na etykiecie }
+    detail:
+      en: >-
+        Food with any of the six must state the name or E number of the colour followed by "may have an adverse effect
+        on activity and attention in children".
+      pl: >-
+        Na żywności z którymkolwiek z sześciu barwników musi być jego nazwa lub numer E oraz tekst „może mieć szkodliwy
+        wpływ na aktywność i skupienie uwagi u dzieci”.
+    since: "2010-07-20"
+    source: reg-1333-2008
+  - jurisdiction: EU
+    status: authorised
+    scope: { en: in drinks with more than 1.2% alcohol, pl: "w napojach o zawartości alkoholu powyżej 1,2%" }
+    detail:
+      en: These drinks may contain the six colours without the warning.
+      pl: Te napoje mogą zawierać sześć barwników bez ostrzeżenia.
+    since: "2010-07-20"
+    source: exp-colours-reg-238-2010
+  - jurisdiction: US
+    status: phase_out
+    scope: { en: "Red 40 (E129), Yellow 5 (E102) and Yellow 6 (E110)", pl: "Red 40 (E129), Yellow 5 (E102) i Yellow 6 (E110)" }
+    detail:
+      en: >-
+        Allowed in food. The FDA is asking makers to stop using them by the end of 2027; this is voluntary, not a ban.
+      pl: >-
+        Dozwolone w żywności. FDA prosi producentów o rezygnację z nich do końca 2027 r.; to dobrowolne, a nie zakaz.
+    source: csh-fda-petroleum-dye-pledges
+  - jurisdiction: US-CA
+    status: banned
+    scope: { en: in public school food, pl: w żywności w szkołach publicznych }
+    detail:
+      en: >-
+        From 31 December 2027 Red 40, Yellow 5 and Yellow 6 may not be in food sold to pupils during the school day,
+        or in middle and high school meal main courses. Food supplied by the federal government is exempt.
+      pl: >-
+        Od 31 grudnia 2027 r. barwników Red 40, Yellow 5 i Yellow 6 nie może być w żywności sprzedawanej uczniom w
+        czasie zajęć ani w daniach głównych posiłków w szkołach średnich (middle i high school). Wyjątkiem jest
+        żywność dostarczana przez rząd federalny.
+    since: "2027-12-31"
+    source: exp-colours-ca-edc-49431-2
+  - jurisdiction: US-WV
+    status: banned
+    scope: { en: in school meals, pl: w posiłkach szkolnych }
+    detail:
+      en: Red 40, Yellow 5 and Yellow 6 are among seven dyes barred from school meals.
+      pl: Red 40, Yellow 5 i Yellow 6 są wśród siedmiu barwników zakazanych w posiłkach szkolnych.
+    since: "2025-08-01"
+    source: exp-colours-wv-hb2354-2025
+  - jurisdiction: UK
+    status: warning_label
+    detail:
+      en: >-
+        The same warning is required on food and drink. The Food Standards Agency encourages makers to find
+        alternatives.
+      pl: >-
+        Na żywności i napojach wymagane jest takie samo ostrzeżenie. Agencja Food Standards Agency zachęca producentów
+        do szukania zamienników.
+    source: exp-colours-uk-food-additives
+ingredients: [tartrazine, quinoline-yellow, sunset-yellow, azorubine, ponceau-4r, allura-red]
+priority:
+  severity: 2
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The measured effect on behaviour was small, concerned only some children, and reviewers disagree on how much it
+      matters. Reading one line on the label avoids most of it.
+    pl: >-
+      Zmierzony wpływ na zachowanie był mały i dotyczył tylko części dzieci, a eksperci różnią się w ocenie jego
+      znaczenia. Wystarczy przeczytać jedno zdanie na etykiecie, by uniknąć większości tych barwników.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "West Virginia's separate ban on sale from 2028 was paused by a federal court in December 2025; the law firm summary read says the school-meal ban is not affected. An appeal is pending. The court order itself did not open."
+  - "Texas adopted a label warning that covers some of these dyes and is in litigation; no official page was opened, so it is left out."
+  - "Mouse studies link allura red to gut inflammation (2022, 2023). Their authors say the effect in people is unknown, so they are not used here."

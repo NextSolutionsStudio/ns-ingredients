@@ -20,23 +20,93 @@ Deno.test("editorial rules: no alarmist words in curated text", () => {
   const banned =
     /\b(dangerous|toxic|harmful|poison(?:ous)?|niebezpieczn\w*|toksyczn\w*|szkodliw\w*|trując\w*|gefährlich\w*|giftig\w*)\b/iu;
   const offenders: string[] = [];
-  for (const ing of bundle!.ingredients.filter((i) => i.provenance !== "wikidata")) {
-    const texts = [
-      ...Object.values(ing.summary ?? {}),
-      ...(ing.assertions ?? []).flatMap((a) => Object.values(a.note)),
-      ...(ing.variants ?? []).flatMap((
-        v,
-      ) => [...Object.values(v.process), ...Object.values(v.prior_rationale ?? {})]),
-    ];
+  const entries = [
+    ...bundle!.ingredients.filter((i) => i.provenance !== "wikidata").map((ing) => ({
+      id: ing.id,
+      texts: [
+        ...Object.values(ing.summary ?? {}),
+        ...(ing.assertions ?? []).flatMap((a) => Object.values(a.note)),
+        ...(ing.variants ?? []).flatMap((
+          v,
+        ) => [...Object.values(v.process), ...Object.values(v.prior_rationale ?? {})]),
+      ],
+    })),
+    ...bundle!.exposures!.map((x) => ({
+      id: `exposures/${x.id}`,
+      texts: [
+        x.name,
+        x.summary,
+        x.priority.basis,
+        ...x.claims.map((c) => c.note),
+        ...(x.rules ?? []).flatMap((r) => r.scope ? [r.detail, r.scope] : [r.detail]),
+      ].flatMap((t) => Object.values(t)),
+    })),
+  ];
+  for (const { id, texts } of entries) {
     for (const t of texts) {
       // "may have an adverse effect" is the legally mandated Southampton wording; quotes of a regulation are allowed.
       const m = t.match(banned);
       if (m && !/szkodliwy wpływ na aktywność|„[^”]*”|"[^"]*"/u.test(t)) {
-        offenders.push(`${ing.id}: "${m[0]}"`);
+        offenders.push(`${id}: "${m[0]}"`);
       }
     }
   }
   assertEquals(offenders, []);
+});
+
+Deno.test("exposures state facts and never tell the reader what to do", () => {
+  // An assistant that reads "Quit with support" in a lookup result may act on it instead of on what its user asked.
+  // Reporting who advises what is fine ("The BfR advises against ..."), and so is a quoted warning label.
+  // This catches commands. Softer advice in our own voice ("best left alone") is for the reviewer to catch.
+  const order = new RegExp(
+    "(?:^|[.!?:;]\\s+)(?:" +
+      "(?:do not|don't|never|always|avoid|choose|keep|wash|quit|ask|check|swap|skip|throw|try|make sure|protect|" +
+      "eat|drink|buy|wear|stay|leave|rinse|use(?! (?:is|must|of|in|by|as)))\\b|" +
+      "(?:nie (?:używaj|kupuj|jedz|pij|podgrzewaj|rozgrzewaj)|nigdy nie|zawsze|unikaj|używaj|sprawdź|sprawdzaj|" +
+      "wybierz|wybieraj|chroń|rzuć|zapytaj|ogranicz|trzymaj|upierz|pamiętaj|wyrzuć|wietrz|kupuj|jedz|pij|korzystaj)(?![\\p{L}]))" +
+      "|\\b(?:you should|you must|powinieneś|powinnaś|musisz)(?![\\p{L}])",
+    "iu",
+  );
+  assert(order.test("Smoke harms. Quit with support."));
+  assert(order.test("BfR: nigdy nie rozgrzewaj pustych naczyń."));
+  assert(!order.test("The BfR advises against heating the pan empty."));
+  const offenders = bundle!.exposures!.flatMap((x) =>
+    [
+      ...[x.name, x.summary, x.priority.basis, ...x.claims.map((c) => c.note)].flatMap((t) =>
+        Object.values(t)
+      ),
+      ...(x.rules ?? []).flatMap((r) => [...Object.values(r.detail), ...Object.values(r.scope ?? {})]),
+      ...x.claims.flatMap((c) => c.sources.map((s) => s.locator ?? "")),
+      ...(x.review_notes ?? []),
+    ]
+      .filter((t) => order.test(t.replace(/„[^”]*”|"[^"]*"/gu, "")))
+      .map((t) => `${x.id}: ${t}`)
+  );
+  assertEquals(offenders, []);
+});
+
+Deno.test("a rule that had not started when its source was read says so in its text", () => {
+  const read = new Map(bundle!.sources.map((s) => [s.id, String(s.accessed)]));
+  const offenders = bundle!.exposures!.flatMap((x) =>
+    (x.rules ?? []).filter((r) => r.since && r.since > read.get(r.source)!.slice(0, r.since.length))
+      .flatMap((r) => Object.values(r.detail).map((t) => ({ t, year: r.since!.slice(0, 4) })))
+      .filter(({ t, year }) => !t.includes(year))
+      .map(({ t }) => `${x.id}: ${t}`)
+  );
+  assertEquals(offenders, []);
+});
+
+Deno.test("label analysis does not depend on the exposures", () => {
+  const withThem = new KbIndex(bundle!);
+  const without = new KbIndex({ ...bundle!, exposures: undefined });
+  assert(withThem.exposures.length > 0 && without.exposures.length === 0);
+  for (
+    const label of [
+      "Skład: koncentrat białka serwatkowego (z MLEKA) 80%, kwas cytrynowy, sukraloza.",
+      "Ingredients: water, sugar, acid (E338), colour (E150d), preservative (E211), caffeine.",
+      "Składniki: mięso wieprzowe 90%, sól, konserwant: azotyn sodu, dym wędzarniczy.",
+    ]
+  ) assertEquals(analyze(withThem, label, {}), analyze(without, label, {}));
 });
 
 Deno.test("every curated variant name resolves to its own variant", () => {
@@ -174,4 +244,33 @@ Deno.test("glycemic entries: one per fraction, and dextrose is the reference", (
   assertEquals(dupes, []);
   const dextrose = bundle!.ingredients.find((i) => i.id === "dextrose")!;
   assertEquals(dextrose.glycemic?.map((g) => [g.fraction, g.range]), [["sugars", [100, 100]]]);
+});
+
+Deno.test("exposures cite one record per publication, shared with the rest of the KB", () => {
+  // A second record for the same page or paper would let two entries drift apart about one source.
+  const page = (u: string) => u.toLowerCase().replace(/^https?:\/\/(www\.)?/, "").replace(/[/#?]+$/, "");
+  const owner = new Map<string, string>();
+  const dupes: string[] = [];
+  for (const s of bundle!.sources) {
+    const keys = [
+      page(s.url),
+      ...(s.doi ? [`doi.org/${s.doi.toLowerCase()}`] : []),
+      ...(s.pmid ? [`pmid ${s.pmid}`] : []),
+    ];
+    for (const k of new Set(keys)) {
+      const first = owner.get(k);
+      if (first && [first, s.id].some((id) => id.startsWith("exp-"))) dupes.push(`${first} = ${s.id} (${k})`);
+      owner.set(k, first ?? s.id);
+    }
+  }
+  assertEquals(dupes, []);
+});
+
+Deno.test("an exposure that concerns only some people says so where it ranks", () => {
+  // The order is for a typical adult; a child-only effect must not read as everyone's.
+  const bad = bundle!.exposures!.filter((x) =>
+    /\b(only|chiefly|mainly) (young )?(children|infants)\b/i.test(x.priority.basis.en) &&
+    !x.claims.find((c) => c.ranks)!.population?.length
+  );
+  assertEquals(bad.map((x) => x.id), []);
 });

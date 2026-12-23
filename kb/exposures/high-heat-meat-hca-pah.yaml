@@ -1,0 +1,115 @@
+id: high-heat-meat-hca-pah
+category: kitchen
+name:
+  en: Charred and well-done meat (heterocyclic amines and PAHs)
+  pl: Przypalone i mocno wysmażone mięso (aminy heterocykliczne i WWA)
+summary:
+  en: >-
+    Frying and grilling meat at high heat creates heterocyclic amines (HCAs), and fat dripping on embers adds PAHs in the
+    smoke. Pooled studies link a higher intake to slightly more bowel cancer, but the results vary and neither the US cancer
+    institute nor IARC treats the link as settled. Marinating, turning and trimming cut the amounts.
+  pl: >-
+    Przy smażeniu i grillowaniu mięsa w wysokiej temperaturze powstają aminy heterocykliczne (HCA), a tłuszcz kapiący na żar
+    dodaje z dymem WWA. Łączna analiza badań wiąże większe ich spożycie z nieco częstszym rakiem jelita grubego, ale wyniki są
+    rozbieżne, a amerykański instytut raka i IARC nie uznają związku za przesądzony. Marynowanie, obracanie i odkrawanie
+    zmniejszają ich ilość.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        HCAs form when amino acids, sugars and creatine in muscle meat react at high heat. PAHs form when fat and juices drip on
+        fire or a hot surface and the smoke settles on the meat; smoking adds them too. Beef, pork, poultry and fish are all
+        affected.
+      pl: >-
+        HCA powstają, gdy aminokwasy, cukry i kreatyna z mięśni reagują w wysokiej temperaturze. WWA powstają, gdy tłuszcz i soki
+        kapią na ogień lub gorącą powierzchnię, a dym osiada na mięsie; dodaje je też wędzenie. Dotyczy to wołowiny, wieprzowiny,
+        drobiu i ryb.
+    sources: [{ id: exp-food-nci-cooked-meat }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        A meta-analysis of 39 studies found 12-14% higher odds of bowel cancer with a higher intake of two HCAs, and 10-20%
+        higher odds of the polyps that can precede it. The studies differed a lot. The US cancer institute sees no definitive
+        link in people, and IARC did not tie HCAs or PAHs to cancer when it assessed red meat in 2015.
+      pl: >-
+        Metaanaliza 39 badań wykazała o 12–14% większą szansę raka jelita grubego przy większym spożyciu dwóch HCA oraz
+        o 10–20% większą szansę gruczolaków jelita. Badania mocno się różniły. Amerykański instytut raka nie widzi
+        rozstrzygającego związku u ludzi, a IARC, oceniając w 2015 r. czerwone mięso, nie powiązała HCA ani WWA z rakiem.
+    sources:
+      - { id: exp-kitchen-chiavarini-2017, locator: "abstract" }
+      - { id: exp-food-nci-cooked-meat }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Rodents fed HCAs or PAHs developed tumours in many organs, among them the colon, breast, liver and lungs. The doses were
+        thousands of times higher than in a normal human diet.
+      pl: >-
+        U gryzoni karmionych HCA lub WWA powstawały guzy wielu narządów, między innymi jelita grubego, sutka, wątroby i płuc.
+        Dawki były tysiące razy większe niż w zwykłej diecie człowieka.
+    sources: [{ id: exp-food-nci-cooked-meat }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        HCAs rise above about 150 °C and with long cooking. In one test, an hour in a spice marinade before grilling at 204 °C cut
+        the HCAs in beef steaks by 57% to 88%, depending on the marinade.
+      pl: >-
+        Ilość HCA rośnie powyżej około 150 °C i przy długiej obróbce. W jednym teście godzina w marynacie z przyprawami przed
+        grillowaniem w 204 °C zmniejszyła ilość HCA w stekach wołowych o 57–88%, zależnie od marynaty.
+    sources:
+      - { id: exp-food-nci-cooked-meat }
+      - { id: exp-kitchen-smith-2008, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: grilled and barbecued meat products on sale
+      pl: grillowane i pieczone na ruszcie wyroby mięsne w sprzedaży
+    detail:
+      en: >-
+        At most 5 µg/kg of benzo(a)pyrene and 30 µg/kg of four PAHs together. There is no limit for HCAs, and none applies to
+        meat grilled at home.
+      pl: >-
+        Najwyżej 5 µg/kg benzo(a)pirenu i 30 µg/kg sumy czterech WWA. Dla HCA limitu nie ma, a mięsa grillowanego w domu żaden
+        limit nie obejmuje.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: advice
+    detail:
+      en: >-
+        The National Centre for Nutrition Education advises grilling over embers without flames, on a steel tray, and choosing
+        fresh meat over cured meat and sausage.
+      pl: >-
+        Narodowe Centrum Edukacji Żywieniowej zaleca grillować na żarze bez płomieni i na stalowej tacce oraz wybierać świeże mięso
+        zamiast peklowanego i kiełbas.
+    source: exp-kitchen-ncez-grill
+priority:
+  severity: 3
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      The possible rise in bowel cancer is small and disputed, but fried and grilled meat is common. Marinating and turning
+      lower the amounts without giving up the dish.
+    pl: >-
+      Możliwy wzrost ryzyka raka jelita grubego jest niewielki i sporny, ale smażone i grillowane mięso jada się często.
+      Marynowanie i obracanie zmniejszają ilość tych związków bez rezygnacji z potrawy.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The effect claim is graded B because a meta-analysis found it; its certainty is 'maybe' because the pooled studies were heterogeneous and NCI does not regard the link as established."
+  - "The NCI page was last reviewed on 11 July 2017."
+  - "In the meta-analysis the higher odds of bowel cancer applied to MeIQx, DiMeIQx and total mutagenic activity, not to PhIP or benzo(a)pyrene."

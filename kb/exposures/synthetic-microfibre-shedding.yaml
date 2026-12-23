@@ -1,0 +1,107 @@
+id: synthetic-microfibre-shedding
+category: clothing
+name:
+  en: Microfibres shed by synthetic clothes
+  pl: Mikrowłókna z ubrań syntetycznych
+summary:
+  en: >-
+    Polyester and other synthetic clothes lose tiny plastic fibres in the wash and while worn. Large amounts reach the
+    sea. What they do to people is not known. A washing bag or an external filter catches part of them.
+  pl: >-
+    Ubrania z poliestru i innych tworzyw gubią drobne plastikowe włókna w praniu i podczas noszenia. Duże ilości
+    trafiają do mórz. Nie wiadomo, jak działają na ludzi. Część zatrzymuje worek do prania lub zewnętrzny filtr.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Synthetic textiles shed fibres from the factory to the bin: when made, worn, washed and thrown away. In tests
+        a dense weave of tightly twisted continuous yarn shed the least, and looser knits from short, lightly twisted
+        fibres shed more.
+      pl: >-
+        Tekstylia syntetyczne gubią włókna od fabryki po kosz: podczas produkcji, noszenia, prania i po wyrzuceniu. W
+        testach najmniej uwalniała ich gęsta tkanina z mocno skręconej, ciągłej przędzy, a więcej luźniejsze dzianiny
+        z krótkich, słabo skręconych włókien.
+    sources:
+      - { id: exp-textiles-eea-plastic-2021 }
+      - { id: exp-de-falco-air-2020, locator: "abstract" }
+  - topic: effect
+    certainty: unknown
+    kind: opinion
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        The effect on people is not known. The WHO reviewed data on microplastics in food, water and air up to the end
+        of 2021 and set out what research is still needed. The European Environment Agency also says that much remains
+        to be learned about their impact on health.
+      pl: >-
+        Wpływ na ludzi nie jest znany. WHO przeanalizowała dane o mikroplastiku w żywności, wodzie i powietrzu do
+        końca 2021 r. i wskazała, jakich badań jeszcze brakuje. Także Europejska Agencja Środowiska pisze, że o ich
+        wpływie na zdrowie wciąż trzeba się wiele dowiedzieć.
+    sources:
+      - { id: exp-textiles-who-microplastics-2022, locator: "Overview" }
+      - { id: exp-textiles-eea-plastic-2021 }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        One wash released 124–308 mg of fibres per kg of clothes, or 640,000 to 1.5 million fibres. The EEA cites
+        estimates that 200,000–500,000 tonnes of microplastic fibres from textiles reach the sea every year. How much
+        people breathe in or swallow from their own clothes is not given.
+      pl: >-
+        Jedno pranie uwalniało 124–308 mg włókien na kg ubrań, czyli od 640 tysięcy do 1,5 miliona sztuk. EEA
+        przytacza szacunki, że co roku do mórz trafia 200–500 tysięcy ton mikrowłókien z tekstyliów. Nie podano, ile
+        ludzie wdychają lub połykają z własnych ubrań.
+    sources:
+      - { id: exp-de-falco-washing-2019, locator: "abstract" }
+      - { id: exp-textiles-eea-plastic-2021 }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        The washing machine is not the only source. Scaled up from a test of polyester clothes, one person's clothes
+        put a similar amount of fibres into the air through a year of wear as into wastewater through washing.
+      pl: >-
+        Pralka nie jest jedynym źródłem. Z przeliczenia testu poliestrowych ubrań wynika, że odzież jednej osoby przez
+        rok noszenia uwalnia do powietrza podobną ilość włókien jak do ścieków w praniu.
+    sources:
+      - { id: exp-de-falco-air-2020, locator: "abstract" }
+rules:
+  - jurisdiction: FR
+    status: restricted
+    scope:
+      en: New washing machines
+      pl: Nowe pralki
+    detail:
+      en: >-
+        A law requires a filter for plastic microfibres, or another solution, from 1 January 2025. It was still not
+        applied in October 2026 because the implementing decree had not been issued.
+      pl: >-
+        Ustawa wymaga od 1 stycznia 2025 r. filtra na plastikowe mikrowłókna lub innego rozwiązania. W październiku
+        2026 r. nadal jej nie stosowano, bo nie wydano rozporządzenia wykonawczego.
+    source: exp-fr-microfibre-filter-2026
+priority:
+  severity: 1
+  exposure: 5
+  ease: 2
+  basis:
+    en: >-
+      Nearly everyone wears synthetics and meets the fibres daily, but no effect on health has been shown. The known
+      problem is in rivers and seas. A bag or filter catches part of what the wash releases and nothing of what
+      wearing does.
+    pl: >-
+      Prawie każdy nosi syntetyki i codziennie styka się z włóknami, ale wpływu na zdrowie nie wykazano. Znany problem
+      dotyczy rzek i mórz. Worek lub filtr zatrzymuje część włókien z prania, ale nie te uwalniane podczas noszenia.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The WHO report itself was not read, only its publication page."
+  - "Advice to wash cold, short and with a full load was not checked and is left out."

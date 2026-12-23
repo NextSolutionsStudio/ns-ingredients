@@ -1,0 +1,127 @@
+id: vitamin-b6-excess
+category: supplements
+name:
+  en: Too much vitamin B6 from supplements
+  pl: Nadmiar witaminy B6 z suplementów
+summary:
+  en: >-
+    Taken in excess for a long time, vitamin B6 can damage the nerves of the hands and feet. EFSA halved the adult limit to
+    12 mg a day in 2023 and Poland followed with at most 6 mg a day in a supplement. Food alone does not reach these amounts;
+    strong or combined supplements can.
+  pl: >-
+    Witamina B6 przyjmowana długo w nadmiarze może uszkadzać nerwy dłoni i stóp. EFSA w 2023 r. obniżyła limit dla dorosłych
+    o połowę, do 12 mg dziennie, a w Polsce ustalono potem najwyżej 6 mg w dziennej porcji suplementu. Sama żywność nie daje
+    takich ilości; mocne lub łączone suplementy mogą.
+claims:
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Long-term excess can damage sensory nerves (peripheral neuropathy): tingling, numbness or pain in the hands and feet.
+        EFSA considers the link well established. The higher the dose, the sooner the symptoms start.
+      pl: >-
+        Długotrwały nadmiar może uszkadzać nerwy czuciowe (neuropatia obwodowa): pojawia się mrowienie, drętwienie lub ból dłoni
+        i stóp. EFSA uznaje ten związek za dobrze ustalony. Im większa dawka, tym szybciej pojawiają się objawy.
+    sources:
+      - { id: efsa-b6-ul-2023, locator: "abstract" }
+      - { id: exp-kitchen-lareb-b6-2024 }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    population: [general]
+    note:
+      en: >-
+        The Dutch side-effect centre had 238 reports of nerve complaints with vitamin B6 products by November 2024. In 79 of them
+        the product gave 12 mg a day or less. A third of those affected said they recovered after stopping. Such reports do not
+        show how common the problem is.
+      pl: >-
+        Holenderskie centrum monitorowania działań niepożądanych miało do listopada 2024 r. 238 zgłoszeń dolegliwości nerwowych
+        przy produktach z witaminą B6. W 79 z nich produkt dawał najwyżej 12 mg dziennie. Jedna trzecia osób zgłosiła poprawę po
+        odstawieniu. Takie zgłoszenia nie pokazują, jak częsty jest problem.
+    sources: [{ id: exp-kitchen-lareb-b6-2024 }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        EFSA upper limits a day: adults 12 mg (pregnant women included), ages 1 to 6 from 3.2 to 4.5 mg, ages 7 to 17 from 6.1 to
+        10.7 mg. Adults need roughly 1.3 to 1.7 mg. Half of the supplements surveyed on the EU market held 1 to 2 mg per serving,
+        and fewer than 1% held more than 25 mg.
+      pl: >-
+        Górne limity EFSA na dobę: dorośli 12 mg (także w ciąży), wiek 1–6 lat od 3,2 do 4,5 mg, wiek 7–17 lat od 6,1 do 10,7 mg.
+        Dorosły potrzebuje około 1,3–1,7 mg. Połowa suplementów sprawdzonych na rynku UE miała od 1 do 2 mg w porcji, a mniej niż
+        1% ponad 25 mg.
+    sources:
+      - { id: efsa-b6-ul-2023, locator: "abstract; supplement data from Mintel GNPD" }
+      - { id: exp-kitchen-gis-2-2024, locator: "Uzasadnienie" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Vitamin B6 in ordinary food is not the problem. EFSA expects people in the EU to stay under the limit, except regular
+        users of high-dose supplements.
+      pl: >-
+        Witamina B6 ze zwykłej żywności nie stanowi problemu. Według EFSA mieszkańcy UE mieszczą się w limicie, z wyjątkiem osób
+        regularnie stosujących suplementy w dużych dawkach.
+    sources: [{ id: efsa-b6-ul-2023, locator: "abstract" }]
+rules:
+  - jurisdiction: EU
+    status: advice
+    scope:
+      en: total daily intake from food and supplements
+      pl: łączne dzienne spożycie z żywności i suplementów
+    detail:
+      en: >-
+        EFSA: at most 12 mg a day for adults. The daily doses printed on supplement labels go far beyond that in some
+        countries.
+      pl: >-
+        EFSA: najwyżej 12 mg dziennie dla dorosłych. Dawki dzienne podane na etykietach suplementów są w niektórych
+        krajach znacznie wyższe.
+    since: "2023"
+    source: efsa-b6-ul-2023
+  - jurisdiction: PL
+    status: advice
+    scope:
+      en: food supplements for adults
+      pl: suplementy diety dla dorosłych
+    detail:
+      en: >-
+        The Food Supplements Panel cut the maximum daily portion in a supplement from 18 mg to 6 mg because of EFSA's lower
+        limit.
+      pl: >-
+        Zespół do spraw Suplementów Diety obniżył maksymalną ilość w dziennej porcji suplementu z 18 mg do 6 mg, ponieważ EFSA
+        zmniejszyła swój limit.
+    since: "2024-09-10"
+    source: exp-kitchen-gis-2-2024
+  - jurisdiction: NL
+    status: restricted
+    detail:
+      en: Supplements may not provide more than 21 mg a day. The ministry plans to lower this in line with EFSA.
+      pl: Suplement nie może dostarczać więcej niż 21 mg dziennie. Ministerstwo zamierza obniżyć ten poziom zgodnie z opinią EFSA.
+    since: "2018-10-01"
+    source: exp-kitchen-lareb-b6-2024
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The nerve damage is well documented, and only a third of the people in the Dutch reports said they recovered. It takes
+      long use of strong or combined supplements, and adding up the labels prevents it.
+    pl: >-
+      Uszkodzenie nerwów jest dobrze udokumentowane, a poprawę zgłosiła tylko jedna trzecia osób z holenderskich zgłoszeń.
+      Wymaga jednak długiego stosowania mocnych lub łączonych suplementów, a zapobiega mu sumowanie ilości z etykiet.
+ingredients: [vitamin-b6]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Australia's stricter sale rules from 1 June 2027 were found only in a news article; the regulator's own page would not open, so there is no AU row."
+  - "The Polish panel's resolution is an opinion of an advisory body, so the PL row is graded as advice."

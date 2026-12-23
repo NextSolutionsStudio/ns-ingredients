@@ -1,0 +1,121 @@
+id: protein-powder-heavy-metals
+category: supplements
+name:
+  en: Lead and cadmium in protein powders
+  pl: Ołów i kadm w odżywkach białkowych
+summary:
+  en: >-
+    Plants take up lead and cadmium from soil, so plant-based protein powders tend to contain more than whey. US tests found
+    large differences between products. A 2020 risk assessment calculated no increased risk from typical use, yet lead builds
+    up in the body and has no known level without effect, so daily use of the worst products is what counts.
+  pl: >-
+    Rośliny pobierają ołów i kadm z gleby, dlatego odżywki z białkiem roślinnym mają ich zwykle więcej niż serwatkowe.
+    Amerykańskie testy wykazały duże różnice między produktami. Ocena ryzyka z 2020 r. nie wykazała zwiększonego ryzyka przy
+    typowym użyciu, ale ołów gromadzi się w organizmie i nie znamy poziomu bez skutków, więc liczy się codzienne stosowanie
+    najgorszych produktów.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Lead and cadmium occur naturally in soil and water, and pollution adds more. Crops take them up and pass them on to the
+        powder. In a US test of 23 products, plant-based ones held on average nine times as much
+        lead as dairy-based ones and twice as much as beef-based ones.
+      pl: >-
+        Ołów i kadm występują naturalnie w glebie i wodzie, a zanieczyszczenia dokładają swoje. Pobierają je rośliny uprawne, z
+        których trafiają do proszku. W amerykańskim teście 23 produktów roślinne miały średnio dziewięć razy więcej ołowiu niż
+        mleczne i dwa razy więcej niż wołowe.
+    sources:
+      - { id: exp-kitchen-pbs-protein-2025 }
+      - { id: exp-kitchen-cr-protein-2025 }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general, pregnancy]
+    note:
+      en: >-
+        Lead builds up in bones, raises blood pressure and affects the kidneys and the developing brain, with no known level
+        without effect. For protein powder itself the evidence points to a small contribution: a 2020 assessment found no
+        increased risk at up to three servings a day, with values close to the limit only for some mass gainers.
+      pl: >-
+        Ołów odkłada się w kościach, podnosi ciśnienie, działa na nerki i rozwijający się mózg, a poziomu bez skutków nie znamy.
+        Udział samych odżywek wydaje się niewielki: ocena z 2020 r. nie wykazała zwiększonego ryzyka nawet przy trzech porcjach
+        dziennie, a wartości bliskie granicy miały tylko niektóre gainery.
+    sources:
+      - { id: exp-food-who-lead }
+      - { id: exp-kitchen-bandara-2020, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        In the 2025 Consumer Reports test the worst product had 7.7 µg of lead per serving, another had 9.2 µg of cadmium. About
+        70% were above the group's own strict mark of 0.5 µg of lead a day. The FDA's reference for lead from all sources is 12.5 µg a day for adults, 8.8 µg for those
+        who may become pregnant and 2.2 µg for children.
+      pl: >-
+        W teście Consumer Reports z 2025 r. najgorszy produkt miał w porcji 7,7 µg ołowiu, a inny 9,2 µg kadmu. Około 70%
+        przekraczało surowy próg tej organizacji, 0,5 µg ołowiu dziennie. Wartość odniesienia FDA dla ołowiu ze wszystkich źródeł to 12,5 µg dziennie
+        u dorosłych, 8,8 µg u osób, które mogą zajść w ciążę, i 2,2 µg u dzieci.
+    sources:
+      - { id: exp-kitchen-cr-protein-2025 }
+      - { id: exp-kitchen-pbs-protein-2025 }
+  - topic: misconception
+    certainty: maybe
+    kind: opinion
+    grade: D
+    note:
+      en: >-
+        Chocolate flavour is not a reliable warning sign. The Clean Label Project reported four times more lead in chocolate than
+        in vanilla powders, but Consumer Reports found no meaningful difference. Neither test was published in a peer-reviewed
+        journal.
+      pl: >-
+        Smak czekoladowy nie jest pewnym sygnałem ostrzegawczym. Clean Label Project podał cztery razy więcej ołowiu w odżywkach
+        czekoladowych niż w waniliowych, ale Consumer Reports nie znalazł istotnej różnicy. Żadnego z tych testów nie opublikowano
+        w recenzowanym czasopiśmie.
+    sources:
+      - { id: exp-kitchen-nutraingredients-clp-2025 }
+      - { id: exp-kitchen-cr-protein-2025 }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: food supplements
+      pl: suplementy diety
+    detail:
+      en: "Maximum levels in the product as sold: lead 3.0 mg/kg and cadmium 1.0 mg/kg."
+      pl: "Najwyższe dopuszczalne poziomy w produkcie: ołów 3,0 mg/kg i kadm 1,0 mg/kg."
+    source: exp-food-reg-2023-915
+  - jurisdiction: US-CA
+    status: warning_label
+    detail:
+      en: >-
+        California sets 0.5 µg of lead a day as its level for reproductive effects. Exposure above it calls for a warning; it is
+        not a sales ban.
+      pl: >-
+        Kalifornia przyjęła 0,5 µg ołowiu dziennie jako poziom dla skutków w rozrodczości. Większe narażenie wymaga ostrzeżenia;
+        nie jest to zakaz sprzedaży.
+    source: exp-kitchen-ccr-25805
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      Lead adds up over years, but the amounts measured were below the FDA's daily reference for adults and a risk assessment
+      found no increased risk. Changing the product or using it less often is easy.
+    pl: >-
+      Ołów kumuluje się latami, ale zmierzone ilości mieściły się poniżej dziennej wartości odniesienia FDA dla dorosłych,
+      a ocena ryzyka nie wykazała zwiększonego ryzyka. Łatwo zmienić produkt lub sięgać po niego rzadziej.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Both tests covered products sold in the US. No test of products sold in Poland was found."
+  - "The EU limits apply to food supplements. A protein powder sold as an ordinary food falls under other lines of the same Annex, which were not checked."
+  - "The FDA reference values are cited from a pharmacologist's article, because no FDA page stating all three was opened."
+  - "The California level is from the regulation; that exceeding it triggers a warning is stated by Consumer Reports and NutraIngredients. When the lead level was set was not established."
+  - "The Clean Label Project report was read through trade press coverage, not in the original."

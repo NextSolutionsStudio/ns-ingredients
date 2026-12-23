@@ -1,0 +1,135 @@
+id: nonstick-pan-overheating
+category: kitchen
+name:
+  en: Overheating non-stick (PTFE) pans
+  pl: Przegrzewanie patelni z powłoką nieprzywierającą (PTFE)
+summary:
+  en: >-
+    An empty non-stick pan left on high heat can get hot enough for its PTFE coating to give off fumes. In people they can
+    cause a short flu-like illness; pet birds can die. In normal cooking with food in the pan the German BfR expects no
+    health effects.
+  pl: >-
+    Pusta patelnia nieprzywierająca na dużym ogniu może nagrzać się tak, że powłoka z PTFE zacznie wydzielać opary. U ludzi
+    mogą one wywołać krótką chorobę przypominającą grypę, a ptaki domowe mogą paść. Przy zwykłym smażeniu, z jedzeniem na
+    patelni, niemiecki BfR nie spodziewa się skutków dla zdrowia.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        PTFE, the usual non-stick coating, breaks down when overheated. A US helpline puts the start at about 260 °C, BfR at
+        about 360 °C. The gases come off without visible smoke. An empty pan gets there fastest, above all on gas or induction.
+      pl: >-
+        PTFE, najczęstsza powłoka nieprzywierająca, rozkłada się po przegrzaniu. Amerykańska infolinia podaje początek przy około
+        260 °C, a BfR przy około 360 °C. Gazy uchodzą bez widocznego dymu. Najszybciej nagrzewa się pusta patelnia, zwłaszcza na
+        gazie i indukcji.
+    sources:
+      - { id: exp-kitchen-bfr-ptfe-2025 }
+      - { id: exp-kitchen-ncpc-fume-fever }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        The fumes can cause polymer fume fever: chills, fever, headache, aches and a tight chest a few hours later, usually gone
+        within 1 to 2 days. Lung damage is rare. US helplines had a few hundred reports in 2023, while BfR knows of cases only
+        from industry, not from homes.
+      pl: >-
+        Opary mogą wywołać gorączkę polimerową: po kilku godzinach dreszcze, gorączkę, ból głowy i mięśni oraz ucisk w klatce
+        piersiowej, zwykle na 1–2 dni. Uszkodzenie płuc zdarza się rzadko. Amerykańskie infolinie miały w 2023 r. kilkaset
+        zgłoszeń, a BfR zna przypadki tylko z przemysłu, nie z domów.
+    sources:
+      - { id: exp-kitchen-ncpc-fume-fever }
+      - { id: exp-kitchen-bfr-ptfe-2025 }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: Pet birds are extremely sensitive to these fumes. Sudden death can be the first sign.
+      pl: Ptaki domowe są skrajnie wrażliwe na te opary. Pierwszym objawem może być nagła śmierć.
+    sources: [{ id: exp-kitchen-ncpc-fume-fever }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        As long as there is water or moist food in the pan, it cannot get far above 100 °C. Ordinary ovens reach about 250 °C.
+        Direct flame from a gas or charcoal grill can reach 360 °C.
+      pl: >-
+        Dopóki na patelni jest woda lub wilgotne jedzenie, temperatura nie przekroczy znacznie 100 °C. Zwykły piekarnik osiąga
+        około 250 °C. Bezpośredni płomień grilla gazowego lub węglowego może dać 360 °C.
+    sources: [{ id: exp-kitchen-bfr-ptfe-2025 }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        Swallowed flakes from a scratched pan are not expected to affect health, says BfR: PTFE does not react and leaves the body
+        unchanged. The US helpline still advises replacing damaged pans, because they can give off more fumes.
+      pl: >-
+        Połknięte drobiny z porysowanej patelni według BfR nie powinny wpływać na zdrowie: PTFE nie wchodzi w reakcje i opuszcza
+        organizm w niezmienionej postaci. Amerykańska infolinia i tak radzi wymienić uszkodzoną patelnię, bo może wydzielać więcej
+        oparów.
+    sources:
+      - { id: exp-kitchen-bfr-ptfe-2025 }
+      - { id: exp-kitchen-ncpc-fume-fever }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: PFOA, a related fluorinated chemical, in all articles, cookware included
+      pl: PFOA, pokrewny związek fluoroorganiczny, we wszystkich wyrobach, także w naczyniach
+    detail:
+      en: "PFOA is listed as a persistent organic pollutant. Only traces are tolerated: up to 0.025 mg/kg in an article."
+      pl: "PFOA figuruje w wykazie trwałych zanieczyszczeń organicznych. Dopuszczalne są tylko ślady: do 0,025 mg/kg w wyrobie."
+    since: "2020-07-04"
+    source: exp-kitchen-reg-2020-784
+  - jurisdiction: EU
+    status: proposed
+    scope:
+      en: PFAS as a group, which includes PTFE
+      pl: PFAS jako grupa, do której należy PTFE
+    detail:
+      en: >-
+        A broad PFAS ban proposed through the European Chemicals Agency could also end PTFE coatings on pans for homes and
+        restaurants.
+      pl: >-
+        Szeroki zakaz PFAS zaproponowany w ramach Europejskiej Agencji Chemikaliów mógłby objąć także powłoki PTFE na patelniach
+        do domu i restauracji.
+    since: "2023-02-07"
+    source: exp-kitchen-bfr-ptfe-2025
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR advises against heating PTFE-coated cookware empty and against using it over the open flame of a gas
+        or charcoal grill.
+      pl: >-
+        BfR odradza rozgrzewanie pustych naczyń z powłoką PTFE i używanie ich nad otwartym ogniem grilla gazowego lub
+        węglowego.
+    since: "2025-02-07"
+    source: exp-kitchen-bfr-ptfe-2025
+priority:
+  severity: 1
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The illness is short and rare, and it takes an overheated pan. Nearly all of it comes from pans heated empty.
+    pl: >-
+      Choroba jest krótka i rzadka, a wywołuje ją dopiero przegrzana patelnia. Prawie zawsze chodzi o naczynie
+      rozgrzane na pusto.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The current stage of the EU-wide PFAS proposal was not opened: the European Chemicals Agency's site refused access. The entry gives only what BfR stated on 2 July 2025."
+  - "The PFOA act does not mention pans; the limit applies to articles in general."
+  - "The US helpline page also states that the symptoms resemble carbon monoxide exposure."

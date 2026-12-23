@@ -86,6 +86,24 @@ Curated entries rank above identity-only ones.
 **variants** (process, residues, priors with their rationale), **assertions** (code, certainty, kind, grade,
 population, note, sources), regulatory status, reference values, review status and the sources it cites.
 
+### `GET /v1/exposures` (`kb:read`)
+
+Everyday exposures in order of priority: things met in daily life, not products. `category` filters (`air`, `home`,
+`tobacco`, `food`, `water`, `kitchen`, `supplements`, `drinks`, `food_colours`, `clothing`, `personal_care`); a filtered
+list keeps the overall ranks.
+
+Each item has `rank` (ties share it; `null` when no harm is shown at real doses) and `priority`: `severity` and
+`exposure` from 1 to 5, the evidence `grade`, and the `population` concerned when it is not everyone. These are editorial estimates for a typical adult in Poland:
+[METHODOLOGY.md](METHODOLOGY.md#everyday-exposures).
+
+### `GET /v1/exposures/{id}` (`kb:read`)
+
+One exposure: the fields above plus **claims** (topic `origin`, `effect`, `dose` or `misconception`, with certainty,
+kind, grade and sources), **rules** (jurisdiction, status, legal source, `since`: the date it applies from, which can lie ahead for a rule
+adopted but not yet in force, and a `scope` when it covers only part of the exposure), the **ingredients** that describe the same substance with their regulatory status, and the
+sources cited. An entry states facts and gives no instructions, so an assistant can read it without being told what to
+say to its user. Where an authority advises something, a rule with status `advice` reports it as that body's advice. Text is written in Polish and English; `lang=de` returns English.
+
 ### `GET /v1/implications` (`kb:read`)
 
 The taxonomy: code, group, severity, default kind, label and definition.

@@ -1,0 +1,125 @@
+id: carmine-cochineal-e120
+category: food_colours
+name:
+  en: Carmine (E120), the red from cochineal insects
+  pl: Karmin, koszenila (E120), czerwień z owadów
+summary:
+  en: >-
+    A red colour made from dried cochineal insects. In Poland it is the most common colour in processed meat. For most
+    people it is not a safety issue, but a small minority have a true allergy to it, from hives to anaphylaxis, and no
+    threshold dose can be set for them.
+  pl: >-
+    Czerwony barwnik z suszonych owadów, czerwców kaktusowych. W Polsce to najczęstszy barwnik w przetworach mięsnych.
+    Dla większości osób nie stanowi problemu, ale nieliczni mają na niego prawdziwą alergię, od pokrzywki po
+    anafilaksję, i nie da się dla nich ustalić dawki progowej.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Extracted from the dried bodies of female cochineal insects; carmine is the aluminium form of the pigment and
+        may still hold insect protein. In a study of labels on the Polish market it was in 183 of the 273 processed meat
+        products that contained a colour (67%).
+      pl: >-
+        Ekstrahuje się go z suszonych ciał samic czerwca kaktusowego; karmin to glinowa postać pigmentu i może zawierać
+        resztki białka owada. W badaniu etykiet na polskim rynku był w 183 z 273 przetworów mięsnych zawierających
+        barwnik (67%).
+    sources:
+      - { id: reg-231-2012, locator: "Annex, E 120, Definition and Purity (text of 23 April 2024)" }
+      - { id: exp-colours-czech-zalubska-2023, locator: "Results" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        It can cause true, antibody-driven allergy. At an allergy clinic in Gdańsk, placebo-controlled tests confirmed
+        it in 9 of 110 patients (8%) with hives and suspected reactions to additives. That is not the rate in the
+        general public. Five people had anaphylaxis after a carmine-coloured alcoholic drink.
+      pl: >-
+        Może wywoływać prawdziwą alergię z udziałem przeciwciał. W poradni alergologicznej w Gdańsku próby z placebo
+        potwierdziły ją u 9 ze 110 pacjentów (8%) z pokrzywką i podejrzeniem reakcji na dodatki. To nie jest częstość
+        w całej populacji. Pięć osób dostało anafilaksji po napoju alkoholowym barwionym karminem.
+    sources:
+      - { id: exp-colours-sadowska-2022, locator: "abstract" }
+      - { id: col-wuthrich-1997-carmine, locator: "abstract" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        The allergy can start through the skin or lungs. One woman reacted for years to eyeshadow with carmine, then had
+        anaphylaxis from a fish sausage coloured with it. In one factory that used carmine, 48% of workers became
+        sensitised and 18.5% developed asthma.
+      pl: >-
+        Alergia może zacząć się od skóry lub płuc. Jedna kobieta latami reagowała na cienie do powiek z karminem,
+        a potem dostała anafilaksji po barwionej nim kiełbasce rybnej. W jednej z fabryk używających karminu uczuliło
+        się 48% pracowników, a astma rozwinęła się u 18,5%.
+    sources:
+      - { id: exp-colours-yamaura-2024, locator: "abstract" }
+      - { id: exp-colours-tabar-2003, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The acceptable daily intake is 5 mg of carmine per kg of body weight, and EFSA's refined estimates stay below it
+        for every age group. It does not protect people with the allergy: EFSA says no threshold can be set for them and
+        advises removing the protein.
+      pl: >-
+        Dopuszczalne dzienne spożycie to 5 mg karminu na kg masy ciała, a dokładniejsze szacunki EFSA są poniżej dla
+        wszystkich grup wiekowych. Nie chroni to osób z alergią: według EFSA nie da się dla nich ustalić progu, dlatego
+        zaleca ona usuwanie białka.
+    sources: [{ id: exp-colours-efsa-carmine-2015, locator: "abstract" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        "Natural" does not mean free of allergy. A 2021 review found that natural additives account for most
+        antibody-driven reactions to food additives.
+      pl: >-
+        „Naturalny” nie znaczy, że nie uczula. Według przeglądu z 2021 r. to naturalne dodatki odpowiadają za większość
+        reakcji na dodatki do żywności, w których biorą udział przeciwciała.
+    sources: [{ id: exp-colours-babbel-2021, locator: "abstract" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope: { en: purity of the colour, pl: czystość barwnika }
+    detail:
+      en: Protein left in the colour is limited to 25% in carmine and 2.2% in carminic acid.
+      pl: Zawartość białka w barwniku jest ograniczona do 25% w karminie i 2,2% w kwasie karminowym.
+    source: reg-231-2012
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        Allowed in food, but the label must name it as "carmine" or "cochineal extract"; a general "color added" is not
+        enough.
+      pl: >-
+        Dozwolony w żywności, ale etykieta musi podawać nazwę „carmine” lub „cochineal extract”; ogólne „color added”
+        nie wystarcza.
+    source: exp-colours-cfr-73-100
+ingredients: [carmine]
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      The allergy is proven and can be severe, but it concerns a small minority. Many people eat carmine often; few eat
+      it at a dose that matters to them. Reading the ingredient list avoids most of it.
+    pl: >-
+      Alergia jest potwierdzona i może być ciężka, ale dotyczy niewielkiej mniejszości. Wiele osób często je karmin,
+      lecz dla niewielu ma to znaczenie. Czytanie składu pozwala uniknąć większości źródeł.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "How common the allergy is in the general population is not known from the sources opened."

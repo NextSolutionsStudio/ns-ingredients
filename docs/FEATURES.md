@@ -26,6 +26,11 @@ an ingredient app commonly shows, whether we return it, and why not when we don'
 6. **Every rating is versioned.** `kb_version` on every response; the knowledge base is plain YAML in git,
    so the history of each entry is its change log.
 
+7. **Everyday exposures are ordered, products never.** Things met in daily life (smog, fabric finishes, tap water)
+   come with a rank and the parts behind it: severity, how often a typical adult meets them, and the evidence grade.
+   As with the label ranking, the parts are returned and a client that wants one number owns that choice. Things with
+   no harm shown at real doses are listed without a rank.
+
 ## Field groups
 
 Status: **shipped** (in the API today), **planned** (with the PR it lands in, see
@@ -40,6 +45,7 @@ Status: **shipped** (in the API today), **planned** (with the PR it lands in, se
 | Diets | Vegan, vegetarian, gluten-free, lactose-free as yes / no / maybe / unknown, with the items that decide it. | shipped. Halal and kosher: **not planned**, they are certifications, not ingredient facts |
 | Allergens | The EU 14, including `(z MLEKA)`-style emphasis and may-contain clauses, reported separately from contents. A capitalised item the KB does not know raises `allergen.unrecognised_emphasis` (possible allergen, check the pack) instead of nothing. | shipped |
 | Danger ranking | `ranking[]`, `summary.danger`; profile-aware (`avoid`, `diets`), never stored. | shipped |
+| Everyday exposures | Air, home, tobacco, food, water, kitchen, supplements, drinks, food colours, clothing, personal care: cited claims, rules by jurisdiction (EU, Poland, US and others), rank with its parts. Facts only, no instructions to the reader. Polish and English. | shipped on `/v1/exposures`; every entry is an AI-drafted draft. Not in the explorer UI yet |
 | Processing | Ultra-processing marker per ingredient. | shipped. A NOVA-style group estimate with its markers: **planned** later, labelled estimate |
 | Regulatory status | Per jurisdiction: status, conditions, date, legal source. | shipped for the EU; US rows where a source was opened, and `regulatory.revoked_elsewhere` (FDA Red No. 3, 2025) |
 | Reference values | ADI, TDI and the like, with body and year. | shipped |
@@ -56,7 +62,7 @@ Status: **shipped** (in the API today), **planned** (with the PR it lands in, se
 | Composite score | One number per product. | **not planned** (principle 1) |
 | Lab results, contaminants per product | Heavy metals, PFAS, pesticide tests. | **not planned**: no product-level test data; residues stay per production variant |
 | Supplements, anti-doping | Certification checks (batch-tested programmes). | **not planned**: at most a link-out to the certifier |
-| Cosmetics | INCI ingredients. | **not planned** |
+| Cosmetics | INCI ingredient lists. | **not planned**; a few cosmetic exposures are entries of the everyday layer |
 
 ## How a client picks what it needs
 

@@ -1,0 +1,113 @@
+id: lead-ceramic-glazes
+category: kitchen
+name:
+  en: Lead from handmade, old or souvenir ceramics
+  pl: Ołów z ręcznie robionej, starej lub pamiątkowej ceramiki
+summary:
+  en: >-
+    Some glazes contain lead. In badly fired pottery it is not bound in the glaze and passes into food and drink. Lead can
+    permanently affect a child's brain, and no level is known to be without effect. Factory-made tableware is much less
+    likely to be a problem than souvenirs and flea-market finds.
+  pl: >-
+    Niektóre szkliwa zawierają ołów. W źle wypalonej ceramice nie jest on związany ze szkliwem i przechodzi do jedzenia
+    i napojów. Ołów może trwale wpłynąć na mózg dziecka, a poziomu bez skutków nie znamy. Naczynia fabryczne sprawiają
+    problemy znacznie rzadziej niż pamiątki i rzeczy z pchlego targu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Lead helps glaze melt and makes orange, red and yellow colours brighter. Fired hot and long enough, it is bound almost
+        completely; fired badly, it stays free and gets into food. Old kilns can also contaminate pottery made with lead-free
+        glaze.
+      pl: >-
+        Ołów ułatwia topienie szkliwa i wzmacnia kolory pomarańczowy, czerwony i żółty. Przy właściwej temperaturze i czasie
+        wypału wiąże się niemal całkowicie, a przy złym wypale pozostaje wolny i trafia do jedzenia. Stare piece mogą też
+        zanieczyścić naczynia ze szkliwem bez ołowiu.
+    sources: [{ id: exp-kitchen-fda-pottery }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [children, pregnancy]
+    note:
+      en: >-
+        Lead can permanently affect the development of a child's brain: lower IQ, shorter attention span and learning problems.
+        In pregnancy it can slow the baby's growth and lead to preterm birth. In adults it raises blood pressure and damages the
+        kidneys. No level is known to be without effect.
+      pl: >-
+        Ołów może trwale zaburzyć rozwój mózgu dziecka: obniża iloraz inteligencji, skraca uwagę i utrudnia naukę. W ciąży może
+        spowolnić wzrost dziecka i prowadzić do przedwczesnego porodu. U dorosłych podnosi ciśnienie i uszkadza nerki. Nie znamy
+        poziomu, który nie miałby skutków.
+    sources: [{ id: exp-food-who-lead }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: D
+    population: [general]
+    note:
+      en: >-
+        A mug can be enough. A 58-year-old woman developed anaemia, abdominal pain and weight loss after drinking hot tea from a
+        glazed mug bought as a souvenir on Rhodes. Her blood lead was 85.8 µg/dl; WHO advises finding the source from 5 µg/dl.
+      pl: >-
+        Wystarczy kubek. U 58-letniej kobiety, która piła gorącą herbatę ze szkliwionego kubka przywiezionego z Rodos, wystąpiły
+        niedokrwistość, bóle brzucha i utrata masy ciała. Stężenie ołowiu we krwi wynosiło 85,8 µg/dl; WHO zaleca szukanie źródła
+        już od 5 µg/dl.
+    sources:
+      - { id: exp-kitchen-rhodes-mug-2005, locator: "abstract" }
+      - { id: exp-food-who-lead }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A "lead free" label is no guarantee: the FDA has had reports of traditional pottery sold that way which
+        released as much lead as lead-glazed ware. Washing or boiling does not remove lead from pottery either.
+      pl: >-
+        Napis „bez ołowiu” nie daje gwarancji: do FDA trafiały zgłoszenia o tradycyjnej ceramice z takim napisem,
+        która uwalniała tyle samo ołowiu co naczynia ze szkliwem ołowiowym. Mycie ani gotowanie też nie usuwa ołowiu z
+        ceramiki.
+    sources: [{ id: exp-kitchen-fda-pottery }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Lead released from ceramics meant for food may not exceed 0.8 mg/dm² for flat items, 4.0 mg/l for cups and
+        bowls, and 1.5 mg/l for cookware and containers over 3 litres.
+      pl: >-
+        Z ceramiki przeznaczonej do żywności może się uwalniać najwyżej 0,8 mg ołowiu na dm² z naczyń płaskich, 4,0
+        mg/l z kubków i misek oraz 1,5 mg/l z naczyń do gotowania i pojemników powyżej 3 litrów.
+    since: "1989-10-17"
+    source: exp-kitchen-dir-84-500
+  - jurisdiction: US
+    status: advice
+    detail:
+      en: >-
+        The FDA advises against using pottery for food if a test finds lead that comes off, or if it carries a warning that it is
+        not for food use.
+      pl: >-
+        FDA odradza używanie ceramiki do żywności, jeśli test wykrywa uwalniający się ołów albo jeśli naczynie ma ostrzeżenie, że
+        nie służy do żywności.
+    source: exp-kitchen-fda-pottery
+priority:
+  severity: 4
+  exposure: 1
+  ease: 5
+  basis:
+    en: >-
+      Lead can permanently affect a child's brain, but only a few households eat or drink from such pottery. Keeping souvenirs as
+      decoration solves it.
+    pl: >-
+      Ołów może trwale zaburzyć rozwój mózgu dziecka, ale z takiej ceramiki je lub pije niewiele osób. Wystarczy zostawić pamiątki jako
+      ozdobę.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The 'since' date is five years after the Directive was notified (17 October 1984), when non-compliant ceramics could no longer be sold (Article 5)."
+  - "The Commission's planned revision of the ceramics limits was not checked."
+  - "The Directive's migration test uses its own fixed conditions, so its mg/l values cannot be read as the lead content of a drink."

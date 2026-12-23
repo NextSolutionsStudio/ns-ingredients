@@ -1,0 +1,103 @@
+id: laundry-pods
+category: home
+name:
+  en: Liquid laundry capsules and small children
+  pl: Kapsułki do prania a małe dzieci
+summary:
+  en: >-
+    Concentrated liquid detergent in a film that dissolves in water. Small children take the colourful capsules for sweets or
+    toys. In UK records 97% of exposures caused no or minor symptoms, but a few children had severe breathing or eye injury
+    and one patient died.
+  pl: >-
+    Skoncentrowany płyn do prania w folii rozpuszczalnej w wodzie. Małe dzieci biorą kolorowe kapsułki za cukierki lub
+    zabawki. W brytyjskich danych 97% kontaktów skończyło się bez objawów lub z łagodnymi, ale u nielicznych doszło do
+    ciężkich zaburzeń oddychania lub urazu oka, a jedna osoba zmarła.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        The film is polyvinyl alcohol. Inside there is typically 20-35% anionic and 10-20% non-ionic surfactants, 8-20%
+        propylene glycol and 2-5% ethanol. The non-ionic surfactants are thought to cause most of the symptoms.
+      pl: >-
+        Folia to alkohol poliwinylowy. W środku jest zwykle 20–35% anionowych i 10–20% niejonowych środków powierzchniowo
+        czynnych, 8–20% glikolu propylenowego i 2–5% etanolu. Za większość objawów odpowiadają prawdopodobnie związki
+        niejonowe.
+    sources: [{ id: exp-day-2019-capsules-review, locator: "abstract" }]
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [children]
+    note:
+      en: >-
+        Of 4,652 exposures reported in the UK in 2008–2018, 95% involved children up to 5. Vomiting followed almost
+        half of the ingestions; 107 people had moderate and 19 severe effects, often on breathing, and one died. Of
+        646 eye contacts, 21 damaged the cornea.
+      pl: >-
+        Z 4652 narażeń zgłoszonych w Wielkiej Brytanii w latach 2008–2018 95% dotyczyło dzieci do 5 lat. Wymioty
+        wystąpiły po prawie połowie połknięć; u 107 osób skutki były umiarkowane, a u 19 ciężkie, często oddechowe,
+        jedna osoba zmarła. Z 646 kontaktów z okiem 21 uszkodziło rogówkę.
+    sources:
+      - { id: exp-day-2019-npis-capsules, locator: "abstract, Results" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    population: [children, infants]
+    note:
+      en: >-
+        In Italian emergency-line records of children under 5, capsules led to moderate or severe effects in 13% of cases,
+        ordinary laundry detergents in under 1%. In babies under one year the odds were about four times those of older
+        children.
+      pl: >-
+        We włoskich danych o dzieciach poniżej 5 lat umiarkowane lub ciężkie skutki wystąpiły u 13% dzieci po kontakcie
+        z kapsułkami i u mniej niż 1% po zwykłych środkach do prania. U niemowląt poniżej roku szanse były około cztery razy
+        większe niż u starszych.
+    sources: [{ id: exp-settimi-2018-pods, locator: "abstract, Results" }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        The bitter film is not the only thing that counts. Four months after one large maker switched to opaque boxes in
+        Italy, reported cases with its capsules dropped from 1.03 to 0.36 a day, which suggests that hiding them helps.
+      pl: >-
+        Liczy się nie tylko gorzka folia. Cztery miesiące po tym, jak duży producent wprowadził we Włoszech nieprzezroczyste
+        opakowania, liczba zgłoszeń z jego kapsułkami spadła z 1,03 do 0,36 dziennie. To sugeruje, że pomaga samo ukrycie
+        kapsułek przed wzrokiem.
+    sources: [{ id: exp-settimi-2018-pods, locator: "abstract, Results" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        The film must contain a bitter agent that makes a child spit within 6 seconds, hold its content for at least 30 seconds
+        in water at 20 °C and withstand 300 N. The box must be opaque, hard for children to open and marked "Keep out of reach
+        of children".
+      pl: >-
+        Folia musi zawierać gorzki środek, który w ciągu 6 sekund skłania do wyplucia, wytrzymać co najmniej 30 sekund
+        w wodzie o temperaturze 20 °C i nacisk 300 N. Opakowanie ma być nieprzezroczyste, trudne do otwarcia dla dziecka
+        i z ostrzeżeniem „Chronić przed dziećmi”.
+    since: "2015-06-01"
+    source: exp-reg-1297-2014
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      Severe injury happens but is rare: 97% of recorded exposures caused no or minor symptoms. Only homes with small children
+      are concerned. A closed box out of reach, or another detergent, removes the risk.
+    pl: >-
+      Ciężkie urazy się zdarzają, ale rzadko: 97% zgłoszonych kontaktów dało najwyżej łagodne objawy. Dotyczy to domów
+      z małymi dziećmi. Zamknięte opakowanie poza zasięgiem lub inny środek do prania usuwa ryzyko.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Severity 3 weighs a rare but severe acute outcome against 97% none or minor; by the worst case alone it would be 4 or 5."
+  - "No Polish or EU-wide count of cases was found on an opened page."

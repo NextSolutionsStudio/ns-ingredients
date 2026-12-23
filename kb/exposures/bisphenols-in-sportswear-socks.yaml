@@ -1,0 +1,113 @@
+id: bisphenols-in-sportswear-socks
+category: clothing
+name:
+  en: Bisphenol A in socks and sportswear
+  pl: Bisfenol A w skarpetkach i odzieży sportowej
+summary:
+  en: >-
+    Tests find traces of bisphenol A (BPA) in many clothes and much more in some socks. BPA can pass through the skin.
+    The modelled dose is usually well under the strictest European limit, but the highest samples go over it, and
+    experts disagree about that limit.
+  pl: >-
+    Testy wykrywają ślady bisfenolu A (BPA) w wielu ubraniach, a w niektórych skarpetkach znacznie więcej. BPA może
+    przenikać przez skórę. Wyliczona dawka jest zwykle dużo niższa od najostrzejszego europejskiego limitu, ale przy
+    najwyższych próbkach go przekracza, a eksperci spierają się o ten limit.
+claims:
+  - topic: origin
+    certainty: maybe
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Researchers treat BPA in clothes as unintended: a leftover of the many chemicals used in textile production.
+        In 120 new Spanish garments for pregnant women and small children it was in every sample, with the highest
+        levels in polyester.
+      pl: >-
+        Badacze uważają BPA w ubraniach za dodatek niezamierzony: pozostałość po licznych chemikaliach używanych w
+        produkcji tkanin. W Hiszpanii wykryto go we wszystkich 120 nowych ubraniach dla kobiet w ciąży i małych
+        dzieci, najwięcej w poliestrze.
+    sources:
+      - { id: exp-herrero-clothes-bpa-2023, locator: "abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [infants, children, pregnancy]
+    note:
+      en: >-
+        A review of 71 studies found good evidence that BPA gets into the body through the skin; for textiles the dose
+        is only modelled. EFSA set its 2023 limit on immune changes: 0.2 ng per kg of body weight a day. Germany's BfR
+        rejects that, partly because those changes were studied only in mice, and derived 200 ng.
+      pl: >-
+        Przegląd 71 badań wskazuje na dobre dowody, że BPA wnika przez skórę, ale dawkę z tekstyliów tylko modelowano.
+        EFSA oparła limit z 2023 r. na zmianach odporności: 0,2 ng na kg masy ciała dziennie. Niemiecki BfR go
+        odrzuca, między innymi dlatego, że zmiany te badano tylko u myszy, i wyliczył 200 ng.
+    sources:
+      - { id: exp-nyakundi-dermal-bisphenols-2026, locator: "abstract" }
+      - { id: exp-textiles-efsa-bpa-2023 }
+      - { id: exp-textiles-bfr-bpa-faq }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Children's socks held up to 3,736 ng of BPA per g in Spain and up to 13,300 ng in another study; a set of
+        Spanish garments had a median of 7.4 ng. The modelled skin dose from the Spanish socks was at most a median of
+        0.018 ng per kg a day, about a tenth of EFSA's limit. The highest dose in the other study, 7.3 ng, is 36 times
+        that limit but 4% of the BfR's.
+      pl: >-
+        Skarpetki dziecięce zawierały do 3736 ng BPA na g w Hiszpanii i do 13 300 ng w innym badaniu; w zestawie
+        hiszpańskich ubrań mediana wyniosła 7,4 ng. Wyliczona dawka przez skórę z hiszpańskich skarpetek to najwyżej
+        0,018 ng na kg dziennie (mediana), czyli około jednej dziesiątej limitu EFSA. Najwyższa dawka w drugim
+        badaniu, 7,3 ng, to 36 razy więcej niż ten limit, ale 4% limitu BfR.
+    sources:
+      - { id: exp-herrero-clothes-bpa-2023, locator: "abstract" }
+      - { id: exp-freire-socks-bpa-2019, locator: "abstract" }
+      - { id: exp-xue-infant-clothing-bpa-2017, locator: "abstract" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Switching to cotton is not a sure fix. In the Spanish sock study the shop whose socks had more cotton also had
+        about 25 times more BPA than the other two.
+      pl: >-
+        Przejście na bawełnę nie daje pewności. W hiszpańskim badaniu skarpetki ze sklepu, w którym miały więcej
+        bawełny, zawierały około 25 razy więcej BPA niż z dwóch pozostałych.
+    sources:
+      - { id: exp-freire-socks-bpa-2019, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: proposed
+    detail:
+      en: >-
+        Germany is preparing a proposal to restrict bisphenols that disrupt hormones in the environment. It covers
+        textile finishing agents and textile articles; the file is expected on 12 March 2027.
+      pl: >-
+        Niemcy przygotowują wniosek o ograniczenie bisfenoli, które zaburzają gospodarkę hormonalną organizmów w
+        środowisku. Obejmuje środki wykończalnicze do tkanin i wyroby tekstylne; dokumentacja ma być gotowa 12 marca
+        2027 r.
+    source: exp-textiles-ec-roadmap-2026
+priority:
+  severity: 2
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      The possible effect is a change in the immune system, disputed between two European bodies. Clothes with BPA are
+      common, but the typical modelled dose is a tenth of the strictest limit and only the highest samples exceed it.
+      Fibre choice is no reliable way out.
+    pl: >-
+      Możliwy skutek to zmiany w układzie odpornościowym, o które spierają się dwie europejskie instytucje. Ubrania z
+      BPA są powszechne, ale typowa wyliczona dawka to jedna dziesiąta najostrzejszego limitu, a przekraczają go tylko
+      najwyższe próbki. Wybór włókna nie daje pewności.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The comparison of modelled doses with the two limits is our own arithmetic (17.6 and 7,280 pg/kg a day against 200 and 200,000 pg/kg)."
+  - "A 2026 test of seven Brazilian items (PMID 43153781) claims a dose 10,500 times over the limit; it rests on one item in artificial sweat and is called preliminary by its authors, so it is not used."
+  - "California: only a proposed court settlement with one sock maker was opened (at most 1 ppm BPA, no other bisphenols); the state's own Proposition 65 page did not load, so there is no US-CA rule."
+  - "No EU limit for BPA in clothes was found."

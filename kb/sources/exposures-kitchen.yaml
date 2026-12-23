@@ -1,0 +1,435 @@
+# Citations for the everyday exposures of the kitchen and supplements categories (kb/exposures). Same schema as
+# kb/sources.yaml.
+sources:
+  # ---- supplements ---------------------------------------------------------------------------
+  - id: exp-kitchen-fda-dmaa
+    type: reference
+    title: "DMAA in Products Marketed as Dietary Supplements"
+    publisher: US Food and Drug Administration
+    year: 2023
+    url: https://www.fda.gov/food/information-select-dietary-supplement-ingredients-and-other-substances/dmaa-products-marketed-dietary-supplements
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-kitchen-rivm-dmaa-2018
+    type: regulatory_opinion
+    title: "Fact sheet DMAA, DMBA and DMHA in supplements"
+    publisher: RIVM (Dutch National Institute for Public Health and the Environment)
+    year: 2018
+    url: https://www.rivm.nl/sites/default/files/2020-07/Fact%20sheet%20DMAA%20DMBA%20%20DMHA_final_20180129_anon.pdf
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-mhra-dmaa-2017
+    type: reference
+    title: "MHRA warns athletes to avoid potentially dangerous DMAA"
+    publisher: UK Medicines and Healthcare products Regulatory Agency
+    year: 2017
+    url: https://www.gov.uk/government/news/mhra-warns-athletes-to-avoid-potentially-dangerous-dmaa
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-gis-panel
+    type: reference
+    title: "Zespół do spraw Suplementów Diety: zestawienie uchwał"
+    publisher: Główny Inspektorat Sanitarny
+    url: https://www.gov.pl/web/gis/zespol-do-spraw-suplementow-diety
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-gis-6-2021
+    type: regulatory_opinion
+    title: "Uchwała nr 6/2021 Zespołu do spraw Suplementów Diety w sprawie niektórych substancji i surowców roślinnych niedozwolonych do stosowania w suplementach diety"
+    publisher: Zespół do spraw Suplementów Diety przy Głównym Inspektorze Sanitarnym
+    year: 2021
+    url: https://www.gov.pl/attachment/bd5a9bf7-6ae5-4f06-9302-e7d809c61f2c
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-gis-2-2024
+    type: regulatory_opinion
+    title: "Uchwała nr 2/2024 Zespołu do spraw Suplementów Diety z dnia 10 września 2024 r. zmieniająca uchwałę nr 18/2019 w sprawie wyrażenia opinii dotyczącej maksymalnej dawki witaminy B6 w zalecanej dziennej porcji w suplementach diety"
+    publisher: Zespół do spraw Suplementów Diety przy Głównym Inspektorze Sanitarnym
+    year: 2024
+    url: https://www.gov.pl/attachment/6f905eeb-ba14-4b63-b48d-fefc69376981
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-efsa-vitamin-a-2024
+    type: regulatory_opinion
+    title: "Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene"
+    publisher: EFSA Panel on Nutrition, Novel Foods and Food Allergens
+    year: 2024
+    url: https://doi.org/10.2903/j.efsa.2024.8814
+    doi: 10.2903/j.efsa.2024.8814
+    pmid: "38846679"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-kitchen-nhs-vitamin-a
+    type: reference
+    title: "Vitamin A - Vitamins and minerals"
+    publisher: NHS
+    year: 2020
+    url: https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/
+    licence: "Open Government Licence v3.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-lareb-b6-2024
+    type: reference
+    title: "Nerve damage due to the use of nutritional supplements with vitamin B6"
+    publisher: Netherlands Pharmacovigilance Centre Lareb
+    year: 2024
+    url: https://www.lareb.nl/en/news/nerve-damage-due-to-the-use-of-nutritional-supplements-with-vitamin-b6
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-cr-protein-2025
+    type: dataset
+    title: "Protein Powders and Shakes Contain High Levels of Lead"
+    publisher: Consumer Reports
+    year: 2025
+    url: https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-pbs-protein-2025
+    type: reference
+    title: "New report finds high levels of lead in some protein powders. A pharmacologist explains the data"
+    publisher: PBS News / The Conversation
+    year: 2025
+    url: https://www.pbs.org/newshour/health/new-report-finds-high-levels-of-lead-in-some-protein-powders-a-pharmacologist-explains-the-data
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-nutraingredients-clp-2025
+    type: reference
+    title: "Clean Label Project puts protein powder under the microscope, critics call the report misleading"
+    publisher: NutraIngredients
+    year: 2025
+    url: https://www.nutraingredients.com/Article/2025/01/10/clean-label-project-releases-controversial-protein-powder-report/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-bandara-2020
+    type: review
+    title: "A human health risk assessment of heavy metal ingestion among consumers of protein powder supplements"
+    publisher: Toxicology Reports
+    year: 2020
+    url: https://doi.org/10.1016/j.toxrep.2020.08.001
+    doi: 10.1016/j.toxrep.2020.08.001
+    pmid: "33005567"
+    licence: "CC BY-NC-ND"
+    accessed: 2026-12-23
+  - id: exp-kitchen-ccr-25805
+    type: regulation
+    title: "California Code of Regulations, Title 27, § 25805 - Specific Regulatory Levels: Chemicals Causing Reproductive Toxicity"
+    publisher: Cornell Legal Information Institute (text of the regulation)
+    url: https://www.law.cornell.edu/regulations/california/27-CCR-25805
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  # ---- bisphenols and plastics ---------------------------------------------------------------
+  - id: exp-kitchen-reg-2024-3190
+    type: regulation
+    title: "Commission Regulation (EU) 2024/3190 on the use of bisphenol A (BPA) and other bisphenols and bisphenol derivatives with harmonised classification for specific hazardous properties in certain materials and articles intended to come into contact with food"
+    publisher: EUR-Lex
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/3190/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-reg-2026-250
+    type: regulation
+    title: "Commission Regulation (EU) 2026/250 correcting Regulation (EU) 2024/3190 on the use of bisphenol A (BPA) and other bisphenols"
+    publisher: EUR-Lex
+    year: 2026
+    url: https://eur-lex.europa.eu/eli/reg/2026/250/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-efsa-bpa-2023
+    type: regulatory_opinion
+    title: "Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs"
+    publisher: EFSA Panel on Food Contact Materials, Enzymes and Processing Aids
+    year: 2023
+    url: https://doi.org/10.2903/j.efsa.2023.6857
+    doi: 10.2903/j.efsa.2023.6857
+    pmid: "37089179"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-kitchen-bfr-bpa-2023
+    type: regulatory_opinion
+    title: "Bisphenol A in everyday products: Answers to frequently asked questions"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2023
+    url: https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/bisphenol-a-in-everyday-products-answers-to-frequently-asked-questions/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-fda-bpa
+    type: reference
+    title: "Bisphenol A (BPA): Use in Food Contact Application"
+    publisher: US Food and Drug Administration
+    year: 2023
+    url: https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-kitchen-psse-bochnia
+    type: reference
+    title: "Zanieczyszczenia chemiczne w żywności - BPA i ftalany oraz zanieczyszczenia procesowe w żywności - WWA (PAH) i HCA"
+    publisher: Powiatowa Stacja Sanitarno-Epidemiologiczna w Bochni
+    url: https://www.gov.pl/web/psse-bochnia/zanieczyszczenia-chemiczne-w-zywnosci---bpa-i-ftalany-oraz-zanieczyszczenia-procesowe-w-zywnosci--wwa-pah-i-hca
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-reg-10-2011
+    type: regulation
+    title: "Commission Regulation (EU) No 10/2011 on plastic materials and articles intended to come into contact with food"
+    publisher: EUR-Lex
+    year: 2011
+    url: https://eur-lex.europa.eu/eli/reg/2011/10/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Read in the consolidated text of 16 March 2025 (CELEX 02011R0010-20250316)."
+  - id: exp-kitchen-hussain-2023
+    type: observational
+    title: "Assessing the Release of Microplastics and Nanoplastics from Plastic Containers and Reusable Food Pouches: Implications for Human Health"
+    publisher: Environmental Science & Technology
+    year: 2023
+    url: https://doi.org/10.1021/acs.est.3c01942
+    doi: 10.1021/acs.est.3c01942
+    pmid: "37343248"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Laboratory migration and cell study; abstract read."
+  - id: exp-kitchen-efsa-mnp-2025
+    type: review
+    title: "Micro/nano plastics release from FCM during their use (12th EFSA FCM Network, 23 October 2025)"
+    publisher: EFSA
+    year: 2025
+    url: https://www.efsa.europa.eu/sites/default/files/2025-12/28_EFSA_MNP%20release%20from%20FCM%20during%20their%20use_12th%20FCM%20Network_T%20Hemy%20Dumas.pdf
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Slides presenting EFSA's literature review of particle release from food contact materials."
+  - id: exp-kitchen-efsa-microplastics
+    type: reference
+    title: "Microplastics and nanoplastics in food"
+    publisher: EFSA
+    year: 2026
+    url: https://www.efsa.europa.eu/en/topics/microplastics-and-nanoplastics-food
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-efsa-phthalates-2019
+    type: regulatory_opinion
+    title: "Update of the risk assessment of di-butylphthalate (DBP), butyl-benzyl-phthalate (BBP), bis(2-ethylhexyl)phthalate (DEHP), di-isononylphthalate (DINP) and di-isodecylphthalate (DIDP) for use in food contact materials"
+    publisher: EFSA Panel on Food Contact Materials, Enzymes and Processing Aids
+    year: 2019
+    url: https://doi.org/10.2903/j.efsa.2019.5838
+    doi: 10.2903/j.efsa.2019.5838
+    pmid: "32626195"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-kitchen-fda-chemical-review
+    type: reference
+    title: "List of Select Chemicals in the Food Supply Under FDA Review"
+    publisher: US Food and Drug Administration
+    year: 2026
+    url: https://www.fda.gov/food/food-chemical-safety/list-select-chemicals-food-supply-under-fda-review
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  # ---- melamine and bamboo ware --------------------------------------------------------------
+  - id: exp-kitchen-bfr-bambooware-2019
+    type: reference
+    title: "Do not use \"bamboo ware\" tableware for hot drinks and meals"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2019
+    url: https://www.bfr.bund.de/en/press-release/do-not-use-bamboo-ware-tableware-for-hot-drinks-and-meals/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-bfr-mfr-2020
+    type: regulatory_opinion
+    title: "Fillable articles made from melamine formaldehyde resin, such as coffee-to-go cups sold as 'bambooware', may leak harmful substances into hot foods (BfR opinion No 046/2019)"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2020
+    url: https://www.bfr.bund.de/cm/349/fillable-articles-made-from-melamine-formaldehyde-resin.pdf
+    doi: 10.17590/20200123-134155
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-ec-bamboozling
+    type: reference
+    title: "Bamboo-zling: EU Enforcement Action on plastic Food Contact Materials (FCM) made of bamboo 'powder'"
+    publisher: European Commission, DG SANTE
+    year: 2022
+    url: https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/bamboo-zling_en
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-reg-2025-2240
+    type: regulation
+    title: "Commission Regulation (EU) 2025/2240 amending Regulation (EU) 2023/1442 as regards the transitional measures for plastic materials and articles manufactured with salicylic acid or untreated wood flour or fibres"
+    publisher: EUR-Lex
+    year: 2025
+    url: https://eur-lex.europa.eu/eli/reg/2025/2240/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  # ---- aluminium -----------------------------------------------------------------------------
+  - id: exp-kitchen-bfr-aluminium-2019
+    type: reference
+    title: "Reducing aluminium intake can minimise potential health risks"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2019
+    url: https://www.bfr.bund.de/en/press-release/reducing-aluminium-intake-can-minimise-potential-health-risks-1
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-bfr-trays-2017
+    type: regulatory_opinion
+    title: "Uncoated aluminium menu trays: First research results show high release of aluminium ions (BfR Opinion No 007/2017)"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2017
+    url: https://www.bfr.bund.de/cm/349/uncoated-aluminium-menu-trays-first-research-results-show-high-release-of-aluminium-ions.pdf
+    doi: 10.17590/20170609-142535
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-efsa-aluminium-2008
+    type: reference
+    title: "EFSA Advises on the Safety of Aluminium in Food"
+    publisher: EFSA
+    year: 2008
+    url: https://www.efsa.europa.eu/en/news/efsa-advises-safety-aluminium-food
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-kitchen-tietz-2019
+    type: review
+    title: "Aggregated aluminium exposure: risk assessment for the general population"
+    publisher: Archives of Toxicology
+    year: 2019
+    url: https://doi.org/10.1007/s00204-019-02599-z
+    doi: 10.1007/s00204-019-02599-z
+    pmid: "31659427"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-kitchen-ncez-grill
+    type: reference
+    title: "Grillowanie – zalecane techniki i sprzęt"
+    publisher: Narodowe Centrum Edukacji Żywieniowej, NIZP PZH – PIB
+    url: https://ncez.pzh.gov.pl/abc-zywienia/grillowanie-zalecane-techniki-i-sprzet/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  # ---- mould ---------------------------------------------------------------------------------
+  - id: exp-kitchen-efsa-ota-2020
+    type: regulatory_opinion
+    title: "Risk assessment of ochratoxin A in food"
+    publisher: EFSA Panel on Contaminants in the Food Chain
+    year: 2020
+    url: https://doi.org/10.2903/j.efsa.2020.6113
+    doi: 10.2903/j.efsa.2020.6113
+    pmid: "37649524"
+    licence: "EFSA Journal — CC BY-ND 4.0 (cite, do not adapt)"
+    accessed: 2026-12-23
+  - id: exp-kitchen-ncez-aflatoxins
+    type: reference
+    title: "Aflatoksyny w żywności a rak wątroby"
+    publisher: Narodowe Centrum Edukacji Żywieniowej, NIZP PZH – PIB
+    url: https://ncez.pzh.gov.pl/choroba-a-dieta/aflatoksyny-w-zywnosci-a-rak-watroby/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-psse-lobez
+    type: reference
+    title: "Pleśń na żywności - #latozsanepidem"
+    publisher: Powiatowa Stacja Sanitarno-Epidemiologiczna w Łobzie
+    url: https://www.gov.pl/web/psse-lobez/plesn-na-zywnosci---latozsanepidem
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-fda-pottery
+    type: reference
+    title: "Questions and Answers on Lead-Glazed Traditional Pottery"
+    publisher: US Food and Drug Administration
+    year: 2017
+    url: https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery
+    licence: "U.S. Government work — public domain"
+    accessed: 2026-12-23
+  - id: exp-kitchen-rhodes-mug-2005
+    type: observational
+    title: "[Weight loss, abdominal pain and anemia after a holiday abroad--case report of lead poisoning]"
+    publisher: Deutsche Medizinische Wochenschrift
+    year: 2005
+    url: https://doi.org/10.1055/s-2005-918557
+    doi: 10.1055/s-2005-918557
+    pmid: "16208598"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Single case report; abstract read."
+  - id: exp-kitchen-dir-84-500
+    type: regulation
+    title: "Council Directive 84/500/EEC on the approximation of the laws of the Member States relating to ceramic articles intended to come into contact with foodstuffs"
+    publisher: EUR-Lex
+    year: 1984
+    url: https://eur-lex.europa.eu/eli/dir/1984/500/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+    note: "Read in the consolidated text of 20 May 2005 (CELEX 01984L0500-20050520)."
+  # ---- cooking -------------------------------------------------------------------------------
+  - id: exp-kitchen-chiavarini-2017
+    type: systematic_review
+    title: "Dietary Intake of Meat Cooking-Related Mutagens (HCAs) and Risk of Colorectal Adenoma and Cancer: A Systematic Review and Meta-Analysis"
+    publisher: Nutrients
+    year: 2017
+    url: https://doi.org/10.3390/nu9050514
+    doi: 10.3390/nu9050514
+    pmid: "28524104"
+    licence: "CC BY"
+    accessed: 2026-12-23
+  - id: exp-kitchen-smith-2008
+    type: observational
+    title: "Effect of marinades on the formation of heterocyclic amines in grilled beef steaks"
+    publisher: Journal of Food Science
+    year: 2008
+    url: https://doi.org/10.1111/j.1750-3841.2008.00856.x
+    doi: 10.1111/j.1750-3841.2008.00856.x
+    pmid: "19241593"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Laboratory cooking experiment; abstract read."
+  - id: exp-kitchen-dobarganes-2015
+    type: review
+    title: "Possible adverse effects of frying with vegetable oils"
+    publisher: British Journal of Nutrition
+    year: 2015
+    url: https://doi.org/10.1017/S0007114514002347
+    doi: 10.1017/S0007114514002347
+    pmid: "26148922"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-qin-2021
+    type: systematic_review
+    title: "Fried-food consumption and risk of cardiovascular disease and all-cause mortality: a meta-analysis of observational studies"
+    publisher: Heart
+    year: 2021
+    url: https://doi.org/10.1136/heartjnl-2020-317883
+    doi: 10.1136/heartjnl-2020-317883
+    pmid: "33468573"
+    licence: "Journal copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+    note: "Abstract read."
+  - id: exp-kitchen-dzu-2012-1096
+    type: regulation
+    title: "Rozporządzenie Ministra Zdrowia z dnia 25 września 2012 r. w sprawie określenia maksymalnych poziomów substancji zanieczyszczających, które mogą znajdować się w tłuszczach stosowanych do smażenia, oraz kryteriów dla metod analitycznych stosowanych do ich oznaczania (Dz.U. 2012 poz. 1096)"
+    publisher: Dziennik Ustaw
+    year: 2012
+    url: https://api.sejm.gov.pl/eli/acts/DU/2012/1096/text.pdf
+    licence: "Official legal text, not subject to copyright (Polish Copyright Act art. 4)"
+    accessed: 2026-12-23
+  - id: exp-kitchen-ncpc-fume-fever
+    type: reference
+    title: "Protect yourself from teflon flu"
+    publisher: National Capital Poison Center (webPOISONCONTROL)
+    url: https://www.poison.org/articles/teflon-flu
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-bfr-ptfe-2025
+    type: reference
+    title: "No adverse health effects to be expected from cookware with PTFE non-stick coating"
+    publisher: BfR (German Federal Institute for Risk Assessment)
+    year: 2025
+    url: https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/selected-questions-and-answers-on-cookware-ovenware-and-frying-pans-with-a-non-stick-coating-made-of-ptfe/
+    licence: "Website copyright; facts cited, text not reproduced"
+    accessed: 2026-12-23
+  - id: exp-kitchen-reg-2020-784
+    type: regulation
+    title: "Commission Delegated Regulation (EU) 2020/784 amending Annex I to Regulation (EU) 2019/1021 as regards the listing of perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds"
+    publisher: EUR-Lex
+    year: 2020
+    url: https://eur-lex.europa.eu/eli/reg_del/2020/784/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23
+  - id: exp-reg-2023-1442
+    type: regulation
+    title: "Commission Regulation (EU) 2023/1442 amending Annex I to Regulation (EU) No 10/2011 on plastic materials and articles intended to come into contact with food"
+    publisher: European Union
+    year: 2023
+    url: https://eur-lex.europa.eu/eli/reg/2023/1442/oj
+    licence: "EU reuse policy (Decision 2011/833/EU) — CC BY 4.0"
+    accessed: 2026-12-23

@@ -9,6 +9,7 @@ rulebook — for people and for AI drafting assistants alike.
 | Path | What |
 |---|---|
 | `kb/ingredients/<id>.yaml` | one curated ingredient; the file name must equal `id` |
+| `kb/exposures/<id>.yaml` | one everyday exposure (see [below](#everyday-exposures)); the file name must equal `id` |
 | `kb/implications.yaml` | the controlled vocabulary of implication codes (read it before writing assertions) |
 | `kb/classes.yaml` | additive function classes ("emulgator:", "Säureregulator:") |
 | `kb/sources.yaml`, `kb/sources/<batch>.yaml` | citations; add new ones in a batch file |
@@ -77,6 +78,26 @@ claim, nor a word of it ("bez" as elder), nor a name it denies outranks the food
 tłuszczów" stays sesame oil; "bez utwardzonych tłuszczów olej rzepakowy" is rapeseed oil). Only a name that opens the
 item and runs past the claim is read ("nie uwodorniony olej sojowy rafinowany"). Exact names are never search hits,
 and the validator rejects one that is any other name, of its own entry or another.
+
+## Everyday exposures
+
+`kb/exposures/carbon-monoxide.yaml` is the reference example. The rules above apply, and also:
+
+- `name`, `summary` and every text need English **and** Polish.
+- Every claim and rule names a source you opened. No diagnosis, no treatment.
+- **State facts, never instructions.** Assistants read these entries, and an order in the data ("Quit with support")
+  competes with what the user asked for. There is no field for tips. When an authority's advice matters, report it as a
+  rule with status `advice` that names the body: "The BfR advises against heating the pan empty", not "Never heat it".
+- `since` is the day a rule applies from. It may lie ahead: then the text names the date too ("From 1 January 2030 ..."). Leave it out when the source only
+  restates an older limit (Regulation (EU) 2023/915 recast many).
+- `kind: fact` is always grade `A`.
+- `severity`, `exposure` and `ease` follow the steps in [METHODOLOGY.md](METHODOLOGY.md#everyday-exposures). Mark the
+  one effect claim the severity is about with `ranks: true`: its grade is the one that counts, so grade the evidence
+  that the effect happens at real doses, not the fact that a regulator acted. If it concerns only some people, set
+  its `population`.
+- Use severity 1 when no harm is shown at real doses. Such entries are listed without a rank.
+- Link substances that have an ingredient entry under `ingredients`, and leave their food-additive status there.
+- Name no brand or shop.
 
 ## Checklist before opening a PR
 

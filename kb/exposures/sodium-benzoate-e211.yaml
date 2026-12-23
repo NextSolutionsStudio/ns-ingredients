@@ -1,0 +1,81 @@
+id: sodium-benzoate-e211
+category: drinks
+name:
+  en: Sodium benzoate (E 211) in drinks
+  pl: Benzoesan sodu (E 211) w napojach
+summary:
+  en: >-
+    A preservative used in acidic drinks and foods. EFSA found no sign of cancer or gene damage. Toddlers and children
+    who regularly have flavoured drinks with it can go over the EU daily limit, which means a smaller safety margin, not
+    shown harm. The WHO expert committee has since set a limit four times higher.
+  pl: >-
+    Konserwant kwaśnych napojów i produktów. EFSA nie znalazła oznak działania rakotwórczego ani uszkadzania genów. Małe
+    dzieci i dzieci, które regularnie piją napoje aromatyzowane z tym dodatkiem, mogą przekraczać unijny limit dzienny.
+    Oznacza to mniejszy margines bezpieczeństwa, a nie wykazaną szkodę. Komitet ekspertów WHO ustalił później limit
+    cztery razy wyższy.
+claims:
+  - topic: effect
+    certainty: no
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        EFSA (2016) found no concern about gene damage and no sign that benzoates cause cancer. Rats fed 500 mg per kg
+        of body weight a day over four generations, the highest dose tested, showed no adverse effect.
+      pl: >-
+        EFSA (2016) nie stwierdziła obaw o uszkadzanie genów ani oznak, że benzoesany powodują raka. U szczurów, które
+        przez cztery pokolenia dostawały 500 mg na kg masy ciała dziennie, czyli najwyższą badaną dawkę, nie było
+        niekorzystnych zmian.
+    sources: [{ id: exp-drinks-efsa-benzoates-2016, locator: "Abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [children]
+    note:
+      en: >-
+        The EFSA limit is 5 mg per kg a day, so 100 mg for a 20 kg child. EU drinks may contain up to 150 mg per
+        litre, so 0.7 litre can reach it. EFSA estimated that toddlers and children who regularly have the same
+        flavoured drinks could go over it. The WHO/FAO committee raised its own limit to 20 mg per kg in 2021.
+      pl: >-
+        Limit EFSA to 5 mg na kg masy ciała dziennie, czyli 100 mg u dziecka ważącego 20 kg. Napoje w UE mogą zawierać
+        do 150 mg na litr, więc wystarczy 0,7 litra. Według szacunków EFSA mogły go przekraczać małe dzieci i dzieci
+        regularnie pijące te same napoje smakowe. Komitet WHO/FAO podniósł swój limit w 2021 r. do 20 mg na kg.
+    sources:
+      - { id: exp-drinks-efsa-benzoates-2016, locator: "Abstract" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+      - { id: exp-drinks-jecfa-benzoates-2021, locator: "Evaluation year 2021" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    population: [children]
+    note:
+      en: >-
+        In a trial with 297 children, drinks with a mix of synthetic colours and sodium benzoate slightly increased
+        hyperactive behaviour in some groups. The colours and the benzoate were given together, so the trial cannot tell
+        which of them was responsible.
+      pl: >-
+        W badaniu z udziałem 297 dzieci napoje z mieszanką syntetycznych barwników i benzoesanu sodu w części grup
+        nieznacznie nasiliły nadpobudliwość. Barwniki i benzoesan podawano razem, więc nie wiadomo, co za to
+        odpowiadało.
+    sources: [{ id: mccann-2007, locator: "Abstract" }]
+priority:
+  severity: 1
+  exposure: 3
+  ease: 5
+  basis:
+    en: >-
+      No harm was shown at the amounts found in food; the open point is a thin margin for children who drink a lot of
+      these drinks. They are common, and the label shows the preservative.
+    pl: >-
+      Przy ilościach spotykanych w żywności nie wykazano szkody; otwartą kwestią jest mały margines u dzieci, które piją
+      dużo takich napojów. Są one powszechne, a konserwant widać na etykiecie.
+ingredients: [sodium-benzoate]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "Only the abstract of the EFSA 2016 opinion could be read (through OpenAlex)."
+  - "In the EFSA model carry-over from other foods could raise high intakes two to three times; left out for length."

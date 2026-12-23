@@ -1,0 +1,132 @@
+id: cadmium-cocoa-offal
+category: food
+name:
+  en: Cadmium in cereals, potatoes, cocoa and offal
+  pl: Kadm w zbożach, ziemniakach, kakao i podrobach
+summary:
+  en: >-
+    A metal that crops take up from soil and that stays in the kidneys for decades. High long-term exposure can impair
+    the kidneys and weaken bone. Average intake in the EU lies close to the tolerable level, mostly from bread and
+    potatoes; dark chocolate, cocoa and kidneys hold the higher concentrations.
+  pl: >-
+    Metal, który rośliny pobierają z gleby i który pozostaje w nerkach przez dziesiątki lat. Duże, wieloletnie narażenie
+    może pogarszać pracę nerek i osłabiać kości. Średnie spożycie w UE jest bliskie wartości tolerowanej, głównie z
+    pieczywa i ziemniaków; wyższe stężenia mają gorzka czekolada, kakao i nerki.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Cadmium enters soil from rock and volcanoes, metal smelting, phosphate fertilisers and sewage sludge. Plants
+        absorb it, and in animals it collects in the liver and kidneys. Cocoa from the volcanic soils of Central and
+        South America often holds more than cocoa from Africa or Asia.
+      pl: >-
+        Kadm trafia do gleby ze skał i wulkanów, z hutnictwa, nawozów fosforowych i osadów ściekowych. Rośliny go
+        pobierają, a u zwierząt gromadzi się w wątrobie i nerkach. Kakao z wulkanicznych gleb Ameryki Środkowej i
+        Południowej ma go często więcej niż kakao z Afryki lub Azji.
+    sources:
+      - { id: exp-food-bfr-cadmium, locator: "What is cadmium and how does it enter the food chain?" }
+      - { id: exp-food-ages-chocolate, locator: "Cadmium in chocolate" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Its half-life in the body is 10–30 years, and long exposure can impair kidney function. A meta-analysis of 31
+        studies linked higher cadmium to weaker kidney function, clearly for blood levels but not for dietary intake.
+        EFSA considers effects in any one person unlikely at today's intake.
+      pl: >-
+        Okres półtrwania w organizmie wynosi 10–30 lat, a długie narażenie może pogarszać pracę nerek. Metaanaliza 31
+        badań powiązała więcej kadmu ze słabszą pracą nerek: wyraźnie dla stężeń we krwi, ale nie dla spożycia z dietą.
+        EFSA uważa, że przy obecnym spożyciu skutki u pojedynczej osoby są mało prawdopodobne.
+    sources:
+      - { id: exp-food-bfr-cadmium, locator: "What are the potential health effects of cadmium exposure?" }
+      - { id: exp-food-doccioli-2024, locator: "Abstract" }
+      - { id: exp-food-efsa-metals, locator: "timeline entry on cadmium" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, children]
+    note:
+      en: >-
+        EFSA's tolerable weekly intake is 2.5 µg per kg of body weight. In 2009 it put average intake across Europe at
+        2.3 and high intake at 3.0, and up to 5.4 for vegetarians, who eat more cereals, nuts and pulses. Children can
+        exceed the value too.
+      pl: >-
+        Tolerowane tygodniowe pobranie według EFSA to 2,5 µg na kg masy ciała. W 2009 r. średnie spożycie w Europie
+        oszacowano na 2,3, a wysokie na 3,0; u wegetarian, którzy jedzą więcej zbóż, orzechów i strączków, do 5,4.
+        Przekroczyć tę wartość mogą też dzieci.
+    sources:
+      - { id: exp-food-efsa-cadmium-2009, locator: "paragraphs 1, 5 and 6" }
+      - { id: exp-food-efsa-metals, locator: "timeline entry on cadmium" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        Austrian tests from 2010–2018 found on average 0.03 mg/kg in milk chocolate, 0.15 in dark chocolate and 0.35 in
+        cocoa powder and cocoa mass. At that average, 30 g of dark chocolate every day gives about 32 µg a week, some
+        18% of the tolerable intake for a person of 70 kg.
+      pl: >-
+        W austriackich badaniach z lat 2010–2018 czekolada mleczna miała średnio 0,03 mg/kg, ciemna 0,15, a proszek i
+        miazga kakaowa 0,35. Przy takiej średniej 30 g ciemnej czekolady dziennie daje około 32 µg tygodniowo, czyli
+        mniej więcej 18% tolerowanego pobrania dla osoby ważącej 70 kg.
+    sources: [{ id: exp-food-ages-chocolate, locator: "table of cadmium content in chocolate and cocoa products" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Chocolate is not the main source. In German diet data grain products supply 40–50% of cadmium intake and
+        potatoes 13–15%, simply because people eat so much of them.
+      pl: >-
+        Czekolada nie jest głównym źródłem. Według niemieckich danych produkty zbożowe odpowiadają za 40–50% spożycia
+        kadmu, a ziemniaki za 13–15%, po prostu dlatego, że jemy ich tak dużo.
+    sources: [{ id: exp-food-bfr-cadmium, locator: "Which foods have particularly high cadmium concentrations…" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Maximum levels in mg/kg: chocolate with at least 50% cocoa solids 0.80, with less 0.30, milk chocolate under 30%
+        cocoa 0.10, cocoa powder 0.60; liver 0.50, kidney 1.0; most cereals 0.10, durum wheat 0.18, rice 0.15.
+      pl: >-
+        Najwyższe dopuszczalne poziomy w mg/kg: czekolada z co najmniej 50% suchej masy kakaowej 0,80, z mniejszą
+        zawartością 0,30, mleczna poniżej 30% kakao 0,10, kakao w proszku 0,60; wątroba 0,50, nerki 1,0; większość zbóż
+        0,10, pszenica durum 0,18, ryż 0,15.
+    source: exp-food-reg-2023-915
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The Federal Institute for Risk Assessment suggests offal from game no more than every two to three weeks, no
+        wild boar liver at all, and wild mushrooms at most 200–250 g a week when eaten regularly.
+      pl: >-
+        Federalny Instytut Oceny Ryzyka zaleca podroby z dziczyzny nie częściej niż co dwa–trzy tygodnie, wątroby z
+        dzika wcale, a grzyby leśne przy regularnym jedzeniu najwyżej 200–250 g tygodniowo.
+    source: exp-food-bfr-cadmium
+priority:
+  severity: 3
+  exposure: 4
+  ease: 2
+  basis:
+    en: >-
+      Long-term build-up may weaken the kidneys, though effects in one person are unlikely at usual intake. The main
+      sources are bread and potatoes, eaten daily and hard to replace.
+    pl: >-
+      Wieloletnie gromadzenie się może osłabiać nerki, choć przy zwykłym spożyciu skutki u jednej osoby są mało
+      prawdopodobne. Główne źródła to pieczywo i ziemniaki, jedzone codziennie i trudne do zastąpienia.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The 18% share for dark chocolate is a calculation from the Austrian average and EFSA's tolerable weekly intake (175 µg for 70 kg)."
+  - "The EU category for the 0.80 mg/kg level counts total dry cocoa solids; AGES groups dark chocolate from 41% cocoa."
+  - "US consumer tests of dark chocolate were not opened."

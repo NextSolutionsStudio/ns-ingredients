@@ -1,0 +1,117 @@
+id: damp-and-mould
+category: home
+name:
+  en: Damp and mould at home
+  pl: Wilgoć i pleśń w mieszkaniu
+summary:
+  en: >-
+    Moisture from condensation, leaks or cold walls lets mould and bacteria grow and shed spores into the air. People in damp
+    or mouldy buildings have up to 75% higher risk of respiratory symptoms and asthma. Children are the most sensitive. Removing the
+    moisture matters more than removing the stain.
+  pl: >-
+    Wilgoć ze skraplania pary, przecieków i zimnych ścian sprzyja rozwojowi pleśni i bakterii, które uwalniają do powietrza
+    zarodniki. U mieszkańców zawilgoconych lub zagrzybionych budynków ryzyko objawów oddechowych i astmy jest do 75% wyższe.
+    Najbardziej wrażliwe są dzieci. Ważniejsze od usunięcia plamy jest usunięcie wilgoci.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Condensation is one of the most common causes: steam from showers, cooking and drying laundry settles on cold
+        surfaces when it cannot escape. Leaks and building faults are the other route. In damp conditions hundreds of species
+        of fungi and bacteria can grow indoors.
+      pl: >-
+        Jedną z najczęstszych przyczyn jest skraplanie: para z prysznica, gotowania i suszenia prania osiada na zimnych
+        powierzchniach, gdy nie ma ujścia. Druga droga to przecieki i wady budynku. W wilgoci mogą się rozwijać setki
+        gatunków grzybów i bakterii.
+    sources:
+      - { id: exp-uk-damp-guidance, locator: "Addressing condensation" }
+      - { id: exp-who-damp-2009 }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    population: [general, children]
+    note:
+      en: >-
+        WHO's expert review found up to 75% higher risk of respiratory symptoms and asthma in damp or mouldy buildings. A 2011
+        review tied damp to new and worsening asthma, infections, allergic rhinitis and eczema; the evidence that it worsens
+        asthma in children was the strongest.
+      pl: >-
+        Przegląd ekspertów WHO wykazał do 75% wyższe ryzyko objawów oddechowych i astmy w wilgotnych lub zagrzybionych
+        budynkach. Przegląd z 2011 r. powiązał wilgoć z powstawaniem i zaostrzaniem astmy, zakażeniami, alergicznym nieżytem
+        nosa i egzemą; najmocniejsze są dowody, że nasila astmę u dzieci.
+    sources:
+      - { id: exp-who-damp-2009 }
+      - { id: exp-mendell-2011-damp, locator: "abstract" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [children]
+    note:
+      en: >-
+        Across 30 studies in high-income countries, children living with damp had more respiratory infections (OR 1.28, 95% CI
+        1.08-1.53). Most of the studies were cross-sectional and of poor or fair quality.
+      pl: >-
+        W 30 badaniach z krajów o wysokich dochodach dzieci mieszkające w wilgoci częściej miały zakażenia dróg oddechowych
+        (OR 1,28; 95% CI 1,08–1,53). Większość badań miała charakter przekrojowy oraz słabą lub przeciętną jakość.
+    sources: [{ id: exp-groot-2023-damp, locator: "abstract" }]
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        WHO estimated in 2009 that 20-30% of households in many EU countries have damp problems, and that 13% of childhood
+        asthma in the developed countries of its European Region could be due to damp housing.
+      pl: >-
+        WHO szacowała w 2009 r., że problem wilgoci ma 20–30% gospodarstw domowych w wielu krajach UE, a w rozwiniętych
+        krajach Regionu Europejskiego WHO z zawilgoceniem mieszkań może się wiązać 13% przypadków astmy u dzieci.
+    sources: [{ id: exp-who-damp-2009 }]
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        Knowing which mould it is, or how many spores there are, adds little. Visible damp or mould predicts ill
+        health; measuring particular microbes does not yet help to decide what to do.
+      pl: >-
+        Gatunek pleśni i liczba zarodników niewiele mówią. Z pogorszeniem zdrowia wiąże się widoczna wilgoć lub pleśń,
+        a pomiary konkretnych drobnoustrojów na razie nie pomagają zdecydować, co robić.
+    sources: [{ id: exp-mendell-2011-damp, locator: "abstract, Conclusions" }]
+rules:
+  - jurisdiction: UK
+    status: restricted
+    scope:
+      en: social landlords in England
+      pl: społeczni wynajmujący w Anglii
+    detail:
+      en: >-
+        The landlord must investigate a potential significant damp or mould hazard within 10 working days and do the safety
+        work within 5 working days after that. Emergency hazards: within 24 hours.
+      pl: >-
+        Wynajmujący musi zbadać potencjalnie poważny problem wilgoci lub pleśni w ciągu 10 dni roboczych, a prace
+        zabezpieczające wykonać w ciągu 5 kolejnych. W sytuacjach nagłych ma na to 24 godziny.
+    since: "2025-10-27"
+    source: exp-uk-awaabs-law-2026
+priority:
+  severity: 3
+  exposure: 3
+  ease: 3
+  basis:
+    en: >-
+      Damp raises the risk of asthma and respiratory symptoms, mostly in children, and is common in EU homes. Airing and
+      drying help at once, but a cold wall or a leak needs repair.
+    pl: >-
+      Wilgoć zwiększa ryzyko astmy i objawów oddechowych, głównie u dzieci, i jest częsta w mieszkaniach w UE. Wietrzenie
+      i osuszanie pomagają od razu, ale zimna ściana lub przeciek wymagają naprawy.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "WHO guidance is described in the claims because the rules list has no code for WHO."
+  - "No Polish figure for the share of damp homes was found on an opened page, and no Polish rule was opened."

@@ -1,0 +1,134 @@
+id: formaldehyde-easy-care-finishes
+category: clothing
+name:
+  en: Formaldehyde in non-iron and easy-care fabrics
+  pl: "Formaldehyd w tkaninach, których nie trzeba prasować"
+summary:
+  en: >-
+    Resins that keep cotton and viscose from creasing can release a little formaldehyde. It can trigger a contact
+    allergy, but at today's levels in clothes that is rare. A cancer risk from wearing them is not expected.
+  pl: >-
+    Żywice, dzięki którym bawełna i wiskoza się nie gniotą, mogą uwalniać trochę formaldehydu. Może on wywołać alergię
+    kontaktową, ale przy dzisiejszych ilościach w ubraniach zdarza się to rzadko. Nie oczekuje się, by noszenie takich
+    ubrań zwiększało ryzyko raka.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Formaldehyde is used to make crosslinking resins that stop creasing and shrinking. They go mainly on cotton,
+        viscose and their blends with synthetics, and can make up as much as 8% of the fabric's weight. Depending on
+        how stable they are, washing and wearing release some formaldehyde.
+      pl: >-
+        Z formaldehydu robi się żywice sieciujące, które zapobiegają gnieceniu i kurczeniu. Stosuje się je głównie na
+        bawełnie, wiskozie i ich mieszankach z włóknami syntetycznymi, a ich udział sięga 8% masy tkaniny. Zależnie od
+        ich trwałości pranie i noszenie uwalniają trochę formaldehydu.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "section 3.1" }
+      - { id: exp-textiles-bfr-faq-2026, locator: "Formaldehyd" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Early finishes caused many cases of allergic rash in the 1950s and 1960s. A 2010 review concluded that most
+        clothes now contain too little formaldehyde to set off a rash in any but the most sensitive people, and that
+        no recent case had been proven to come from clothes. The BfR calls such reactions rare exceptions.
+      pl: >-
+        Dawne apretury wywołały w latach 50. i 60. XX w. wiele przypadków wysypki alergicznej. Według przeglądu z 2010
+        r. większość ubrań zawiera dziś za mało formaldehydu, by wywołać wysypkę u kogokolwiek poza najbardziej
+        wrażliwymi, a związku nowszych przypadków z ubraniami nie udowodniono. BfR nazywa takie reakcje rzadkimi
+        wyjątkami.
+    sources:
+      - { id: exp-de-groot-durable-press-2010, locator: "abstract" }
+      - { id: exp-textiles-bfr-faq-2026, locator: "Formaldehyd" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The EU limit for clothes is 75 mg/kg. In 2025 the Polish Trade Inspection sent 131 batches of clothes, bedding
+        and baby textiles for formaldehyde tests, and all of them met it (our count from the published list).
+      pl: >-
+        Limit UE dla odzieży to 75 mg/kg. W 2025 r. Inspekcja Handlowa zbadała na formaldehyd 131 partii ubrań,
+        pościeli i tekstyliów dla niemowląt i wszystkie go spełniły (nasze zliczenie z opublikowanego wykazu).
+    sources:
+      - { id: exp-reg-2018-1513, locator: "Appendix 12" }
+      - { id: exp-uokik-chemistry-list-2025, locator: "rows \"formaldehyd\"" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Formaldehyde is classed as a carcinogen, but the BfR says this cannot be carried over to clothes: it does not
+        pass through the skin into the body and only traces reach the air. It expects no higher cancer risk from such
+        textiles.
+      pl: >-
+        Formaldehyd jest sklasyfikowany jako rakotwórczy, ale według BfR nie można tego przenosić na ubrania: nie
+        przenika przez skórę do organizmu, a do powietrza trafiają tylko śladowe ilości. Instytut nie spodziewa się
+        większego ryzyka raka z powodu takich tekstyliów.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Formaldehyd" }
+      - { id: exp-textiles-ec-roadmap-2026, locator: "Table 1, row 10" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "Clothing, footwear and textiles in similar contact with skin"
+      pl: "Odzież, obuwie i tekstylia o podobnym kontakcie ze skórą"
+    detail:
+      en: >-
+        May not be sold with 75 mg/kg or more.
+      pl: >-
+        Nie wolno ich sprzedawać, jeśli zawierają 75 mg/kg lub więcej.
+    since: "2020-11-01"
+    source: exp-reg-2018-1513
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: "Jackets, coats and upholstery"
+      pl: "Kurtki, płaszcze i tapicerka"
+    detail:
+      en: >-
+        The same threshold of 75 mg/kg. Until then it was 300 mg/kg.
+      pl: >-
+        Ten sam próg 75 mg/kg. Wcześniej wynosił 300 mg/kg.
+    since: "2023-11-01"
+    source: exp-reg-2018-1513
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Articles the clothing limit does not cover
+      pl: "Wyroby, których nie obejmuje limit dla odzieży"
+    detail:
+      en: >-
+        They may release at most 0.080 mg of formaldehyde per m³ of air in a test chamber. For furniture and
+        wood-based items the limit is 0.062 mg.
+      pl: >-
+        W komorze badawczej mogą uwalniać najwyżej 0,080 mg formaldehydu na m³ powietrza. Dla mebli i wyrobów
+        drewnopochodnych limit wynosi 0,062 mg.
+    since: "2026-08-06"
+    source: exp-reg-2023-1464
+priority:
+  severity: 2
+  exposure: 1
+  ease: 4
+  basis:
+    en: >-
+      The effect is an allergy in a small minority. Levels in clothes are now mostly too low to set it off, and every
+      batch in the Polish tests met the limit. Washing and skipping non-iron fabrics are easy.
+    pl: >-
+      Skutkiem jest alergia u niewielkiej mniejszości. Ilości w ubraniach są dziś przeważnie za małe, by ją wywołać, a
+      w polskich badaniach wszystkie partie spełniły limit. Pranie i rezygnacja z tkanin „bez prasowania” są łatwe.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "REACH entry 77 (0.080 mg/m³) excludes articles to which entry 72 applies, so it does not add a second limit for clothes; the BfR FAQ words this more broadly."
+  - "The German label for more than 0.15% free formaldehyde (BfR 2012) is left out: the EU limit is now twenty times lower and its current status was not checked."

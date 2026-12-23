@@ -1,0 +1,130 @@
+id: formaldehyde-furniture-panels
+category: home
+name:
+  en: Formaldehyde from new furniture and wood-based panels
+  pl: Formaldehyd z nowych mebli i płyt drewnopochodnych
+summary:
+  en: >-
+    A gas given off by the glues that bind chipboard, MDF and plywood, most when the product is new. It irritates the eyes and
+    airways, and the EU classes it as a cancer-causing substance (category 1B). Typical European homes are well
+    below the WHO guideline; new houses have more.
+  pl: >-
+    Gaz uwalniany z klejów, którymi spaja się płyty wiórowe, MDF i sklejkę, najsilniej z nowych wyrobów. Podrażnia oczy
+    i drogi oddechowe, a w UE jest sklasyfikowany jako substancja rakotwórcza (kategoria 1B). W typowych mieszkaniach
+    w Europie stężenie jest wyraźnie poniżej zalecenia WHO; w nowych domach bywa wyższe.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Formaldehyde resins are mainly used to bind wood particles into panels. In newly built homes such panels and furniture
+        are the main source in indoor air. The emission falls with time as the leftover gas escapes.
+      pl: >-
+        Żywice formaldehydowe służą głównie do spajania cząstek drewna w płytach. W nowych domach takie płyty i meble są
+        głównym źródłem formaldehydu w powietrzu. Z czasem emisja maleje, bo resztki gazu się ulatniają.
+    sources: [{ id: exp-reg-2023-1464, locator: "recitals 2, 27 and 33" }]
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        In people the most sensitive effect of breathing it is irritation of the eyes and upper airways. The EU also classes it
+        as carcinogenic (1B) and as a skin sensitiser. The cancer concerned is that of the nasopharynx, the upper throat behind the nose.
+      pl: >-
+        U ludzi najwcześniejszym skutkiem wdychania jest podrażnienie oczu i górnych dróg oddechowych. W UE formaldehyd
+        sklasyfikowano też jako rakotwórczy (1B) i uczulający skórę. Chodzi o raka nosogardła.
+    sources: [{ id: exp-reg-2023-1464, locator: "recitals 1, 5 and 13" }]
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: B
+    population: [children]
+    note:
+      en: >-
+        A meta-analysis of 13 observational papers found about 10% higher odds of asthma in children for every extra 10 µg/m³
+        (OR 1.10, 95% CI 1.00-1.21).
+      pl: >-
+        Metaanaliza 13 prac obserwacyjnych wykazała, że na każde dodatkowe 10 µg/m³ szanse astmy u dzieci są o około 10%
+        większe (OR 1,10; 95% CI 1,00–1,21).
+    sources: [{ id: exp-yu-2020-formaldehyde-asthma, locator: "abstract" }]
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        In European homes the median is about 23 µg/m³ and 95% are below about 59; in new prefabricated houses in Germany the
+        median was 38. The WHO guideline is 100 µg/m³ over 30 minutes. For long-term exposure ECHA's risk committee set
+        50 µg/m³.
+      pl: >-
+        W europejskich mieszkaniach mediana wynosi około 23 µg/m³, a 95% wyników jest poniżej około 59; w nowych domach
+        prefabrykowanych w Niemczech mediana wynosiła 38. Zalecenie WHO to 100 µg/m³ w ciągu 30 minut. Dla długiego narażenia
+        komitet ds. ryzyka ECHA przyjął 50 µg/m³.
+    sources:
+      - { id: exp-salthammer-2019-formaldehyde, locator: "Figs 4 and 5" }
+      - { id: exp-reg-2023-1464, locator: "recitals 5 and 9" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The new EU limit is not a zero-risk line. The risk committee asked for 0.05 mg/m³; the Commission chose 0.062 for
+        furniture, weighing health against cost. Second-hand furniture is outside the limit.
+      pl: >-
+        Nowy limit UE nie oznacza zerowego ryzyka. Komitet ds. ryzyka chciał 0,05 mg/m³, a Komisja przyjęła dla mebli 0,062,
+        ważąc zdrowie i koszty. Meble używane nie są nim objęte.
+    sources: [{ id: exp-reg-2023-1464, locator: "recitals 9, 24-26 and 29; Annex, entry 77(1)(j)" }]
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        In a test chamber, new furniture and wood-based articles may release at most 0.062 mg/m³ and other articles 0.080 mg/m³.
+      pl: >-
+        W komorze testowej nowe meble i wyroby drewnopochodne mogą dawać stężenie najwyżej 0,062 mg/m³, a inne wyroby
+        0,080 mg/m³.
+    since: "2026-08-06"
+    source: exp-reg-2023-1464
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: interiors of new road vehicles
+      pl: wnętrza nowych pojazdów drogowych
+    detail:
+      en: >-
+        From 6 August 2027 the level inside the vehicle may not exceed 0.062 mg/m³.
+      pl: >-
+        Od 6 sierpnia 2027 r. stężenie we wnętrzu pojazdu nie może przekraczać 0,062 mg/m³.
+    since: "2027-08-06"
+    source: exp-reg-2023-1464
+  - jurisdiction: US
+    status: restricted
+    detail:
+      en: >-
+        Hardwood plywood, MDF and particleboard, and products made with them, must be certified to federal emission standards.
+      pl: >-
+        Sklejka liściasta, MDF i płyta wiórowa oraz wyroby z nich muszą mieć certyfikat zgodności z federalnymi normami emisji.
+    since: "2018-06-01"
+    source: exp-epa-composite-wood
+priority:
+  severity: 2
+  exposure: 4
+  ease: 3
+  basis:
+    en: >-
+      At home levels the effect to expect is irritation; most European homes stay below the WHO guideline. Panels and furniture
+      are in nearly every home. Airing helps, but the source stays in the room.
+    pl: >-
+      Przy stężeniach domowych można się spodziewać podrażnień; większość mieszkań w Europie jest poniżej zalecenia WHO. Płyty
+      i meble są niemal w każdym domu. Wietrzenie pomaga, ale źródło zostaje w pokoju.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The home levels are a modelled distribution based on a literature survey; no Polish measurements were found."
+  - "The meaning of panel labels such as E1 was not checked."

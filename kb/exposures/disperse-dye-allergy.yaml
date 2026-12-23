@@ -1,0 +1,134 @@
+id: disperse-dye-allergy
+category: clothing
+name:
+  en: Disperse dyes and skin allergy
+  pl: Barwniki zawiesinowe (dyspersyjne) a alergia skórna
+summary:
+  en: >-
+    Dyes used on polyester, acetate and nylon. A few of them can cause an itchy contact rash, mostly where tight
+    clothes meet sweat. Estimates of how many people have it differ widely, from under 0.1% to about 1%.
+  pl: >-
+    Barwniki do poliestru, acetatu i nylonu. Kilka z nich może wywołać swędzącą wysypkę kontaktową, głównie tam, gdzie
+    obcisłe ubranie styka się z potem. Szacunki, ilu osób to dotyczy, bardzo się różnią: od poniżej 0,1% do około 1%.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Disperse dyes dissolve in chemical fibres instead of bonding to them. Polyester is dyed at 130 °C, or at 95 °C
+        with solvents called carriers. Poor dyeing leaves loose dye and carrier that can reach the skin. Better
+        methods mean that polyester now usually releases much less dye.
+      pl: >-
+        Barwniki zawiesinowe rozpuszczają się we włóknie chemicznym, zamiast się z nim wiązać. Poliester barwi się w
+        130 °C albo w 95 °C z rozpuszczalnikami, tzw. nośnikami. Po złym barwieniu zostaje luźny barwnik i nośnik,
+        które mogą trafić na skórę. Dzięki lepszym metodom poliester uwalnia dziś zwykle znacznie mniej barwnika.
+    sources:
+      - { id: exp-textiles-bfr-2012, locator: "sections 3.5 and 4" }
+      - { id: exp-textiles-bfr-faq-2026, locator: "health risks of textiles" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: C
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        The rash is allergic contact dermatitis. In Spain 3.3% of 6,128 patients patch-tested in 2019–2022 reacted to
+        the textile dye mix, and for about a third of them the allergy mattered at the time. These were people tested
+        for skin problems, not the general public. A review of 54 studies found Blue 106, Blue 124 and Orange 3 the
+        most frequent.
+      pl: >-
+        Ta wysypka to alergiczne kontaktowe zapalenie skóry. W Hiszpanii na mieszankę barwników tekstylnych
+        zareagowało 3,3% z 6128 pacjentów, którym w latach 2019–2022 zrobiono testy płatkowe, a u około jednej
+        trzeciej z nich alergia miała bieżące znaczenie. Byli to pacjenci badani z powodu zmian skórnych, a nie ogół
+        ludzi. Według przeglądu 54 badań najczęściej uczulały Blue 106, Blue 124 i Orange 3.
+    sources:
+      - { id: exp-hernandez-textile-dyes-2024, locator: "abstract" }
+      - { id: exp-malinauskiene-disperse-2013, locator: "abstract" }
+  - topic: dose
+    certainty: maybe
+    kind: estimate
+    grade: C
+    note:
+      en: >-
+        How common it is remains disputed. The dossier behind a planned EU restriction put textile allergy at 0.8–1.0%
+        of people; the German institute BfR calculated 0.008–0.07% in 2026. The risk rises when dye bleeds with sweat,
+        clothes are tight, or the skin is already damaged.
+      pl: >-
+        Nie ma zgody, jak często to występuje. Autorzy wniosku o ograniczenie w UE ocenili alergię na tekstylia na
+        0,8–1,0% ludzi, a niemiecki instytut BfR wyliczył w 2026 r. 0,008–0,07%. Ryzyko rośnie, gdy barwnik puszcza
+        pod wpływem potu, ubranie przylega do ciała lub skóra jest już uszkodzona.
+    sources:
+      - { id: exp-pirow-textile-allergy-2026, locator: "abstract" }
+      - { id: exp-textiles-bfr-allergy-2026 }
+      - { id: exp-textiles-bfr-2012, locator: "section 10" }
+  - topic: misconception
+    certainty: no
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        It is not as simple as polyester bad, cotton good. In early results of a BfR project, polyester released
+        hardly any dye and most cotton samples very little, while a few fabrics high in cotton released more.
+      pl: >-
+        To nie jest prosty podział na zły poliester i dobrą bawełnę. We wstępnych wynikach projektu BfR poliester
+        prawie nie uwalniał barwnika, większość próbek bawełny uwalniała go bardzo mało, a pojedyncze tkaniny z dużym
+        udziałem bawełny więcej.
+    sources:
+      - { id: exp-textiles-bfr-faq-2026, locator: "Azofarbstoffe, research project" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    scope:
+      en: Disperse Blue 1
+      pl: Barwnik Disperse Blue 1
+    detail:
+      en: >-
+        Clothing, footwear and textiles in similar contact with skin may not be sold with 50 mg/kg or more. The rule
+        covers substances that can cause cancer, damage genes or impair reproduction, not allergens.
+      pl: >-
+        Odzieży, obuwia i tekstyliów o podobnym kontakcie ze skórą nie wolno sprzedawać, jeśli zawierają 50 mg/kg lub
+        więcej. Przepis dotyczy substancji rakotwórczych, uszkadzających geny lub zaburzających rozrodczość, a nie
+        alergenów.
+    since: "2020-11-01"
+    source: exp-reg-2018-1513
+  - jurisdiction: EU
+    status: proposed
+    detail:
+      en: >-
+        A limit on skin sensitisers, irritants and corrosive substances in textiles, leather, hides and fur is
+        planned. In July 2026 the Commission was still preparing the first draft.
+      pl: >-
+        Planowane jest ograniczenie substancji uczulających, drażniących i żrących w tekstyliach, skórze i futrach. W
+        lipcu 2026 r. Komisja wciąż przygotowywała pierwszy projekt.
+    source: exp-textiles-ec-roadmap-2026
+  - jurisdiction: DE
+    status: advice
+    detail:
+      en: >-
+        The BfR says eight disperse dyes should no longer be used in textiles: Blue 1, 35, 106 and 124, Yellow 3,
+        Orange 3 and 37/76, and Red 1.
+      pl: >-
+        Według BfR ośmiu barwników zawiesinowych nie powinno się już stosować w tekstyliach: Blue 1, 35, 106 i 124,
+        Yellow 3, Orange 3 i 37/76 oraz Red 1.
+    since: "2012"
+    source: exp-textiles-bfr-2012
+priority:
+  severity: 2
+  exposure: 2
+  ease: 3
+  basis:
+    en: >-
+      An allergy lasts, but it affects a minority. Clothes with these dyes are common, while a release large enough to
+      matter is not, and the estimates of how many people react disagree. Washing and better-dyed clothes help only in
+      part.
+    pl: >-
+      Alergia jest trwała, ale dotyczy mniejszości. Ubrania z takimi barwnikami są powszechne, lecz rzadko uwalniają
+      ich tyle, by miało to znaczenie, a szacunki liczby uczulonych są rozbieżne. Pranie i lepiej barwione ubrania
+      pomagają tylko częściowo.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The ECHA committee opinions of 2020 on the sensitiser restriction were not opened; the 0.8-1.0% figure is quoted from the BfR authors' paper that criticises it."

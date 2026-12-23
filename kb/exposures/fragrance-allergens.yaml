@@ -1,0 +1,131 @@
+id: fragrance-allergens
+category: personal_care
+name:
+  en: "Fragrance allergens in cosmetics, and the lilial ban"
+  pl: "Alergeny zapachowe w kosmetykach i zakaz lilialu"
+summary:
+  en: >-
+    Perfume mixes in cosmetics and household products can cause a contact allergy that lasts for life. It concerns a
+    minority: about 2% of adults in a five-country European study. Labels in the EU must name more fragrance allergens
+    from mid-2026. Lilial, once a common scent, has been banned since 2022.
+  pl: >-
+    Mieszanki zapachowe w kosmetykach i chemii domowej mogą wywołać alergię kontaktową na całe życie. Dotyczy to
+    mniejszości: około 2% dorosłych w badaniu z pięciu krajów Europy. Od połowy 2026 r. etykiety w UE muszą wymieniać
+    więcej alergenów zapachowych. Lilial, niegdyś częsty składnik zapachów, jest zakazany od 2022 r.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Fragrances are added to perfumes, creams, shampoos and deodorants, and also to detergents and fabric
+        softeners. A label may show the mix only as "parfum" or "aroma". Some fragrance substances turn into allergens
+        on contact with air or in the skin.
+      pl: >-
+        Substancje zapachowe dodaje się do perfum, kremów, szamponów i dezodorantów, a także do środków piorących i
+        płynów do płukania. Na etykiecie mieszanka może widnieć tylko jako „parfum” lub „aroma”. Część substancji
+        zmienia się w alergeny w kontakcie z powietrzem lub w skórze.
+    sources:
+      - { id: exp-body-water-reg-2023-1545, locator: "recitals 1, 5 and 7" }
+      - { id: exp-body-water-ec-fragrance-allergens, locator: "introduction" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    ranks: true
+    note:
+      en: >-
+        Once a person is sensitised, a small amount can bring on eczema. Pooled patch tests of the general population
+        found 3.5% reacting to a standard fragrance mix. A study in five European countries put fragrance allergy with
+        skin symptoms at 1.9% of adults, about twice as common in women.
+      pl: >-
+        Po uczuleniu nawet niewielka ilość może wywołać wyprysk. W zebranych testach płatkowych populacji ogólnej na
+        standardową mieszankę zapachową reagowało 3,5% osób. W badaniu z pięciu krajów Europy alergię zapachową z
+        objawami skórnymi miało 1,9% dorosłych, kobiety około dwa razy częściej.
+    sources:
+      - { id: exp-body-water-alinaghi-2019, locator: "abstract" }
+      - { id: exp-diepgen-2015-fragrance, locator: "abstract" }
+      - { id: exp-body-water-reg-2023-1545, locator: "recital 2" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        An allergen on the EU list must be named on the label above 0.001% in products left on the skin and above
+        0.01% in products rinsed off. The thresholds inform people who already have an allergy; reactions can occur
+        below the levels allowed in products.
+      pl: >-
+        Alergen z listy UE trzeba wymienić na etykiecie powyżej 0,001% w produktach pozostających na skórze i powyżej
+        0,01% w spłukiwanych. Progi służą osobom już uczulonym; reakcja może wystąpić także poniżej stężeń dozwolonych
+        w produktach.
+    sources:
+      - { id: exp-body-water-reg-2023-1545, locator: "recitals 4 and 7" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        The lilial ban is not proof that people were hurt by ordinary use. EU law bars from cosmetics any substance
+        classed as able to cause cancer, damage genes or affect reproduction, unless an exemption is granted, and
+        nobody asked for one for lilial.
+      pl: >-
+        Zakaz lilialu nie dowodzi, że zwykłe używanie komuś zaszkodziło. Prawo UE wyklucza z kosmetyków każdą
+        substancję sklasyfikowaną jako rakotwórcza, mutagenna lub działająca na rozrodczość, chyba że przyznano
+        wyjątek, a o wyjątek dla lilialu nikt nie wystąpił.
+    sources:
+      - { id: exp-body-water-reg-2021-1902, locator: "recitals 2, 3 and 9" }
+rules:
+  - jurisdiction: EU
+    status: warning_label
+    detail:
+      en: >-
+        56 more fragrance allergens must be named individually in the ingredient list above the thresholds. Older
+        stock may be sold until 31 July 2028.
+      pl: >-
+        Kolejne 56 alergenów zapachowych trzeba wymieniać z nazwy w składzie powyżej progów. Starsze zapasy można
+        sprzedawać do 31 lipca 2028 r.
+    since: "2026-08-01"
+    source: exp-body-water-reg-2023-1545
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "lilial (butylphenyl methylpropional)"
+      pl: "lilial (butylphenyl methylpropional)"
+    detail:
+      en: >-
+        Not allowed in any cosmetic.
+      pl: >-
+        Niedozwolony w żadnym kosmetyku.
+    since: "2022-03-01"
+    source: exp-body-water-reg-2021-1902
+  - jurisdiction: US-CA
+    status: banned
+    scope:
+      en: "lilial (listed as lily aldehyde)"
+      pl: "lilial (na liście jako lily aldehyde)"
+    detail:
+      en: >-
+        From 1 January 2027 cosmetics with intentionally added lilial may not be made or sold.
+      pl: >-
+        Od 1 stycznia 2027 r. nie wolno produkować ani sprzedawać kosmetyków z celowo dodanym lilialem.
+    since: "2027-01-01"
+    source: exp-body-water-ca-hsc-108980
+priority:
+  severity: 2
+  exposure: 5
+  ease: 3
+  basis:
+    en: >-
+      The allergy lasts for life but affects a minority, about 2% of adults. Scented products are met every day.
+      Fragrance-free choices remove part of it; detergents and other people's perfume remain.
+    pl: >-
+      Alergia zostaje na całe życie, ale dotyczy mniejszości, około 2% dorosłych. Z produktami zapachowymi stykamy się
+      codziennie. Wybór bezzapachowych usuwa część narażenia; zostają środki piorące i cudze perfumy.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The regulation lets products that do not comply be placed on the market until 31 July 2026, so the labelling rule is dated from the next day."
+  - "The studies behind the classification of lilial were not opened. The law firm page is cited only for the ingredient name and the end of sales."

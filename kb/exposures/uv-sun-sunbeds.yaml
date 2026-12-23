@@ -1,0 +1,143 @@
+id: uv-sun-sunbeds
+category: personal_care
+name:
+  en: "UV from the sun and sunbeds"
+  pl: "Promieniowanie UV ze słońca i solarium"
+summary:
+  en: >-
+    Ultraviolet radiation damages skin and is the main cause of skin cancer, including melanoma. Fair-skinned people,
+    children and outdoor workers are most at risk. Protection matters once the UV index reaches 3. Sunbeds add an
+    unnecessary dose of the same radiation; in Poland they are closed to under-18s.
+  pl: >-
+    Promieniowanie ultrafioletowe uszkadza skórę i jest główną przyczyną raka skóry, w tym czerniaka. Najbardziej
+    narażone są osoby o jasnej karnacji, dzieci i pracujący na dworze. Ochrona jest potrzebna, gdy indeks UV sięga 3.
+    Solarium to zbędna dawka tego samego promieniowania; w Polsce nie wolno go udostępniać osobom poniżej 18 lat.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Everyone gets UV from the sun. It is stronger around midday, in summer, closer to the equator and at altitude,
+        and water, sand and fresh snow reflect it. Cloud does not reliably block it. Sunbeds are built to give off UV.
+      pl: >-
+        Promieniowanie UV ze słońca dociera do każdego. Jest silniejsze w południe, latem, bliżej równika i w górach,
+        a woda, piasek i świeży śnieg je odbijają. Chmury nie zawsze je zatrzymują. Solaria są zbudowane po to, by
+        emitować UV.
+    sources:
+      - { id: exp-body-water-who-uv, locator: "Overview" }
+      - { id: exp-body-water-ecac-sun, locator: "Działania; section on sunbeds" }
+  - topic: effect
+    certainty: yes
+    kind: fact
+    grade: A
+    ranks: true
+    note:
+      en: >-
+        UV causes melanoma and other skin cancers, ages the skin early and contributes to cataract. WHO attributes
+        about 325,000 melanomas and 121,000 skin cancer deaths worldwide in 2020 to too much UV. In the EU melanoma
+        killed 16,743 people in 2022.
+      pl: >-
+        UV wywołuje czerniaka i inne nowotwory skóry, przyspiesza starzenie się skóry i przyczynia się do zaćmy. WHO
+        przypisuje nadmiarowi UV około 325 000 czerniaków i 121 000 zgonów z powodu raka skóry na świecie w 2020 r. W
+        UE czerniak spowodował w 2022 r. 16 743 zgony.
+    sources:
+      - { id: exp-body-water-who-uv, locator: "Health effects" }
+      - { id: exp-body-water-ecac-sun, locator: "Promieniowanie ultrafioletowe (UV) a nowotwór" }
+  - topic: effect
+    certainty: yes
+    kind: estimate
+    grade: B
+    note:
+      en: >-
+        People who have used sunbeds get melanoma about 27% more often than those who never did (36 studies pooled).
+        For those who started at 20 or younger the figure is about 47%.
+      pl: >-
+        Osoby, które korzystały z solarium, chorują na czerniaka o około 27% częściej niż te, które nigdy tego nie
+        robiły (łącznie 36 badań). U osób, które zaczęły w wieku 20 lat lub wcześniej, jest to około 47%.
+    sources:
+      - { id: exp-body-water-an-2021, locator: "abstract" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Protection for skin and eyes is advised from a UV index of 3, and staying out of the midday sun from 8. A
+        little sun has a benefit: it lets skin make vitamin D.
+      pl: >-
+        Ochronę skóry i oczu zaleca się od indeksu UV 3, a unikanie słońca w południe od 8. Niewielka ilość słońca ma
+        też zaletę: umożliwia wytwarzanie witaminy D w skórze.
+    sources:
+      - { id: exp-body-water-who-uv, locator: "Key facts; Vitamin D production" }
+      - { id: exp-body-water-ecac-sun, locator: "Rysunek 1" }
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        A sunbed tan does not prepare skin for the sun, and sunbeds are not a sensible way to get vitamin D. Sunscreen
+        is advised for skin that clothing cannot cover, not as a way to stay out longer.
+      pl: >-
+        Opalenizna z solarium nie przygotowuje skóry na słońce, a solarium nie jest rozsądnym sposobem na witaminę D.
+        Krem z filtrem zaleca się na skórę, której nie da się zakryć, a nie po to, by dłużej przebywać na słońcu.
+    sources:
+      - { id: exp-body-water-ecac-sun, locator: "section on sunbeds" }
+      - { id: exp-body-water-who-uv, locator: "Protective measures" }
+rules:
+  - jurisdiction: EU
+    status: advice
+    detail:
+      en: >-
+        The European Code Against Cancer, 5th edition, advises against too much sun, especially for children, and
+        against any use of sunbeds. It recommends sun protection.
+      pl: >-
+        Europejski kodeks walki z rakiem, wydanie piąte, odradza nadmiar słońca, szczególnie u dzieci, i jakiekolwiek
+        korzystanie z solarium. Zaleca ochronę przed słońcem.
+    since: "2025"
+    source: exp-body-water-ecac-sun
+  - jurisdiction: PL
+    status: banned
+    scope:
+      en: "sunbeds for under-18s"
+      pl: "solarium dla osób poniżej 18 lat"
+    detail:
+      en: >-
+        Businesses may not let anyone under 18 use a sunbed; staff may ask for ID. Fines run from 1,000 to 50,000 PLN.
+      pl: >-
+        Nie wolno udostępniać solarium osobom poniżej 18 lat; personel może poprosić o dokument. Kara wynosi od 1000
+        do 50 000 zł.
+    since: "2018-02-16"
+    source: exp-body-water-dzu-2017-2111
+  - jurisdiction: PL
+    status: warning_label
+    scope:
+      en: "sunbed salons"
+      pl: "salony z solarium"
+    detail:
+      en: >-
+        Salons must display a notice on the risks of sunbed use. Advertising and promoting sunbeds is banned.
+      pl: >-
+        W salonie musi wisieć informacja o ryzyku związanym z korzystaniem z solarium. Reklama i promocja solariów są
+        zakazane.
+    since: "2018-02-16"
+    source: exp-body-water-dzu-2017-2111
+priority:
+  severity: 4
+  exposure: 4
+  ease: 4
+  basis:
+    en: >-
+      UV is a proven cause of melanoma and other skin cancers, and everyone gets some from the sun, most of all in
+      summer. Skipping sunbeds, shade and clothing remove much of the avoidable dose.
+    pl: >-
+      UV to potwierdzona przyczyna czerniaka i innych nowotworów skóry, a słońce dociera do każdego, najmocniej latem.
+      Rezygnacja z solarium, cień i ubranie usuwają dużą część zbędnej dawki.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The European Code factsheet gives a 59% higher melanoma risk for sunbed use starting before age 35; the 2021 meta-analysis reports 47% for starting at 20 or younger. The abstract of an older meta-analysis (Boniol 2012) gives a higher figure and is not cited."
+  - "A randomised trial in Queensland (Green 2011) found fewer melanomas with daily sunscreen, but the result for all melanomas was borderline (p = 0.051), so it is left out."
+  - "Melanoma figures for Poland were not looked up."

@@ -1,0 +1,105 @@
+id: erythritol-e968
+category: drinks
+name:
+  en: Erythritol (E 968)
+  pl: Erytrytol (E 968)
+summary:
+  en: >-
+    A polyol used in sugar-free sweets and as a table sweetener. Large amounts cause diarrhoea, and EFSA set a daily
+    limit on that basis. People with more erythritol in their blood had more heart attacks and strokes, but it is not
+    shown that eating it was the reason, and small trials on blood platelets disagree.
+  pl: >-
+    Poliol używany w słodyczach bez cukru i jako słodzik stołowy. W dużych ilościach powoduje biegunkę i na tej
+    podstawie EFSA ustaliła dzienny limit. Osoby z większym stężeniem erytrytolu we krwi częściej miały zawał lub udar,
+    ale nie wykazano, że to skutek jego jedzenia, a małe próby dotyczące płytek krwi dają sprzeczne wyniki.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        Made by fermentation with Moniliella fungi, then purified and dried. The body absorbs it and passes it out
+        unchanged in urine, apart from a small part that is metabolised.
+      pl: >-
+        Powstaje w fermentacji z użyciem grzybów Moniliella, po której jest oczyszczany i suszony. Organizm go wchłania
+        i wydala z moczem w niezmienionej postaci, poza niewielką częścią, którą przetwarza.
+    sources: [{ id: swt-efsa-erythritol-2023, locator: "Abstract" }]
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: C
+    ranks: true
+    note:
+      en: >-
+        In two groups of heart patients, those with the most erythritol in blood had 1.8 and 2.2 times the rate of heart
+        attack, stroke or death over three years of those with the least. Drinking 30 g made platelets more reactive in
+        10 volunteers; a 2026 trial, not yet peer reviewed, found no such effect of 50 g in 14. EFSA sees no proof that
+        erythritol in food is the cause.
+      pl: >-
+        W dwóch grupach pacjentów kardiologicznych osoby z najwyższym stężeniem erytrytolu we krwi miały w ciągu 3 lat
+        1,8 i 2,2 razy więcej zawałów, udarów i zgonów niż osoby z najniższym. U 10 ochotników 30 g zwiększyło
+        reaktywność płytek krwi; próba z 2026 r., jeszcze bez recenzji naukowej, nie wykazała tego po 50 g u 14 osób.
+        Zdaniem EFSA nie dowiedziono, że przyczyną jest erytrytol z żywności.
+    sources:
+      - { id: exp-drinks-witkowski-2023-erythritol, locator: "Abstract" }
+      - { id: exp-drinks-witkowski-2024-erythritol-platelets, locator: "Abstract, Results" }
+      - { id: exp-drinks-woelnerhanssen-2026-platelets-preprint, locator: "Abstract" }
+      - { id: swt-efsa-erythritol-2023, locator: "Summary; Discussion (cardiovascular disease)" }
+  - topic: dose
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, children]
+    note:
+      en: >-
+        EFSA's limit of 0.5 g per kg of body weight a day protects against diarrhoea: 35 g at 70 kg, 10 g for a 20 kg
+        child. High consumers, above all children and teenagers, may go over it. In the EU a flavoured drink may contain
+        at most 16 g per litre.
+      pl: >-
+        Limit EFSA, 0,5 g na kg masy ciała dziennie, chroni przed biegunką: to 35 g przy 70 kg i 10 g u dziecka ważącego
+        20 kg. Osoby jedzące dużo erytrytolu, zwłaszcza dzieci i nastolatki, mogą go przekraczać. W UE napój
+        aromatyzowany może zawierać najwyżej 16 g na litr.
+    sources:
+      - { id: swt-efsa-erythritol-2023, locator: "Abstract; Discussion" }
+      - { id: reg-1333-2008, locator: "Annex II, Part E, category 14.1.4 (consolidated text of 8 November 2026)" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Only as a flavour enhancer, and only in drinks with reduced energy or no added sugar, up to 16 g per litre.
+      pl: >-
+        Tylko jako wzmacniacz smaku i tylko w napojach o obniżonej wartości energetycznej lub bez dodatku cukru, do 16 g
+        na litr.
+    scope:
+      en: in flavoured drinks
+      pl: w napojach aromatyzowanych
+    source: reg-1333-2008
+  - jurisdiction: US
+    status: authorised
+    detail:
+      en: >-
+        FDA permits it as a sugar substitute. In 2023 it reviewed the heart findings and concluded that the
+        observational studies do not establish a causal link.
+      pl: >-
+        FDA dopuszcza go jako zamiennik cukru. W 2023 r. przeanalizowała doniesienia o sercu i uznała, że badania
+        obserwacyjne nie dowodzą związku przyczynowego.
+    source: swm-fda-sweeteners
+priority:
+  severity: 3
+  exposure: 2
+  ease: 5
+  basis:
+    en: >-
+      The possible link is with heart attack and stroke, but the cause is unproven and trials conflict. The studied
+      amounts, 30–50 g at once, are reached mainly by using it in place of sugar, which is easy to cut back.
+    pl: >-
+      Możliwy związek dotyczy zawału i udaru, ale przyczyny nie dowiedziono, a wyniki prób są sprzeczne. Badane ilości,
+      30–50 g naraz, spożywa się głównie wtedy, gdy zastępuje on cukier, a to łatwo ograniczyć.
+ingredients: [erythritol]
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "kb/ingredients/erythritol.yaml says it is not permitted in non-alcoholic beverages; Annex II category 14.1.4 allows 16,000 mg/l as a flavour enhancer in energy-reduced or no-added-sugar drinks."
+  - "The 2023 and 2024 heart and platelet papers come from one research group, and the 2026 preprint from the group that criticised them."

@@ -1,0 +1,122 @@
+id: smoked-meat-fish-pah
+category: food
+name:
+  en: Smoked meat and fish (PAHs)
+  pl: Wędzone mięso i ryby (WWA)
+summary:
+  en: >-
+    Wood smoke leaves polycyclic aromatic hydrocarbons (PAHs) such as benzo(a)pyrene on food. They cause cancer in
+    animals at very high doses; a link through food has not been established in people. Traditional smoking leaves more
+    than industrial smoking, and Polish law allows it a higher limit.
+  pl: >-
+    Dym drzewny zostawia na żywności wielopierścieniowe węglowodory aromatyczne (WWA), np. benzo(a)piren. U zwierząt
+    bardzo duże dawki powodują raka; u ludzi związku przez żywność nie ustalono. Wędzenie tradycyjne zostawia ich więcej
+    niż przemysłowe, a polskie prawo dopuszcza dla niego wyższy limit.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        PAHs form when wood or dripping fat burns, and the smoke carries them to the surface of the food. Smoking
+        directly over the hearth, for longer, at higher temperature and in thin sausages leaves more. In a Polish study
+        industrially smoked sausages had no measurable amount.
+      pl: >-
+        WWA powstają przy spalaniu drewna i kapiącego tłuszczu, a dym przenosi je na powierzchnię żywności. Więcej
+        zostaje przy wędzeniu wprost nad paleniskiem, dłuższym, w wyższej temperaturze i w cienkich kiełbasach. W
+        polskim badaniu kiełbasy wędzone przemysłowo nie zawierały ich w mierzalnej ilości.
+    sources:
+      - { id: exp-food-nci-cooked-meat, locator: "1st question" }
+      - { id: exp-food-kowalska-2025, locator: "Results, Table 4; Conclusions" }
+  - topic: effect
+    certainty: maybe
+    kind: estimate
+    grade: D
+    ranks: true
+    population: [general]
+    note:
+      en: >-
+        Rodents fed PAHs developed leukaemia and tumours of the gut and lungs, at doses thousands of times those in a
+        normal diet. Studies in people have not established a definite link through food. EFSA (2008) saw low concern at
+        average intake and a possible concern for people who eat the most.
+      pl: >-
+        U gryzoni karmionych WWA rozwijały się białaczka oraz guzy przewodu pokarmowego i płuc, przy dawkach tysiące
+        razy większych niż w zwykłej diecie. Badania u ludzi nie ustaliły jednoznacznego związku przez żywność. EFSA
+        (2008) oceniła średnie spożycie jako mało niepokojące, a największe jako mogące budzić obawy.
+    sources:
+      - { id: exp-food-nci-cooked-meat, locator: "2nd question: evidence on cancer risk" }
+      - { id: exp-food-reg-2011-835, locator: "recital 5" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A Polish study published in 2025 tested 50 products. All 12 smoked meats met the limits; 13 of 38 sausages
+        exceeded the benzo(a)pyrene limit before measurement uncertainty was counted, 5 after. The highest had 20.6
+        µg/kg after 7 hours of smoking.
+      pl: >-
+        W polskim badaniu opublikowanym w 2025 r. sprawdzono 50 produktów. Wszystkie 12 wędzonek mieściło się w
+        limitach; 13 z 38 kiełbas przekroczyło limit benzo(a)pirenu bez uwzględnienia niepewności pomiaru, a 5 po jej
+        uwzględnieniu. Najwyższy wynik, 20,6 µg/kg, miała kiełbasa wędzona 7 godzin.
+    sources: [{ id: exp-food-kowalska-2025, locator: "Results and discussion, Tables 3 and 4" }]
+  - topic: misconception
+    certainty: no
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        "Traditionally smoked" does not mean less smoke residue. Such meat made and sold in Poland may hold up to 5
+        µg/kg of benzo(a)pyrene, 2.5 times the 2 µg/kg allowed in other smoked meat.
+      pl: >-
+        „Wędzone tradycyjnie” nie znaczy: z mniejszą ilością związków z dymu. Takie mięso wyprodukowane i sprzedawane w
+        Polsce może mieć do 5 µg/kg benzo(a)pirenu, czyli 2,5 raza więcej niż 2 µg/kg dozwolone w innych wędzonkach.
+    sources:
+      - { id: exp-food-dzu-2018-1102, locator: "§ 1" }
+      - { id: exp-food-reg-2023-915, locator: "Annex I, point 5.1.6; Art. 7(3)" }
+rules:
+  - jurisdiction: EU
+    status: restricted
+    detail:
+      en: >-
+        Smoked meat and smoked fish: at most 2.0 µg/kg of benzo(a)pyrene and 12.0 µg/kg of four PAHs together. Smoked
+        sprats and smoked Baltic herring up to 14 cm: 5.0 and 30.0 µg/kg.
+      pl: >-
+        Wędzone mięso i ryby: najwyżej 2,0 µg/kg benzo(a)pirenu i 12,0 µg/kg sumy czterech WWA. Wędzone szproty i
+        wędzone śledzie bałtyckie do 14 cm: 5,0 i 30,0 µg/kg.
+    source: exp-food-reg-2023-915
+  - jurisdiction: PL
+    status: authorised
+    scope:
+      en: traditionally smoked meat, not fish
+      pl: mięso wędzone tradycyjnie, nie ryby
+    detail:
+      en: >-
+        Up to 5 µg/kg of benzo(a)pyrene and 30 µg/kg of four PAHs, only for meat smoked and sold in Poland without smoke
+        flavourings. The producer notifies the district veterinary officer and marks the product with a square
+        veterinary mark: PL, plant number, IW.
+      pl: >-
+        Do 5 µg/kg benzo(a)pirenu i 30 µg/kg sumy czterech WWA, tylko dla mięsa wędzonego i sprzedawanego w Polsce, bez
+        aromatów dymu wędzarniczego. Producent zgłasza to powiatowemu lekarzowi weterynarii i znakuje wyrób kwadratowym
+        znakiem weterynaryjnym: PL, numer zakładu, IW.
+    since: "2014-12-20"
+    source: exp-food-dzu-2018-1102
+priority:
+  severity: 3
+  exposure: 3
+  ease: 4
+  basis:
+    en: >-
+      Cancer in animals at very high doses and no definite link in people through food. Smoked sausage and meat are
+      common, but most samples met the limits, and the label mark plus removing the casing are simple steps.
+    pl: >-
+      Rak u zwierząt przy bardzo dużych dawkach, a u ludzi brak jednoznacznego związku przez żywność. Wędzone kiełbasy i
+      mięso są popularne, ale większość próbek mieściła się w limitach, a znak na wyrobie i zdejmowanie osłonki to
+      proste sposoby.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "EFSA's 2008 PAH opinion was read only as summarised in the recitals of Regulation (EU) No 835/2011; the journal page did not open."
+  - "IARC's evaluation of benzo(a)pyrene did not open and is not cited."
+  - "The Polish regulation still refers to Regulation (EC) No 1881/2006, which Regulation (EU) 2023/915 replaced with the same exception for Poland in Art. 7(3)."

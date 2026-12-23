@@ -1,0 +1,121 @@
+id: pfas-in-cosmetics
+category: personal_care
+name:
+  en: "PFAS (\"forever chemicals\") in cosmetics"
+  pl: "PFAS („wieczne chemikalia”) w kosmetykach"
+summary:
+  en: >-
+    Some make-up and skin products contain PFAS, added for a smooth, shiny or lasting finish or left over as
+    impurities. They barely break down, and some build up in the body. A little can pass through the skin, but no
+    health effect from cosmetics has been shown. France and California ban them; an EU-wide limit is being prepared.
+  pl: >-
+    Część kosmetyków do makijażu i pielęgnacji zawiera PFAS, dodawane dla gładkości, połysku lub trwałości albo obecne
+    jako zanieczyszczenia. Prawie się nie rozkładają, a niektóre gromadzą się w organizmie. Niewielka ilość może
+    przenikać przez skórę, ale nie wykazano skutków zdrowotnych stosowania kosmetyków. Francja i Kalifornia ich
+    zakazały; ograniczenie w całej UE jest w przygotowaniu.
+claims:
+  - topic: origin
+    certainty: yes
+    kind: fact
+    grade: A
+    note:
+      en: >-
+        PFAS are added to some lipsticks, eyeshadows, blushers, moisturisers, cleansers and nail polishes to smooth
+        and condition the skin or hair or to change the texture. Others get in as impurities of raw materials or form
+        when added PFAS break down.
+      pl: >-
+        PFAS dodaje się do niektórych szminek, cieni, różów, kremów nawilżających, środków myjących i lakierów do
+        paznokci, by wygładzić i zmiękczyć skórę lub włosy albo zmienić konsystencję. Inne trafiają tam jako
+        zanieczyszczenia surowców lub powstają z rozpadu dodanych PFAS.
+    sources:
+      - { id: exp-body-water-fda-pfas-cosmetics, locator: "introduction" }
+  - topic: effect
+    certainty: maybe
+    kind: opinion
+    grade: D
+    ranks: true
+    note:
+      en: >-
+        PFAS from a cosmetic can reach the blood. One volunteer who used sunscreen spiked with PFOA absorbed about
+        1.6% of it, with an estimated half-life in the body of 1.8 years. Whether cosmetics add enough to matter is
+        unknown: a 2025 FDA review found major gaps in the data, including on uptake through skin.
+      pl: >-
+        PFAS z kosmetyku mogą trafić do krwi. Ochotnik, który użył kremu z filtrem z dodatkiem PFOA, wchłonął około
+        1,6% tej ilości, a okres półtrwania w organizmie oszacowano na 1,8 roku. Nie wiadomo, czy kosmetyki wnoszą
+        tyle, by miało to znaczenie: przegląd FDA z 2025 r. wskazał duże luki w danych, także o wchłanianiu przez
+        skórę.
+    sources:
+      - { id: exp-body-water-abraham-2022, locator: "abstract" }
+      - { id: exp-body-water-fda-pfas-cosmetics, locator: "FDA's Assessment and Report" }
+  - topic: dose
+    certainty: yes
+    kind: estimate
+    grade: D
+    note:
+      en: >-
+        A study of the European market found about 170 fluorinated ingredients on the EU's cosmetic ingredient list.
+        PTFE and C9-15 fluoroalcohol phosphate were the ones products listed most often.
+      pl: >-
+        W badaniu rynku europejskiego na unijnej liście składników kosmetycznych znaleziono około 170 związków
+        fluorowanych. W składach produktów najczęściej pojawiały się PTFE i C9-15 fluoroalcohol phosphate.
+    sources:
+      - { id: exp-body-water-puetz-2022, locator: "abstract" }
+rules:
+  - jurisdiction: EU
+    status: banned
+    scope:
+      en: "a few named PFAS, such as PFOA, PFOS and PFNA"
+      pl: "kilka wymienionych PFAS, np. PFOA, PFOS i PFNA"
+    detail:
+      en: >-
+        These are on the list of substances prohibited in cosmetics. Most PFAS are not.
+      pl: >-
+        Są na liście substancji zakazanych w kosmetykach. Większości PFAS na niej nie ma.
+    source: exp-body-water-reg-1223-2009
+  - jurisdiction: EU
+    status: proposed
+    detail:
+      en: >-
+        A restriction on PFAS as a group. Both scientific committees of the EU chemicals agency have adopted final
+        opinions in support of EU-wide action; the Commission now has to table a proposal.
+      pl: >-
+        Ograniczenie PFAS jako grupy. Oba komitety naukowe unijnej agencji chemikaliów przyjęły końcowe opinie
+        popierające działania w całej UE; teraz projekt ma przedstawić Komisja.
+    source: exp-body-water-uba-pfas-2026
+  - jurisdiction: FR
+    status: banned
+    detail:
+      en: >-
+        Making, importing, exporting and selling cosmetics with PFAS is banned. Traces below limits set by decree are
+        exempt.
+      pl: >-
+        Zakaz wytwarzania, importu, eksportu i sprzedaży kosmetyków z PFAS. Wyjątkiem są śladowe ilości poniżej progów
+        z dekretu.
+    since: "2026-01-01"
+    source: exp-fr-pfas-law-2025
+  - jurisdiction: US-CA
+    status: banned
+    detail:
+      en: >-
+        Cosmetics with any intentionally added PFAS may not be made or sold.
+      pl: >-
+        Nie wolno wytwarzać ani sprzedawać kosmetyków z jakimikolwiek celowo dodanymi PFAS.
+    since: "2025-01-01"
+    source: exp-body-water-ca-hsc-108981-5
+priority:
+  severity: 2
+  exposure: 2
+  ease: 4
+  basis:
+    en: >-
+      No effect from cosmetics has been shown, but some PFAS stay in the body for years and add to what comes from
+      food and water. Only some products contain them, and the added ones are named on the label.
+    pl: >-
+      Nie wykazano skutków stosowania kosmetyków, ale część PFAS zostaje w organizmie na lata i sumuje się z tym, co
+      pochodzi z żywności i wody. Zawierają je tylko niektóre produkty, a dodane są wymienione w składzie.
+review_status: draft
+provenance: ai-drafted
+review_notes:
+  - "The absorption figure comes from one volunteer and one substance (PFOA), which is itself banned in EU cosmetics."
+  - "The two EU committees' opinions were read through the German environment agency's page; the agency's own site refused access."
+  - "The French trace limits were not looked up."
