@@ -11,14 +11,16 @@ summary:
     from lanolin (sheep wool grease); a newer, minority route extracts the same molecule from
     lichen, which is marketed specifically because it is the only known non-animal source and
     lets a product carry a vegan claim. As with E 471, when a label just says "vitamin D3"
-    without naming the source, the route is undisclosed.
+    without naming the source, the route is undisclosed. EFSA (2023) sets a tolerable upper intake
+    level of 100 µg a day for adults, counting vitamin D2 and D3 together.
   pl: >-
     Aktywna zwierzęco-grzybowa forma witaminy D. Większość handlowego cholekalcyferolu
     pochodzi z lanoliny (tłuszczu z wełny owczej); nowsza, mniejszościowa metoda otrzymuje tę
     samą molekułę z porostów, co jest reklamowane właśnie dlatego, że to jedyne znane
     niezwierzęce źródło i pozwala oznaczyć produkt jako wegański. Podobnie jak w przypadku
     E 471, gdy etykieta podaje tylko „witamina D3" bez wskazania źródła, metoda pozostaje
-    nieujawniona.
+    nieujawniona. EFSA (2023) ustaliła górny tolerowany poziom spożycia 100 µg dziennie dla dorosłych,
+    liczony łącznie dla witamin D2 i D3.
 variants:
   - id: lanolin
     names:
@@ -95,8 +97,31 @@ assertions:
         ujawniona; lanolina wciąż jest metodą większościową, więc bardziej prawdopodobne jest
         „nie", choć bez pewności.
     sources: [{ id: biovit-vitamin-d3-lichen }]
+  - code: health.high_dose_supplement_nutrient
+    certainty: yes
+    kind: fact
+    grade: A
+    population: [general, pregnancy, children]
+    note:
+      en: >-
+        EFSA (2023) set a tolerable upper intake level for vitamin D from all sources: 100 µg a day for adults
+        (pregnancy and breastfeeding included) and adolescents aged 11-17, and 50 µg a day for children aged
+        1-10. It rests on lasting excess calcium in urine. EFSA expects that in Europe only regular users of
+        high-dose supplements are likely to go above it.
+      pl: >-
+        EFSA (2023) ustaliła górny tolerowany poziom spożycia witaminy D ze wszystkich źródeł: 100 µg dziennie dla
+        dorosłych (także w ciąży i podczas karmienia piersią) i młodzieży w wieku 11-17 lat oraz 50 µg dziennie dla
+        dzieci w wieku 1-10 lat. Podstawą jest utrzymujący się nadmiar wapnia w moczu. Według EFSA w Europie
+        przekroczyć go mogą raczej tylko osoby regularnie przyjmujące suplementy w dużych dawkach.
+    sources: [{ id: efsa-vitd-ul-2023, locator: "abstract" }]
+reference_values:
+  - type: UL
+    value: 100
+    unit: µg/day
+    body: EFSA
+    year: 2023
+    source: efsa-vitd-ul-2023
 review_status: draft
 provenance: ai-drafted
 review_notes:
-  - "EFSA's 2023 tolerable-upper-intake-level opinion for vitamin D (with the calcidiol-monohydrate conversion factor) was located but not opened this session, so no reference_values entry is recorded here yet."
   - "No EU novel-food or other EU-jurisdiction regulatory determination for the lichen route was found this session; the diet.vegan claims above rest on a single manufacturer source, hence the estimate/lower grades rather than fact/A."

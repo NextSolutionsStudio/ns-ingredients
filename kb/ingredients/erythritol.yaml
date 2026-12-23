@@ -9,7 +9,7 @@ names:
 functions: [sweetener]
 summary:
   en: >-
-    A sugar alcohol as sweet as sucrose but with almost no calories (0.2 kcal/g), mostly absorbed
+    A sugar alcohol about 60-80% as sweet as sucrose, with almost no calories (0.2 kcal/g), mostly absorbed
     in the small intestine and excreted unchanged, so it causes less digestive upset at moderate
     intake than other polyols. Made by fermenting a carbohydrate feedstock (corn steep liquor or
     powder, glucose, glucose syrup or sucrose) with the filamentous fungi Moniliella pollinis or
@@ -20,7 +20,7 @@ summary:
     population groups, especially children, and confirmed the laxative warning label remains
     warranted.
   pl: >-
-    Alkohol cukrowy o słodkości zbliżonej do sacharozy, ale z prawie zerową wartością energetyczną
+    Alkohol cukrowy o słodkości około 60-80% słodkości sacharozy, z prawie zerową wartością energetyczną
     (0,2 kcal/g), wchłaniany w większości w jelicie cienkim i wydalany w niezmienionej formie, co
     powoduje mniej problemów żołądkowo-jelitowych przy umiarkowanym spożyciu niż inne poliole.
     Otrzymywany przez fermentację surowca węglowodanowego (ług lub proszek z namaczania
@@ -60,7 +60,18 @@ assertions:
 regulatory:
   - jurisdiction: EU
     status: authorised
-    conditions: { en: "Group I polyol additive, quantum satis in most categories where polyols are permitted (not permitted in non-alcoholic beverages).", pl: "Dodatek poliolowy grupy I, quantum satis w większości kategorii, w których poliole są dozwolone (niedozwolony w napojach bezalkoholowych)." }
+    conditions:
+      en: >-
+        Quantum satis in many food categories: under Group I for purposes other than sweetening, and under Group IV
+        (polyols), mostly in energy-reduced or no-added-sugar foods. In flavoured drinks (category 14.1.4) up to
+        16 g/l, only as a flavour enhancer and only in energy-reduced drinks or drinks with no added sugars. Not
+        allowed in vegetable nectars, in coffee and tea drinks, or in alcoholic drinks other than liqueurs.
+      pl: >-
+        Quantum satis w wielu kategoriach żywności: w ramach grupy I do celów innych niż słodzenie oraz w ramach
+        grupy IV (poliole), głównie w żywności o obniżonej wartości energetycznej lub bez dodatku cukru. W napojach
+        aromatyzowanych (kategoria 14.1.4) do 16 g/l, wyłącznie jako wzmacniacz smaku i tylko w napojach o obniżonej
+        wartości energetycznej lub bez dodatku cukru. Niedozwolony w nektarach warzywnych, napojach kawowych
+        i herbacianych oraz napojach alkoholowych innych niż likiery.
     source: reg-1333-2008
 reference_values:
   - type: ADI
@@ -79,4 +90,5 @@ glycemic:
 review_status: draft
 provenance: ai-drafted
 review_notes:
+  - "EU conditions read on 2026-12-23 in Reg 1333/2008 Annex II, consolidated text of 8 November 2026: Part C groups I and IV, and Part E categories 14.1.3 to 14.2.8. An earlier draft said erythritol was not permitted in non-alcoholic drinks; Reg (EU) 2015/1832 had already allowed it in category 14.1.4. Relative sweetness is from the E 968 specification in Reg 231/2012 (same consolidation date); an earlier draft said 'as sweet as sucrose'."
   - "Erythritol has separately been the subject of observational studies linking higher blood erythritol levels to cardiovascular events (2023-2024); not asserted here because this session did not open a primary study, and EFSA's 2023 re-evaluation (the source used) addressed laxative/GI risk, not the cardiovascular signal. Worth a follow-up batch once a primary source is opened."

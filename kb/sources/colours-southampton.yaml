@@ -72,16 +72,8 @@ sources:
     year: 2026
     url: https://www.fda.gov/food/color-additives-information-consumers/tracking-food-industry-pledges-remove-petroleum-based-food-dyes
     licence: "U.S. Government work — public domain"
-    accessed: 2026-10-26
-    note: "Equates 'petroleum-based food dyes' with certified color additives, and lists FD&C Red No. 3 among them with its 15 January 2025 revocation. Content current as of 16 October 2026."
-  - id: csh-wikipedia-erythrosine
-    type: reference
-    title: Erythrosine
-    publisher: Wikipedia
-    url: https://en.wikipedia.org/wiki/Erythrosine
-    licence: "CC BY-SA 4.0"
-    accessed: 2026-10-26
-    note: "Made from resorcinol and phthalic anhydride, which give fluorescein, then iodinated. In the EU authorised only in processed (cocktail, candied and Bigarreaux) cherries since 1994; FDA revoked US food use in January 2025 with enforcement from 15 January 2027."
+    accessed: 2026-12-23
+    note: "Equates 'petroleum-based food dyes' with certified color additives, and lists FD&C Red No. 3 among them with its 15 January 2025 revocation. Says the FDA is working with industry to eliminate the six remaining ones, FD&C Blue No. 1 and Blue No. 2 included, by the end of 2027, and tracks companies' voluntary pledges. Content current as of 16 October 2026."
   - id: csh-wikipedia-quinoline-yellow
     type: reference
     title: Quinoline Yellow WS

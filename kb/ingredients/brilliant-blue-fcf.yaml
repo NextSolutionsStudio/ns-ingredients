@@ -11,22 +11,22 @@ summary:
   en: >-
     A synthetic blue dye made by condensing a benzaldehyde sulfonic acid with an aniline derivative and
     oxidising the product; authorised in the EU as the food colour E133. In the US it is certified as
-    FD&C Blue No. 1, one of the six remaining US-approved synthetic dyes the FDA asked industry to phase
-    out by the end of 2026.
+    FD&C Blue No. 1, one of the six remaining US-approved synthetic dyes the FDA is asking industry to
+    phase out voluntarily by the end of 2027.
   pl: >-
     Syntetyczny niebieski barwnik otrzymywany przez kondensację kwasu sulfonowego benzaldehydu z pochodną
     aniliny i utlenienie produktu; w UE dopuszczony jako barwnik spożywczy E133. W USA jest certyfikowany
     jako FD&C Blue No. 1 i należy do sześciu wciąż dopuszczonych tam syntetycznych barwników, o których
-    wycofanie z rynku FDA poprosiła przemysł do końca 2026 r.
+    dobrowolne wycofanie FDA prosi przemysł do końca 2027 r.
 assertions:
   - code: origin.petrochemical_synthetic
     certainty: yes
     kind: fact
     grade: B
     note:
-      en: "Made by condensing 2-formylbenzenesulfonic acid with an N-ethyl, N-(3-sulfobenzyl) aniline derivative to a colourless leuco compound, which is then oxidised to the dye. Named by US HHS/FDA (April 2025) among the 'petroleum-based synthetic dyes' it asked industry to phase out (as 'blue dye 1'). This describes the production route only and implies nothing about safety."
-      pl: "Otrzymywany przez kondensację kwasu 2-formylobenzenosulfonowego z pochodną N-etylo-N-(3-sulfobenzylo)aniliny do bezbarwnego związku leuko, który następnie utlenia się do barwnika. Wymieniony przez amerykańskie HHS/FDA (kwiecień 2025) wśród „syntetycznych barwników pochodzenia petrochemicznego”, o których wycofanie z rynku poproszono przemysł (jako „blue dye 1”). Opis dotyczy wyłącznie drogi produkcji i nie oznacza niczego w kwestii bezpieczeństwa."
-    sources: [{ id: cs-wikipedia-brilliant-blue-fcf }, { id: cs-pubchem-brilliant-blue-manufacture, locator: "Methods of Manufacturing" }, { id: col-fda-dye-phaseout-2025 }]
+      en: "Made by condensing 2-formylbenzenesulfonic acid with an N-ethyl, N-(3-sulfobenzyl) aniline derivative to a colourless leuco compound, which is then oxidised to the dye. Named by US HHS/FDA (April 2025) among the 'petroleum-based synthetic dyes' it asked industry to phase out (as 'blue dye 1'). The FDA's target, at first the end of 2026, is now the end of 2027. This describes the production route only and implies nothing about safety."
+      pl: "Otrzymywany przez kondensację kwasu 2-formylobenzenosulfonowego z pochodną N-etylo-N-(3-sulfobenzylo)aniliny do bezbarwnego związku leuko, który następnie utlenia się do barwnika. Wymieniony przez amerykańskie HHS/FDA (kwiecień 2025) wśród „syntetycznych barwników pochodzenia petrochemicznego”, o których wycofanie z rynku poproszono przemysł (jako „blue dye 1”). Termin wyznaczony przez FDA, początkowo koniec 2026 r., to obecnie koniec 2027 r. Opis dotyczy wyłącznie drogi produkcji i nie oznacza niczego w kwestii bezpieczeństwa."
+    sources: [{ id: cs-wikipedia-brilliant-blue-fcf }, { id: cs-pubchem-brilliant-blue-manufacture, locator: "Methods of Manufacturing" }, { id: col-fda-dye-phaseout-2025 }, { id: csh-fda-petroleum-dye-pledges }]
 regulatory:
   - jurisdiction: EU
     status: authorised
